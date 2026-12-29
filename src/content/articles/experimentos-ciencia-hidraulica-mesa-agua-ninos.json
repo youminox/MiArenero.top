@@ -1,0 +1,197 @@
+{
+  "id": 136,
+  "slug": "experimentos-ciencia-hidraulica-mesa-agua-ninos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mesas-sensoriales-agua-arena",
+  "title": "Experimentos STEM de agua y física en mesa sensorial",
+  "metaDescription": "Juegos sencillos de flotabilidad, trasvase por vasos comunicantes, fuerza hidráulica en esclusas y erosión de arena para pequeños científicos.",
+  "primaryKeyword": "experimentos de agua y flotabilidad para niños",
+  "secondaryKeywords": [
+    "ciencia con agua preescolar",
+    "juegos stem mesa agua",
+    "experimentos flotacion patio"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"experimentos de agua y flotabilidad para niños\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "6 min",
+  "wordCount": 1110,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una mesa de agua y arena es el laboratorio STEM perfecto para niños de 2 a 8 años. Con objetos cotidianos pueden comprobar por qué flotan ciertos materiales según su densidad, mover agua usando vasos comunicantes y jeringuillas, observar la fuerza hidráulica en norias y esclusas, y simular la erosión fluvial construyendo presas en la zona de arena.",
+  "sections": [
+    {
+      "id": "por-que-mesa-agua-es-laboratorio-stem",
+      "heading": "Por qué una mesa sensorial enseña física mejor que cualquier ficha",
+      "level": 2,
+      "paragraphs": [
+        "En edad preescolar y primeros cursos de primaria, los conceptos de física como densidad, presión o caudal resultan abstractos en papel. En cambio, frente a una mesa de agua y arena en el patio, el niño formula hipótesis en voz alta y comprueba el resultado al segundo sin miedo a equivocarse.",
+        "No hacen falta kits de laboratorio caros: bastan tapones, piedras, papel de aluminio, un tubo transparente de plástico y un par de jeringuillas sin aguja para montar sesiones de ciencia de media hora."
+      ]
+    },
+    {
+      "id": "experimento-1-flotabilidad-y-barcos",
+      "heading": "1. Densidad y forma: ¿qué se hunde, qué flota y por qué?",
+      "level": 2,
+      "paragraphs": [
+        "Prepara dos cestas junto a la mesa: una con objetos naturales y cotidianos (una piedra lisa, un corcho, una cuchara metálica, una hoja, una naranja con piel y otra pelada) y pide al niño que prediga antes de soltar cada uno si irá al fondo o quedará arriba.",
+        "Después, dale dos trozos idénticos de papel de aluminio: haz una bola muy apretada con uno y moldea una barca hueca con el otro. Verá que el mismo material se hunde o flota según la forma y el aire que desplaza, e incluso puede contar cuántas canicas aguanta su barca antes de hundirse."
+      ]
+    },
+    {
+      "id": "experimento-2-esclusas-y-fuerza-hidraulica",
+      "heading": "2. Fuerza hidráulica, norias y funcionamiento de las esclusas",
+      "level": 2,
+      "paragraphs": [
+        "Si tu mesa incluye rampas, cascadas o compuertas (como los circuitos tipo AquaPlay o Step2), aprovecha para observar cómo la altura desde la que cae el agua cambia la velocidad de giro de la noria.",
+        "Pide al niño que vierta un vaso de agua despacio a ras de la rueda y luego desde 30 cm más arriba: comprobará que la energía potencial se convierte en movimiento mucho más rápido. Con las compuertas cerradas, puede probar cómo sube el nivel de un compartimento para elevar un barco de juguete."
+      ],
+      "callout": {
+        "label": "Pregunta clave para estimular la curiosidad",
+        "text": "En lugar de dar la explicación técnica, pregúntale: \"¿Qué crees que pasará si echamos el agua desde más alto?\" y deja que pruebe antes de comentarlo juntos."
+      }
+    },
+    {
+      "id": "experimento-3-erosion-y-vasos-comunicantes",
+      "heading": "3. Erosión en arena húmeda y vasos comunicantes con tubos",
+      "level": 2,
+      "paragraphs": [
+        "En una mesa mixta de agua y arena, construid juntos una montaña compacta de arena húmeda con un cauce sinuoso y verted agua desde arriba con una regadera. Observarán cómo la corriente arrastra granos en las curvas exteriores y excava un valle.",
+        "Para el experimento de vasos comunicantes, llena dos jarras a distinta altura y únelas con un tubo de silicona transparente previamente cebado con agua: el nivel se igualará solo por gravedad, fascinando a niños de 4 a 8 años."
+      ],
+      "bullets": [
+        "Prueba a construir una presa con piedras planas y arena para frenar la corriente y mide cuánto tarda en desbordar.",
+        "Usa jeringuillas grandes de 60 ml y tubos flexibles para crear bombas manuales de trasvase entre cubetas."
+      ]
+    },
+    {
+      "id": "tabla-experimentos-por-edad",
+      "heading": "Resumen de experimentos STEM adaptados por edad",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla te ayuda a elegir el reto científico más adecuado según la edad de los niños y los materiales que tengas a mano."
+      ],
+      "table": {
+        "caption": "Guía rápida de experimentos hidráulicos en mesa sensorial",
+        "headers": [
+          "Edad",
+          "Experimento",
+          "Material necesario",
+          "Concepto físico"
+        ],
+        "rows": [
+          [
+            "2 – 3 años",
+            "Flota o se hunde básico",
+            "Corchos, piedras, cucharas, hojas",
+            "Densidad y observación"
+          ],
+          [
+            "3 – 5 años",
+            "Barcos de aluminio con carga",
+            "Papel aluminio y canicas o monedas",
+            "Empuje y desplazamiento"
+          ],
+          [
+            "4 – 6 años",
+            "Río y presa en la arena",
+            "Arena húmeda, regadera y piedras",
+            "Erosión y caudal"
+          ],
+          [
+            "5 – 8 años",
+            "Sifón y vasos comunicantes",
+            "2 jarras y tubo transparente",
+            "Gravedad y presión hidráulica"
+          ]
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "name": "Step2 Cascading Cove Mesa de Agua y Arena",
+      "badge": "Ideal para experimentos",
+      "bestFor": "Combinar experimentos de flotabilidad, cascada y erosión en arena en el mismo espacio",
+      "category": "Mesa doble agua y arena",
+      "dimensions": "90 × 66 × 74 cm",
+      "material": "Polietileno rotomoldeado de doble pared",
+      "sandCapacity": "Hasta 15 kg de arena + 11 L de agua",
+      "ageRange": "18 meses a 6 años",
+      "priceRange": "120 € – 160 €",
+      "keySpecs": [
+        "Dos compartimentos separados con puente y carreteras moldeadas",
+        "Tapón de vaciado estanco para limpiar tras los experimentos",
+        "Tapa rígida con gomas para proteger ambos lados",
+        "Incluye sombrilla parasol para sesiones largas al sol"
+      ],
+      "pros": [
+        "Permite pasar del experimento de agua al de erosión en arena al instante",
+        "Plástico muy estable que no vuelca aunque se apoyen"
+      ],
+      "cons": [
+        "Los niños pequeños suelen mezclar algo de arena en el lado del agua"
+      ],
+      "analysis": "Al separar claramente la cubeta de agua y la de arena con un puente intermedio, facilita realizar tanto pruebas de flotación como pequeños ríos y presas.",
+      "queryES": "Step2 Cascading Cove mesa agua y arena",
+      "queryUS": "Step2 Cascading Cove Sand and Water Table"
+    },
+    {
+      "name": "AquaPlay Mountain Lake 1542 Circuito de Agua y Esclusas",
+      "badge": "Laboratorio hidráulico",
+      "bestFor": "Aprender de forma visual cómo funcionan las esclusas, bombas manuales y corrientes",
+      "category": "Circuito hidráulico infantil",
+      "dimensions": "126 × 88 × 35 cm",
+      "material": "Plástico ABS resistente con juntas estancas",
+      "sandCapacity": "Solo agua",
+      "ageRange": "3 a 7 años",
+      "priceRange": "75 € – 105 €",
+      "keySpecs": [
+        "Montaña central con depósito elevado, cascada y esclusa funcional",
+        "Bomba manual de agua para subir el nivel entre cámaras",
+        "Rueda de paletas manual que genera corriente en el canal",
+        "Plegable en forma de maleta para guardar o transportar"
+      ],
+      "pros": [
+        "Explica de maravilla la física de esclusas y caudal sin pantallas",
+        "Juntas de goma muy fiables que no gotean"
+      ],
+      "cons": [
+        "No incluye compartimento para arena"
+      ],
+      "analysis": "Es probablemente el mejor juguete comercial para entender la hidráulica básica: bomba de mano, compuertas estancas y rueda de paletas en un circuito cerrado.",
+      "queryES": "AquaPlay Mountain Lake 1542 circuito agua",
+      "queryUS": "AquaPlay Mountain Lake Canal System"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Conviene usar colorante alimentario en los experimentos de agua?",
+      "answer": "En pequeñas gotas ayuda muchísimo a visualizar los vasos comunicantes o las corrientes en la esclusa, pero úsalo en recipientes fáciles de aclarar para no teñir juntas blancas."
+    },
+    {
+      "question": "¿Qué hago con el agua al terminar la sesión?",
+      "answer": "Nunca dejes el agua estancada varios días porque atrae mosquitos y algas. Vacía el tapón de la mesa para regar las plantas o el césped si no lleva jabón ni colorantes."
+    },
+    {
+      "question": "¿A partir de qué edad entienden los experimentos de densidad?",
+      "answer": "Desde los 2 años disfrutan prediciendo si algo flota o se hunde por ensayo y error; a partir de los 4 o 5 años ya comprenden la relación con el peso y la forma."
+    },
+    {
+      "question": "¿Es peligroso usar jeringuillas en juegos infantiles?",
+      "answer": "Las jeringuillas de plástico grandes sin aguja (como las de cocina o laboratorio infantil) son completamente seguras bajo supervisión y resultan fantásticas para trabajar presión y trasvase."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-agua-arena-infantiles",
+    "mejores-mesas-sensoriales-montessori-madera",
+    "step2-cascading-cove-mesa-agua-arena",
+    "aquaplay-mountain-lake-1542-circuito-agua"
+  ]
+}

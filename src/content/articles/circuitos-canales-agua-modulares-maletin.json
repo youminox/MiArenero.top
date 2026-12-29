@@ -1,0 +1,235 @@
+{
+  "id": 241,
+  "slug": "circuitos-canales-agua-modulares-maletin",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "mesas-sensoriales-agua-arena",
+  "title": "Circuitos y canales de agua modulares para patio",
+  "metaDescription": "Comparamos los sistemas de esclusas, bombas y barquitos tipo AquaPlay y BIG Waterplay: cómo funcionan, cuánto ocupan y cuáles se pliegan en maletín.",
+  "primaryKeyword": "circuitos y canales de agua modulares infantiles",
+  "secondaryKeywords": [
+    "canales de agua juguete",
+    "pistas de agua jardin ninos",
+    "esclusas juguete agua"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): posicionar \"circuitos y canales de agua modulares infantiles\" con análisis profundo de productos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "AquaPlay Mountain Lake 1542",
+    "AquaPlay LockBox 1516",
+    "BIG Waterplay Niagara"
+  ],
+  "sandboxSpecBadge": {
+    "material": "Polipropileno UV",
+    "dimensions": "85 a 130 cm",
+    "sandKg": "Solo agua (12–25 L)",
+    "ageRange": "3 – 7 años"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "7 min",
+  "wordCount": 1210,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los circuitos modulares de canales de agua tipo AquaPlay y BIG Waterplay convierten cualquier terraza o jardín en una estación hidráulica portátil usando apenas 12 a 25 litros de agua. Los modelos tipo maletín como AquaPlay LockBox se recogen en treinta segundos para pisos pequeños, mientras que sets amplios como Mountain Lake o Niagara ofrecen bombas y rampas para varios niños.",
+  "comparisonTable": {
+    "caption": "Mejores circuitos y canales de agua modulares en Amazon",
+    "headers": [
+      "Modelo",
+      "Medidas (cm)",
+      "Plegado en maletín",
+      "Mecanismos incluidos",
+      "Espacio ideal"
+    ],
+    "rows": [
+      [
+        "AquaPlay Mountain Lake 1542",
+        "126 × 88 × 35",
+        "Sí (maleta grande)",
+        "Montaña, bomba, esclusa, cascada",
+        "Patio o terraza mediana"
+      ],
+      [
+        "AquaPlay LockBox 1516",
+        "85 × 65 × 22",
+        "Sí (maletín con asa)",
+        "Grúa portuaria, esclusa, rueda",
+        "Balcón pequeño / viaje"
+      ],
+      [
+        "BIG Waterplay Niagara",
+        "130 × 90 × 22",
+        "No (desmontable)",
+        "Rampa rápida, bomba, 4 vehículos",
+        "Jardín o terraza fija"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AquaPlay Mountain Lake 1542 Circuito de Agua Plegable",
+      "badge": "Más completo",
+      "bestFor": "Familias que quieren montaña con cascada, bomba y recogida cómoda en formato maleta",
+      "category": "Circuito agua modular",
+      "dimensions": "126 × 88 × 35 cm",
+      "material": "Plástico reciclable resistente a UV",
+      "sandCapacity": "Solo agua (~25 L)",
+      "ageRange": "3 a 7 años",
+      "priceRange": "75 € – 100 €",
+      "keySpecs": [
+        "Se pliega por la mitad con clips para guardar en vertical",
+        "Montaña central de 35 cm con cueva secreta y cascada",
+        "Bomba manual de pistón y compuertas de esclusa reales",
+        "Ampliable con tramos rectos y curvas AquaPlay"
+      ],
+      "pros": [
+        "Aúna recorrido amplio con recogida rápida tipo maleta",
+        "Enseña física del agua (presión, esclusas y corriente)"
+      ],
+      "cons": [
+        "Precio superior al de circuitos no plegables"
+      ],
+      "analysis": "El AquaPlay Mountain Lake 1542 es el modelo estrella de los canales modulares porque resuelve el problema del almacenaje sin renunciar a un circuito grande. Su montaña central añade juego de aventura con cascada y cueva.",
+      "queryES": "AquaPlay Mountain Lake 1542 circuito agua",
+      "queryUS": "AquaPlay Mountain Lake Water Play Set"
+    },
+    {
+      "name": "AquaPlay LockBox 1516 Circuito Portátil Maletín",
+      "badge": "Mejor para balcones",
+      "bestFor": "Pisos con balcón pequeño, vacaciones o llevar a casa de los abuelos",
+      "category": "Circuito agua portátil",
+      "dimensions": "85 × 65 × 22 cm",
+      "material": "Plástico resistente a UV",
+      "sandCapacity": "Solo agua (~12 L)",
+      "ageRange": "3 a 6 años",
+      "priceRange": "40 € – 58 €",
+      "keySpecs": [
+        "Todo el set y los vehículos se guardan dentro del propio maletín",
+        "Grúa giratoria funcional para cargar contenedores en el barco",
+        "Rueda de paletas y esclusa con bomba",
+        "Montaje en menos de 2 minutos"
+      ],
+      "pros": [
+        "Cabe bajo la cama o en el maletero del coche",
+        "Se llena con un solo cubo de agua"
+      ],
+      "cons": [
+        "Recorrido compacto pensado para 1 o 2 niños"
+      ],
+      "analysis": "Si no tienes dónde guardar un circuito de metro y medio, el AquaPlay LockBox te da toda la mecánica de grúa y esclusas en un maletín compacto de 85 cm.",
+      "queryES": "AquaPlay LockBox 1516 circuito agua",
+      "queryUS": "AquaPlay LockBox Portable Water Play"
+    },
+    {
+      "name": "BIG Waterplay Niagara Circuito de Canales de Agua",
+      "badge": "Mejor precio / vehículos",
+      "bestFor": "Jardines donde se busca rampa rápida y 4 embarcaciones incluidas",
+      "category": "Circuito agua modular",
+      "dimensions": "130 × 90 × 22 cm",
+      "material": "Polipropileno UV fabricado en Alemania",
+      "sandCapacity": "Solo agua (~20 L)",
+      "ageRange": "3 a 7 años",
+      "priceRange": "55 € – 85 €",
+      "keySpecs": [
+        "Gran rampa inclinada de descenso rápido",
+        "Incluye 3 barcas, 1 hidroavión y 3 figuras",
+        "Depósito superior con bomba manual",
+        "Ampliable con piezas BIG Waterplay"
+      ],
+      "pros": [
+        "Excelente relación cantidad de vehículos / precio",
+        "La rampa rápida aporta mucha acción visual"
+      ],
+      "cons": [
+        "Requiere desmontar los tramos para guardarlo en invierno"
+      ],
+      "analysis": "El BIG Waterplay Niagara es la mejor compra por presupuesto si vas a dejarlo montado en el jardín durante todo el verano y quieres varios barcos de serie.",
+      "queryES": "BIG Waterplay Niagara circuito agua",
+      "queryUS": "BIG Waterplay Niagara water track set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funcionan-esclusas-y-bombas",
+      "heading": "Por qué los circuitos de canales enganchan más que una piscina",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una cubeta estática donde los barcos solo flotan, los circuitos modulares ponen al niño al mando de la física hidráulica. Al girar la rueda de paletas crea una corriente continua; al cerrar las compuertas y accionar la bomba manual ve subir el nivel del agua para elevar el barco exactamente igual que en el canal de Panamá.",
+        "Todo ocurre sin pilas, con un gasto mínimo de agua (entre 12 y 25 litros) que luego puedes aprovechar para regar plantas.",
+        "En tardes muy calurosas, puedes añadir un par de cubitos de hielo en el lago superior para refrescar el agua y observar cómo se derriten mientras la corriente arrastra los barquitos."
+      ],
+      "bullets": [
+        "Fomentan la cooperación cuando un niño bombea agua y otro abre la esclusa.",
+        "Permiten ampliar la pista año tras año con curvas y puertos adicionales."
+      ]
+    },
+    {
+      "id": "maletin-plegable-vs-desmontable",
+      "heading": "Formato maletín plegable frente a tramos desmontables",
+      "level": 2,
+      "paragraphs": [
+        "La principal diferencia práctica entre modelos está en cómo se recogen. Los sets tipo maletín (AquaPlay LockBox y Mountain Lake) se doblan por la mitad dejando las juntas selladoras intactas, listos para guardar tras la puerta en un minuto.",
+        "Los sets desmontables por tramos (como BIG Waterplay) son algo más económicos y permiten configuraciones variadas, pero despegar y volver a encajar conectores con tiras de goma lleva unos 10 minutos cada vez.",
+        "Si buscas un regalo duradero que crezca con los niños, empieza por un circuito mediano con bomba y añade un puerto de grúa o una esclusa extra el verano siguiente para renovar el interés."
+      ],
+      "callout": {
+        "label": "Cuida las juntas de goma",
+        "text": "Seca el circuito al sol antes de cerrarlo o guardarlo y evita que entre arena en los conectores y bombas para que las juntas sigan estancas años."
+      }
+    },
+    {
+      "id": "altura-y-uso-en-terraza",
+      "heading": "Uso en terraza urbana: salpicaduras y suelo plano",
+      "level": 2,
+      "paragraphs": [
+        "Estos circuitos apoyan directamente sobre el suelo a 22 cm de altura. Colócalos en una zona nivelada de la terraza para que el agua no se acumule en un solo extremo, y pon debajo una esterilla fina o toalla si juegan sobre tarima de madera.",
+        "Si el suelo tiene pendiente hacia un sumidero, puedes calzar ligeramente el tramo más bajo con un par de posavasos de goma para que el nivel de agua sea uniforme en todas las esclusas y las barcas naveguen sin encallar."
+      ]
+    },
+    {
+      "id": "edad-recomendada-y-seguridad",
+      "heading": "Edad óptima y piezas pequeñas",
+      "level": 2,
+      "paragraphs": [
+        "Están certificados a partir de 3 años por incluir figuras pequeñas y manivelas desmontables. Con niños de 2 años y medio pueden usarse bajo supervisión retirando las piezas minúsculas.",
+        "A partir de los 5 o 6 años siguen resultando atractivos si amplías el circuito con curvas adicionales o cronometras recorridos de barcos variando la fuerza de la rueda de paletas y abriendo las compuertas por turnos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: qué circuito de agua modular comprar",
+    "paragraphs": [
+      "Para balcones pequeños o escapadas de verano, el AquaPlay LockBox 1516 es imbatible por su formato maletín ultracompacto.",
+      "Si buscas el circuito más completo y fácil de recoger para casa, elige el AquaPlay Mountain Lake 1542; y si priorizas el mejor precio con rampa rápida y cuatro embarcaciones en un jardín fijo, el BIG Waterplay Niagara es la compra más rentable.",
+      "Cualquiera que elijas, ten en cuenta dos cuidados básicos para que dure años: vacía el agua estancada al final del día para evitar algas y mosquitos, y evita mezclar arena de sílice en el canal para no rayar los pistones de las bombas manuales ni bloquear las compuertas de las esclusas. Al terminar el verano, deja secar las tiras de goma selladoras antes de doblar el maletín o guardar los tramos en su caja."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Gotean mucho las uniones de estos circuitos?",
+      "answer": "Si las tiras selladoras de goma se colocan bien secas y rectas en los conectores al montarlos, son estancos. Alguna gota puntual puede caer al abrir esclusas con fuerza o por salpicaduras de los niños."
+    },
+    {
+      "question": "¿Se puede usar arena en los canales de agua?",
+      "answer": "No es recomendable porque los granos de sílice rayan los pistones de las bombas manuales y se meten bajo las gomas de las esclusas provocando fugas."
+    },
+    {
+      "question": "¿Son compatibles las pistas de AquaPlay y BIG Waterplay entre sí?",
+      "answer": "No encajan los conectores entre marcas distintas, aunque los barquitos y muñecos de ambas pueden navegar perfectamente en cualquiera de los dos."
+    },
+    {
+      "question": "¿Cuántos litros de agua hacen falta para llenar un circuito modular?",
+      "answer": "Los maletines compactos como el AquaPlay LockBox funcionan con apenas 10 a 12 litros (un cubo doméstico), mientras que los circuitos grandes como Mountain Lake o BIG Niagara necesitan entre 18 y 25 litros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-agua-arena-infantiles",
+    "mejores-mesas-sensoriales-montessori-madera",
+    "step2-cascading-cove-mesa-agua-arena",
+    "aquaplay-mountain-lake-1542-circuito-agua"
+  ]
+}

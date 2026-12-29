@@ -1,0 +1,169 @@
+{
+  "id": 237,
+  "slug": "limpieza-natural-manchas-resina-madera-arenero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cubiertas-fundas-proteccion-arenero",
+  "title": "Cómo limpiar gotas de resina en areneros de pino",
+  "metaDescription": "Por qué el pino o abeto nuevo exuda resina natural con el calor de verano y cómo retirarla de forma segura con aceite vegetal antes de que manche la ropa.",
+  "primaryKeyword": "quitar resina de madera de pino en arenero",
+  "secondaryKeywords": [
+    "resina madera abeto arenero",
+    "quitar resina sin disolventes",
+    "madera nueva suelta resina"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"quitar resina de madera de pino en arenero\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "5 min",
+  "wordCount": 894,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las gotas de resina en areneros nuevos de pino o abeto aparecen de forma natural cuando el sol de verano calienta la madera. Para quitarlas sin usar disolventes tóxicos cerca de niños, enfría primero la gota con un cubito de hielo para raspar el exceso con espátula plástica y disuelve el resto frotando con aceite de oliva o aceite mineral.",
+  "sections": [
+    {
+      "id": "por-que-sale-resina-madera-nueva",
+      "heading": "Por qué los areneros de pino y abeto sueltan resina en verano",
+      "level": 2,
+      "paragraphs": [
+        "Ver gotas pegajosas de color ámbar sobre los bancos de un arenero recién montado no significa que la madera esté defectuosa. El pino y el abeto son coníferas ricas en bolsas internas de resina natural; cuando la temperatura exterior supera los 28–30 °C bajo sol directo, esa resina se licua y aflora por los nudos y vetas.",
+        "Es un fenómeno temporal más frecuente durante el primer verano de uso. Una vez que el bolsillo superficial de resina se vacía y endurece al aire, la tabla deja de supurar."
+      ],
+      "bullets": [
+        "No es tóxica al tacto, pero resulta muy pegajosa y mancha pantalones y pelo.",
+        "Nunca lijes una gota de resina fresca: solo conseguirás embozar la lija y extender el pringue por toda la tabla."
+      ]
+    },
+    {
+      "id": "metodo-natural-tres-pasos",
+      "heading": "Método natural en 3 pasos para quitar resina sin químicos",
+      "level": 2,
+      "paragraphs": [
+        "Evita aguarrás, acetona o disolventes industriales en muebles infantiles, ya que dejan vapores fuertes y decoloran el lasur protector. Con ingredientes de cocina puedes dejar el banco limpio en cinco minutos."
+      ],
+      "table": {
+        "caption": "Comparativa de métodos para retirar resina en madera infantil",
+        "headers": [
+          "Método",
+          "Seguridad infantil",
+          "Efectividad",
+          "Cuándo aplicarlo"
+        ],
+        "rows": [
+          [
+            "Cubito de hielo + espátula plástica",
+            "Total (100 % inocuo)",
+            "Alta para volumen grueso",
+            "Gota blanda o pegajosa al sol"
+          ],
+          [
+            "Aceite vegetal (oliva / girasol) + paño",
+            "Total (sin tóxicos)",
+            "Muy alta para película pegajosa",
+            "Tras raspar el exceso superficial"
+          ],
+          [
+            "Alcohol de limpieza / etílico 96°",
+            "Media (evapora rápido)",
+            "Alta, pero puede resecar barniz",
+            "Manchas antiguas cristalizadas"
+          ],
+          [
+            "Aguarrás / disolvente universal",
+            "Baja (tóxico en juguetes)",
+            "Alta, pero daña el lasur",
+            "Desaconsejado en areneros"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-hielo-y-aceite",
+      "heading": "Cómo aplicar hielo y aceite paso a paso (y limpiar la ropa)",
+      "level": 2,
+      "paragraphs": [
+        "Primero, apoya un cubito de hielo envuelto en una bolsa fina sobre la gota pegajosa durante 30 segundos. El frío cristaliza la resina al instante, permitiéndote levantar el grumo entero de una vez con una tarjeta de plástico vieja o espátula sin rayar la madera.",
+        "Después, impregna un paño de algodón con unas gotas de aceite de oliva, girasol o aceite de bebé y frota el cerco restante hasta que desaparezca lo pegajoso. Termina pasando un trapo con agua tibia y un poco de lavavajillas para retirar el brillo del aceite."
+      ],
+      "callout": {
+        "label": "Si la resina ya manchó una camiseta",
+        "text": "Aplica exactamente la misma regla en la ropa: congela la mancha para raspar el pegote, frota un poco de aceite vegetal para disolver la resina y lava después con lavavajillas líquido antes de meter a la lavadora."
+      }
+    },
+    {
+      "id": "sellar-nudos-y-prevenir-futuras-gotas",
+      "heading": "Cómo sellar los nudos para que no vuelva a salir resina",
+      "level": 2,
+      "paragraphs": [
+        "Si un nudo concreto del banco sigue exudando resina varios días seguidos bajo el sol, espera a que deje de gotear al atardecer, límpialo bien con un algodón humedecido en alcohol y aplica dos manos de goma laca o lasur al agua para exteriores sobre ese punto concreto.",
+        "Además, mantener bajado el toldo regulable o cubrir el arenero con su funda en las horas centrales de julio reduce el sobrecalentamiento de las tablas."
+      ],
+      "bullets": [
+        "Revisa los bancos una vez a la semana durante el primer mes de verano.",
+        "Cubre el banco con una toalla vieja si detectas un punto reciente antes de que jueguen los niños."
+      ]
+    },
+    {
+      "id": "resina-vs-tratamiento-autoclave",
+      "heading": "No confundas resina natural con manchas verdes de autoclave",
+      "level": 2,
+      "paragraphs": [
+        "En maderas tratadas en autoclave a presión pueden verse pequeñas motas blanquecinas o verdosas secas que no son pegajosas: son sales minerales del tratamiento protector. No intentan quitarse con aceite; basta con cepillarlas suavemente en seco o dejar que el sol y el aire las igualen."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Lasur Protector al Agua para Madera Exterior Infantil (Norma EN 71-3, 750 ml)",
+      "badge": "Sello seguro",
+      "bestFor": "Proteger y sellar bancos de arenero tras limpiar resina sin sustancias tóxicas",
+      "category": "Mantenimiento madera infantil",
+      "dimensions": "Bote de 750 ml (cubre ~8–10 m²)",
+      "material": "Resina acrílica al agua certificada para juguetes",
+      "sandCapacity": "N/A",
+      "ageRange": "Uso adultos",
+      "priceRange": "15 € – 24 €",
+      "keySpecs": [
+        "Cumple la normativa europea EN 71-3 de seguridad en juguetes",
+        "Acabado a poro abierto que no se desconcha ni hace película",
+        "Filtro UV para frenar el grisado del pino",
+        "Secado rápido en 2–3 horas sin olor fuerte"
+      ],
+      "pros": [
+        "Totalmente seguro si los niños apoyan manos o juguetes",
+        "Repela el agua de lluvia sin plastificar la madera"
+      ],
+      "cons": [
+        "Conviene dar una mano de repaso cada 2 años en climas muy soleados"
+      ],
+      "analysis": "Después de retirar las gotas de resina iniciales del pino nuevo, repasar los bancos con un lasur al agua certificado EN 71-3 sella los poros y protege la madera frente al sol y la lluvia.",
+      "queryES": "lasur madera exterior juguetes EN 71-3",
+      "queryUS": "non toxic water based wood sealer kids outdoor"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es peligrosa la resina de pino si un niño se la lleva a la boca?",
+      "answer": "En cantidades mínimas accidentales no es venenosa, aunque resulta muy pegajosa y amarga; límpiala de las manos con un poco de aceite de cocina y agua tibia con jabón."
+    },
+    {
+      "question": "¿Cuánto tiempo tarda un arenero nuevo en dejar de soltar resina?",
+      "answer": "Por lo general, tras las primeras cuatro o seis semanas de calor intenso en verano, los bolsillos superficiales se agotan y el exudado se detiene."
+    },
+    {
+      "question": "¿Puedo usar alcohol de quemar para limpiar todo el banco?",
+      "answer": "Úsalo solo de forma puntual con un bastoncillo sobre la mancha de resina seca, ya que en grandes superficies puede ablandar el barniz al agua original."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-cubiertas-impermeables-arenero",
+    "mejores-mallas-geotextiles-base-arenero",
+    "funda-impermeable-arenero-oxford-600d-120x120",
+    "funda-impermeable-arenero-150x150-heavy-duty"
+  ]
+}

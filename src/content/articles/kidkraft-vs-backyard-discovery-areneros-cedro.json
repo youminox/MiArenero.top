@@ -1,0 +1,240 @@
+{
+  "id": 278,
+  "slug": "kidkraft-vs-backyard-discovery-areneros-cedro",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "areneros-madera-jardin",
+  "title": "KidKraft vs Backyard Discovery: comparativa cedro",
+  "metaDescription": "Comparamos cara a cara los areneros de madera de cedro de KidKraft y Backyard Discovery: calidad de tablas, sombra UV, bancos de esquina y montaje.",
+  "primaryKeyword": "KidKraft vs Backyard Discovery areneros de cedro",
+  "secondaryKeywords": [
+    "kidkraft o backyard discovery",
+    "mejor arenero cedro amazon",
+    "comparativa areneros cedro"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison): posicionar \"KidKraft vs Backyard Discovery areneros de cedro\" con análisis profundo de productos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "KidKraft Outdoor Canopy 00130",
+    "Backyard Discovery Cedar Sandbox"
+  ],
+  "sandboxSpecBadge": {
+    "material": "Madera de cedro (Cunninghamia) pretratada",
+    "dimensions": "163 × 152 cm (KidKraft) vs 160 × 160 cm (Backyard)",
+    "sandKg": "250 – 340 kg",
+    "ageRange": "3 – 8 años"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-27",
+  "publishedAt": "2027-04-27",
+  "updatedAt": "2027-04-27",
+  "readTime": "8 min",
+  "wordCount": 1165,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "KidKraft y Backyard Discovery comparten una calidad muy similar en madera de cedro para exterior, pero se distinguen en el equipamiento: KidKraft Outdoor Canopy 00130 destaca por su techo alto con ventanas de malla ventilada y sus dos cubetas plásticas de esquina, mientras que Backyard Discovery apuesta por diseños amplios con bancos de esquina integrados y una estética más sobria y rústica.",
+  "comparisonTable": {
+    "caption": "Cara a cara: KidKraft Outdoor Canopy 00130 frente a Backyard Discovery Cedar Sandbox",
+    "headers": [
+      "Característica",
+      "KidKraft Outdoor Canopy 00130",
+      "Backyard Discovery Cedar Sandbox"
+    ],
+    "rows": [
+      [
+        "Madera",
+        "Cedro (Cunninghamia) pre-teñido",
+        "Cedro natural certificado"
+      ],
+      [
+        "Medidas exteriores",
+        "163 × 152 × 130 cm",
+        "160 × 160 × 23 cm (sin toldo) / 140+ con toldo"
+      ],
+      [
+        "Sombra integrada",
+        "Toldo fijo con malla lateral UV",
+        "Según versión (abierto o con cubierta/toldo)"
+      ],
+      [
+        "Asientos",
+        "Bordes perimetrales + 2 cubetas",
+        "4 bancos triangulares de esquina"
+      ],
+      [
+        "Funda y malla base",
+        "Ambas incluidas en la caja",
+        "Incluye malla base / lona según versión"
+      ],
+      [
+        "Capacidad arena",
+        "250 – 320 kg",
+        "250 – 350 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "KidKraft Outdoor Canopy Sandbox 00130 (Cedro con Techo y Cubetas)",
+      "badge": "Mejor con sombra",
+      "bestFor": "Jardines soleados donde buscas ventilación bajo techo, cubetas de agua y funda incluida",
+      "category": "Arenero grande de cedro con toldo",
+      "dimensions": "163 × 152 × 130 cm",
+      "material": "Madera de cedro + lona UV con malla lateral",
+      "sandCapacity": "250 – 320 kg (10 a 13 sacos)",
+      "ageRange": "3 a 8 años",
+      "priceRange": "190 € – 250 €",
+      "keySpecs": [
+        "Techo fijo elevado con paneles laterales de malla que dejan correr el aire",
+        "Dos cubetas plásticas extraíbles encajadas en las esquinas",
+        "Incluye cubierta textil protectora y malla geotextil inferior",
+        "Acabado suave sin astillas en tono miel cálido"
+      ],
+      "pros": [
+        "Excelente circulación de aire bajo el toldo en tardes calurosas",
+        "Las cubetas extraíbles permiten jugar con agua sin empapar la arena",
+        "Viene muy completo con funda y base en la caja"
+      ],
+      "cons": [
+        "El toldo fijo no baja hasta cerrar la caja; hay que poner la funda aparte"
+      ],
+      "analysis": "El KidKraft Outdoor Canopy 00130 es un arenero pensado para climas cálidos y familias con varios niños. Su gran acierto es combinar la calidez del cedro con un techo alto transpirable que da sombra real sin crear efecto horno debajo. Además, incluir dos cubetas de esquina y la cubierta protectora ahorra compras extra.",
+      "queryES": "KidKraft arenero madera toldo 00130",
+      "queryUS": "KidKraft Outdoor Sandbox with Canopy 00130"
+    },
+    {
+      "name": "Backyard Discovery Cedar Sandbox (Arenero de Cedro con Bancos)",
+      "badge": "Estética sobria",
+      "bestFor": "Jardines con sombra natural o bajo pérgola que buscan cedro robusto con bancos",
+      "category": "Arenero cuadrado de cedro",
+      "dimensions": "160 × 160 × 23 cm (aprox.)",
+      "material": "100 % madera de cedro natural resistente a podredumbre",
+      "sandCapacity": "250 – 350 kg",
+      "ageRange": "3 a 8 años",
+      "priceRange": "155 € – 220 €",
+      "keySpecs": [
+        "Cuatro amplios bancos de esquina triangulares integrados",
+        "Tablas gruesas de cedro pre-cortadas y pre-taladradas",
+        "Incluye malla base permeable y cubierta de lona (según edición)",
+        "Diseño limpio sin postes altos que tapen la vista del jardín"
+      ],
+      "pros": [
+        "Los cuatro asientos de esquina ofrecen mucho apoyo para sentarse cómodamente",
+        "Estética natural discreta que se integra bajo árboles o velas de sombra",
+        "Disponibilidad de app/guías 3D BILT en muchos modelos de la marca"
+      ],
+      "cons": [
+        "Sin techo propio en su versión abierta clásica",
+        "Menor disponibilidad en Amazon España frente a Amazon USA"
+      ],
+      "analysis": "Backyard Discovery es la gran competidora americana de KidKraft en parques y areneros de cedro. Sus modelos de arenero destacan por unos bancos de esquina muy sólidos —perfectos para que cuatro niños se sienten sin pisar la arena— y por unas instrucciones claras (a menudo compatibles con guías interactivas 3D). Si no necesitas toldo fijo, su perfil bajo resulta más discreto en el césped.",
+      "queryES": "Backyard Discovery arenero madera cedro",
+      "queryUS": "Backyard Discovery Cedar Sandbox wooden"
+    },
+    {
+      "name": "KidKraft Backyard Sandbox 150×150 cm (Alternativa directa sin techo)",
+      "badge": "Mismo formato",
+      "bestFor": "Comparar en igualdad de condiciones sin techo en Amazon España",
+      "category": "Arenero cuadrado de cedro",
+      "dimensions": "150 × 150 × 21 cm",
+      "material": "Madera de cedro certificada",
+      "sandCapacity": "250 – 320 kg",
+      "ageRange": "3 a 8 años",
+      "priceRange": "135 € – 175 €",
+      "keySpecs": [
+        "Cuatro asientos de esquina triangulares",
+        "Malla base y cubierta de lona incluidas",
+        "Fácil disponibilidad en Europa"
+      ],
+      "pros": [
+        "Más fácil de encontrar con envío rápido en España que Backyard Discovery",
+        "Precio muy competitivo en cedro"
+      ],
+      "cons": [
+        "Algo más pequeño (150 cm) que el Backyard de 160 cm"
+      ],
+      "analysis": "Si te gusta el formato abierto con bancos de esquina de Backyard Discovery pero compras desde España y no encuentras stock local, el KidKraft Backyard Sandbox ofrece exactamente la misma filosofía en cedro.",
+      "queryES": "KidKraft Backyard Sandbox arenero cedro 150",
+      "queryUS": "KidKraft Backyard Sandbox cedar 150"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calidad-cedro-y-tratamiento",
+      "heading": "Calidad del cedro: ¿hay diferencia real entre ambas marcas?",
+      "level": 2,
+      "paragraphs": [
+        "Tanto KidKraft como Backyard Discovery fabrican sus areneros con cedro (habitualmente Cunninghamia), una madera apreciada en mobiliario infantil por su ligereza, suavidad al tacto y resistencia natural a insectos y pudrición frente al abeto económico.",
+        "En grosores de tabla y herrajes están muy parejos. Ambas marcas entregan las piezas pre-taladradas y pre-teñidas de fábrica, aunque en climas muy soleados o lluviosos conviene aplicarles una mano de lasur protector al agua cada par de años para conservar el color cálido."
+      ],
+      "callout": {
+        "label": "Disponibilidad ES vs USA",
+        "text": "En Estados Unidos y Canadá ambas marcas compiten al mismo nivel en Amazon; en España y Europa, KidKraft tiene mucha mayor distribución oficial y repuestos más accesibles."
+      }
+    },
+    {
+      "id": "bancos-esquina-vs-cubetas-toldo",
+      "heading": "Bancos de esquina frente a techo ventilado y cubetas de agua",
+      "level": 2,
+      "paragraphs": [
+        "La elección práctica entre el KidKraft Canopy 00130 y el Backyard Discovery Cedar se resume en dos detalles: sombra y asientos. KidKraft apuesta por un techo alto con malla lateral y sacrifica los bancos triangulares para colocar dos cubetas de agua/juguetes en las esquinas.",
+        "Backyard Discovery prioriza cuatro asientos triangulares amplios en las esquinas y deja la parte superior despejada (en su modelo clásico), lo que resulta más cómodo si ya tienes una pérgola o un árbol que dé sombra."
+      ],
+      "bullets": [
+        "Para jardines a pleno sol sin árboles: KidKraft Outdoor Canopy 00130.",
+        "Para colocar bajo pérgola o vela de sombra con 4 niños sentados: Backyard Discovery o KidKraft Backyard.",
+        "Ambos requieren entre 10 y 13 sacos de arena de 25 kg para llenarse bien."
+      ]
+    },
+    {
+      "id": "montaje-y-experiencia-usuario",
+      "heading": "Montaje y herramientas necesarias",
+      "level": 2,
+      "paragraphs": [
+        "El montaje de un arenero abierto de Backyard Discovery lleva alrededor de 45 a 60 minutos con atornillador eléctrico. El KidKraft Canopy 00130, al llevar los cuatro postes altos y la estructura del tejadillo, requiere unos 90 minutos entre dos personas para cuadrar bien el techo."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-fundas",
+      "heading": "Cubiertas protectoras y drenaje de la base",
+      "level": 2,
+      "paragraphs": [
+        "Ninguno de los dos lleva fondo rígido de madera, lo cual es positivo para el drenaje de la lluvia. Asegúrate de instalar la malla geotextil incluida bien grapada bajo las tablas y de colocar un cubo o balón en el centro si tapas con lona elástica para que no se formen charcos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: KidKraft o Backyard Discovery",
+    "paragraphs": [
+      "Elige KidKraft Outdoor Canopy 00130 si vas a instalar el arenero en una zona soleada del jardín, quieres las dos cubetas de agua integradas y buscas envío y soporte sencillos en España o Europa.",
+      "Elige Backyard Discovery Cedar Sandbox si compras en Amazon USA/Latam, ya tienes sombra en tu patio y prefieres cuatro bancos de esquina amplios sin postes altos que rompan la vista del jardín.",
+      "En calidad de cedro, cualquiera de las dos marcas está muy por encima de los areneros económicos sin marca."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál de los dos resiste mejor la lluvia y los insectos?",
+      "answer": "Ambos utilizan madera de cedro con resistencia natural equivalente; la duración dependerá sobre todo de preparar una base drenante debajo y aplicar lasur protector cada 2 años."
+    },
+    {
+      "question": "¿Cuántos sacos de arena necesito para modelos de 150–160 cm?",
+      "answer": "Necesitarás entre 250 y 320 kg de arena de sílice lavada (de 10 a 13 sacos de 25 kg) para lograr una capa cómoda de unos 15 cm."
+    },
+    {
+      "question": "¿Las cubetas del KidKraft 00130 se pueden sacar para limpiar?",
+      "answer": "Sí, van encajadas en las esquinas superiores y se extraen fácilmente para vaciar el agua o lavar los moldes."
+    },
+    {
+      "question": "¿Incluyen la malla para el suelo?",
+      "answer": "Sí, tanto KidKraft como la mayoría de ediciones de Backyard Discovery incluyen tela geotextil base para colocar bajo la arena."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-areneros-infantiles-madera-jardin",
+    "mejores-areneros-madera-con-techo-tapa",
+    "outsunny-arenero-madera-techo-ajustable-118x118",
+    "kidkraft-arenero-barco-pirata-madera-00128"
+  ]
+}

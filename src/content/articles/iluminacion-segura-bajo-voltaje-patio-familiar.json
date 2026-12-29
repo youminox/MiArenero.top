@@ -1,0 +1,192 @@
+{
+  "id": 207,
+  "slug": "iluminacion-segura-bajo-voltaje-patio-familiar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cocinitas-barro-zonas-juego",
+  "title": "Iluminación exterior segura para jugar al atardecer",
+  "metaDescription": "Guirnaldas solares y focos LED IP65 de 12V sin cables accesibles ni bombillas calientes para alargar las tardes de verano en el jardín con seguridad.",
+  "primaryKeyword": "iluminación segura patio familiar con niños",
+  "secondaryKeywords": [
+    "luces solares seguras jardin",
+    "iluminar terraza con ninos",
+    "ip65 exterior seguridad"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"iluminación segura patio familiar con niños\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "6 min",
+  "wordCount": 991,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para iluminar el arenero, la cocinita de barro o el patio familiar sin riesgos eléctricos ni quemaduras, la opción más segura son las guirnaldas LED solares de policarbonato irrompible o sistemas de bajo voltaje de 12V–24V con protección mínima IP65 contra lluvia y salpicaduras. Instala siempre los puntos de luz por encima de 1,80 metros y sin cables sueltos por el suelo donde puedan tropezar.",
+  "sections": [
+    {
+      "id": "riesgos-iluminacion-convencional",
+      "heading": "Qué peligros evitar al iluminar zonas de juego infantil",
+      "level": 2,
+      "paragraphs": [
+        "En verano es habitual alargar el juego en el jardín hasta las diez de la noche, pero improvisar alargadores domésticos de 230V o guirnaldas de cristal fino sobre una zona con mesas de agua y mangueras introduce riesgos evitables.",
+        "Los cuatro puntos críticos con niños pequeños son: bombillas de vidrio que puedan romperse de un pelotazo, casquillos calientes al tacto, cables cruzando zonas de paso y enchufes bajos accesibles cerca de agua o barro."
+      ]
+    },
+    {
+      "id": "solar-vs-bajo-voltaje",
+      "heading": "Luces solares frente a sistemas LED de bajo voltaje (12V/24V)",
+      "level": 2,
+      "paragraphs": [
+        "La tecnología LED actual permite iluminar con luz cálida muy agradable sin emitir apenas calor y trabajando con tensiones seguras. Elegir entre energía solar autónoma o transformador de 12V/24V depende de cuántas horas de luz necesites:"
+      ],
+      "table": {
+        "caption": "Comparativa de sistemas de iluminación exterior seguros para patios con niños",
+        "headers": [
+          "Sistema",
+          "Voltaje / Riesgo",
+          "Grado IP recomendado",
+          "Mejor ubicación"
+        ],
+        "rows": [
+          [
+            "Guirnalda LED solar (policarbonato)",
+            "3V – 5V (cero riesgo)",
+            "IP65",
+            "Pérgolas, vallas y techos de arenero"
+          ],
+          [
+            "Focos LED 12V/24V con transformador",
+            "12V/24V (muy seguro)",
+            "IP65 – IP67",
+            "Fachada o árbol apuntando al patio"
+          ],
+          [
+            "Balizas solares clavadas en césped",
+            "1,2V – 3,7V (cero riesgo)",
+            "IP65",
+            "Bordes de caminos y macetas"
+          ],
+          [
+            "Alargador doméstico 230V + lámpara",
+            "230V (evitar con niños)",
+            "No apto si no es IP65 fijo",
+            "No usar cerca de agua o arena"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "grado-ip65-y-policarbonato",
+      "heading": "Por qué exigir IP65 y bombillas irrompibles de policarbonato",
+      "level": 2,
+      "paragraphs": [
+        "El código IP65 garantiza protección total frente al polvo (y granos de arena fina) y frente a chorros de agua desde cualquier ángulo, imprescindible si cerca hay una mesa de agua, riego automático o manguera.",
+        "Igualmente importante es que las bombillas estilo verbena sean de plástico policarbonato (S14 inastillable) y nunca de cristal tradicional: si un balón golpea la guirnalda, rebotará sin esparcir cristales sobre el arenero."
+      ],
+      "callout": {
+        "label": "Luz cálida frente a mosquitos",
+        "text": "Elige bombillas LED de tono cálido (2200K a 2700K): además de crear un ambiente acogedor antes de ir a dormir, atraen bastantes menos insectos voladores que los focos blancos fríos de 6000K."
+      }
+    },
+    {
+      "id": "altura-y-cableado-seguro",
+      "heading": "Altura de instalación y cómo ocultar cables",
+      "level": 2,
+      "paragraphs": [
+        "Cuelga las guirnaldas siempre por encima de 1,80–2,00 metros de altura para que ningún niño alcance a tirar de ellas con un rastrillo o salto.",
+        "Si utilizas un sistema de 12V/24V enchufado en el porche, fija el cable grapado por el rodapié o valla y coloca el transformador en un enchufe exterior con tapa estanca IP55 a más de 1,5 metros del suelo."
+      ],
+      "bullets": [
+        "En paneles solares, sitúa la placa orientada al sur sin sombra de árboles.",
+        "Evita balizas bajas de plástico duro justo al borde del arenero donde puedan pisarse descalzos.",
+        "Recoge las guirnaldas temporales si anuncian granizo o vendaval fuerte."
+      ]
+    },
+    {
+      "id": "iluminar-cocinita-o-arenero",
+      "heading": "Ideas prácticas para iluminar el arenero o la cocinita de barro",
+      "level": 2,
+      "paragraphs": [
+        "Una guirnalda solar rodeando los postes del tejadillo del arenero o un aplique solar con sensor crepuscular fijado en la pared sobre la cocinita de barro bastan para ofrecer visibilidad limpia entre las 20:30 y las 22:00 sin deslumbrar a los vecinos ni molestar el descanso.",
+        "Si además añades un par de balizas solares suaves marcando el camino desde la puerta de la casa hasta la zona de juegos, los niños verán perfectamente los escalones o bordes de madera al recoger sus juguetes antes de cenar."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Guirnalda LED Exterior Solar IP65 Bombillas Irrompibles S14 (10–15 m)",
+      "badge": "Más segura",
+      "bestFor": "Iluminar pérgolas, vallas o el techo del arenero sin ningún cable de corriente",
+      "category": "Guirnalda solar LED",
+      "dimensions": "10 a 15 metros",
+      "material": "Policarbonato irrompible + cable goma",
+      "sandCapacity": "Autonomía 8–10 horas",
+      "ageRange": "Instalación adulta",
+      "priceRange": "20 € – 34 €",
+      "keySpecs": [
+        "Bombillas de plástico S14 resistentes a golpes y caídas",
+        "Protección IP65 frente a lluvia y riego",
+        "Luz cálida 2700K que no quema al tacto y atrae menos insectos"
+      ],
+      "pros": [
+        "Cero riesgo eléctrico al funcionar con batería solar de bajo voltaje",
+        "Se enciende sola al anochecer"
+      ],
+      "cons": [
+        "En semanas muy nubladas de invierno carga menos horas"
+      ],
+      "analysis": "La solución más limpia para patios familiares: no requiere enchufes, no calienta las bombillas y no rompe si recibe un pelotazo.",
+      "queryES": "guirnalda luces solar exterior ip65 bombillas irrompibles",
+      "queryUS": "solar string lights shatterproof outdoor ip65"
+    },
+    {
+      "name": "Aplique / Foco Solar Exterior LED IP65 Luz Cálida con Sensor",
+      "badge": "Para pared",
+      "bestFor": "Dar luz directa desde arriba sobre la cocinita de barro o zona de juegos",
+      "category": "Foco solar de pared",
+      "dimensions": "Compacto 15–20 cm",
+      "material": "ABS anti-UV IP65",
+      "sandCapacity": "Iluminación amplia 120°",
+      "ageRange": "Instalación en altura",
+      "priceRange": "16 € – 26 €",
+      "keySpecs": [
+        "Fijación en altura fuera del alcance infantil",
+        "Modo tenue continuo o encendido por movimiento",
+        "Sin cables ni obras"
+      ],
+      "pros": [
+        "Ilumina muy bien encimeras y rincones concretos",
+        "Instalación en cinco minutos con dos tacos o cinta exterior"
+      ],
+      "cons": [
+        "Necesita pared o poste soleado durante el día"
+      ],
+      "analysis": "Ideal si tu cocinita de barro o mesa de agua está pegada a un muro de terraza y quieres luz cenital sin cables.",
+      "queryES": "foco solar exterior pared ip65 luz calida",
+      "queryUS": "warm white solar wall light outdoor ip65"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se calientan las bombillas LED de las guirnaldas exteriores?",
+      "answer": "No, las bombillas LED de bajo voltaje apenas generan calor residual y pueden tocarse sin riesgo de quemaduras, a diferencia de las antiguas bombillas incandescentes."
+    },
+    {
+      "question": "¿Qué grado de protección contra el agua necesito cerca de una mesa de agua?",
+      "answer": "Como mínimo IP65 para resistir lluvia, riego y salpicaduras directas de manguera sin cortocircuitos ni filtraciones."
+    },
+    {
+      "question": "¿Las luces cálidas atraen menos mosquitos?",
+      "answer": "Sí, los tonos cálidos (2200K–2700K) atraen significativamente menos mosquitos y polillas que la luz blanca fría o azulada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cocinitas-exterior-barro-mud-kitchen",
+    "mejores-mesas-picnic-infantiles-arenero-oculto",
+    "plum-discovery-mud-pie-kitchen-cocinita-barro",
+    "tp-toys-deluxe-wooden-mud-kitchen"
+  ]
+}

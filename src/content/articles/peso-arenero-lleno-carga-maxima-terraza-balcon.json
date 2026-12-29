@@ -1,0 +1,218 @@
+{
+  "id": 39,
+  "slug": "peso-arenero-lleno-carga-maxima-terraza-balcon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "areneros-plastico-conchas",
+  "title": "Peso de un arenero lleno: límite seguro en terrazas",
+  "metaDescription": "Cálculo real de carga en kg/m² (arena seca vs. saturada por lluvia) frente al límite estructural habitual de 200 kg/m² en balcones, pisos y áticos.",
+  "primaryKeyword": "cuánto pesa un arenero lleno en una terraza",
+  "secondaryKeywords": [
+    "carga maxima balcon kg m2",
+    "se puede poner arenero en atico",
+    "peso arena mojada terraza"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"cuánto pesa un arenero lleno en una terraza\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min",
+  "wordCount": 1249,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un arenero compacto de plástico lleno pesa entre 75 y 140 kg totales, lo que supone una carga de 120 a 190 kg/m². Como la normativa española para terrazas y balcones fija la sobrecarga de uso en 200 kg/m², los modelos pequeños de concha o tortuga suelen ser seguros, mientras que las cajas grandes de madera mojada superan ese umbral.",
+  "sections": [
+    {
+      "id": "normativa-sobrecarga-terrazas",
+      "heading": "Qué peso soporta una terraza o balcón según la normativa",
+      "level": 2,
+      "paragraphs": [
+        "En España, el Código Técnico de la Edificación (CTE DB-SE-AE) fija una sobrecarga de uso de 200 kg/m² para balcones, terrazas y áticos transitables. En edificios anteriores a 1980 el margen real puede ser menor si el voladizo carece de refuerzo perimetral.",
+        "Ese límite no implica un colapso inmediato con 205 kg, pero marca la frontera donde aparecen fisuras en baldosas o en la tela asfáltica. Recuerda sumar al arenero el peso de los niños y el mobiliario cercano."
+      ],
+      "bullets": [
+        "Terraza apoyada sobre vivienda inferior: distribuye mejor la carga si colocas el arenero cerca de un pilar o muro de carga.",
+        "Balcón en voladizo (vuelo hacia la calle): es el punto más sensible; evita concentrar más de 150 kg/m² en el borde exterior.",
+        "Áticos con suelo técnico o tarima sobre plots: comprueba la resistencia puntual de las patas regulables para que no punzonen la tela asfáltica."
+      ]
+    },
+    {
+      "id": "tabla-peso-seco-mojado",
+      "heading": "Peso real de un arenero lleno: arena seca frente a arena saturada",
+      "level": 2,
+      "paragraphs": [
+        "El problema surge tras una tormenta si el arenero no lleva tapa: la arena de sílice seca pesa unos 1.500 kg/m³, pero saturada de agua alcanza los 1.950 kg/m³, un 30 % más de masa sobre la misma superficie.",
+        "En la tabla comparamos el peso total (caja + arena + agua) y la carga por metro cuadrado con una capa de 12 cm."
+      ],
+      "table": {
+        "caption": "Comparativa de peso total y carga en kg/m² según el tipo de arenero (capa de 12 cm)",
+        "headers": [
+          "Modelo / Formato",
+          "Superficie de apoyo",
+          "Peso con arena seca",
+          "Peso saturado por lluvia",
+          "Carga máxima (kg/m²)"
+        ],
+        "rows": [
+          [
+            "Concha simple (87×78 cm)",
+            "0,55 m²",
+            "85 kg (3 sacos + caja)",
+            "110 kg",
+            "154 – 200 kg/m²"
+          ],
+          [
+            "Tortuga plástico (98×110 cm)",
+            "0,80 m²",
+            "118 kg (4,5 sacos + caja)",
+            "152 kg",
+            "147 – 190 kg/m²"
+          ],
+          [
+            "Mesa sensorial agua/arena",
+            "0,65 m² (en 4 patas)",
+            "45 kg (arena + agua)",
+            "45 kg (con tapón)",
+            "Carga puntual en patas"
+          ],
+          [
+            "Arenero madera 120×120 cm",
+            "1,44 m²",
+            "225 kg (8 sacos + madera)",
+            "290 kg",
+            "156 – 201 kg/m²"
+          ],
+          [
+            "Arenero madera 150×150 cm",
+            "2,25 m²",
+            "365 kg (13 sacos + madera)",
+            "470 kg",
+            "162 – 209 kg/m²"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-repartir-carga-seguridad",
+      "heading": "Cómo colocar el arenero en terraza para no concentrar la carga",
+      "level": 2,
+      "paragraphs": [
+        "En pisos, repartir la carga importa tanto como los kilos totales. Un arenero con patas estrechas apoya todo el peso en pocos centímetros cuadrados y puede marcar el gres o dañar la lámina impermeable.",
+        "Apoya la base sobre losetas de caucho reciclado de 2 cm o un tablero fenólico marino de 15 mm que sobresalga 10 cm por cada lado para ampliar el reparto."
+      ],
+      "callout": {
+        "label": "Regla de oro en pisos urbanos",
+        "text": "Mantén la profundidad de arena entre 8 y 10 cm en terrazas y balcones. Ahorras un 30 % de peso frente a los 15 cm habituales de jardín y sigues estando por debajo de 140 kg/m²."
+      }
+    },
+    {
+      "id": "peligro-agua-estancada-drenaje",
+      "heading": "Por qué la tapa rígida es obligatoria en un balcón",
+      "level": 2,
+      "paragraphs": [
+        "En un jardín, el agua de lluvia se filtra por la malla geotextil. En una terraza embaldosada, queda retenida dentro de la caja si no hay cubierta, convirtiendo la arena en un lastre pesado y húmedo.",
+        "Además del sobrepeso, la arena empapada tarda días en secarse y genera moho. Por eso en pisos conviene elegir modelos con tapa rígida o fundas bien tensadas."
+      ],
+      "bullets": [
+        "Tapa rígida de encaje (tipo tortuga o concha): impide que entre agua de lluvia y añade apenas 2 o 3 kg al conjunto.",
+        "No perfores el fondo de un arenero de plástico en terraza: si sale barro fino, acabarás atascando el desagüe del balcón.",
+        "Si tras una tormenta entra agua, retira la arena húmeda de la superficie o deja la tapa entreabierta al sol antes de añadir más peso."
+      ]
+    },
+    {
+      "id": "alternativas-ligeras-balcones-pequenos",
+      "heading": "Alternativas ligeras si tu balcón es muy estrecho o antiguo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el balcón mide menos de 1 metro de fondo o pertenece a una finca antigua con vigas de madera, conviene descartar las cajas tradicionales de más de 100 kg y apostar por formatos elevados o de carga reducida.",
+        "Una mesa sensorial con compartimentos divididos utiliza apenas 15 a 20 kg de arena y unos 10 litros de agua, manteniéndose siempre por debajo de los 45 kg totales. Otra opción práctica es llenar solo una mitad de un arenero de concha doble (unos 50–60 kg de arena) y usar la otra mitad como cubierta protectora cuando terminen de jugar."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Little Tikes Tortuga Arenero con Tapa (Turtle Sandbox)",
+      "badge": "Más seguro en terraza",
+      "bestFor": "Terrazas y balcones que necesitan tapa rígida hermética y peso controlado",
+      "category": "Arenero plástico con tapa",
+      "dimensions": "109 × 98 × 30 cm",
+      "material": "Polietileno rotomoldeado resistente a UV",
+      "sandCapacity": "Hasta 68 kg (ideal llenar con 50–75 kg en piso)",
+      "ageRange": "1 a 5 años",
+      "priceRange": "55 € – 75 €",
+      "keySpecs": [
+        "Tapa con forma de caparazón que sella frente a lluvia y mascotas",
+        "Base cerrada que retiene la arena sin manchar las baldosas",
+        "Asientos moldeados en las cuatro patas exteriores",
+        "Peso en vacío de apenas 5 kg para moverlo fácilmente"
+      ],
+      "pros": [
+        "Con 3 sacos de 25 kg queda listo y se mantiene en unos 120 kg/m²",
+        "Cero filtraciones de agua si se deja bien tapado",
+        "Muy fácil de vaciar y limpiar antes del invierno"
+      ],
+      "cons": [
+        "Capacidad justa si juegan dos niños mayores de 4 años a la vez"
+      ],
+      "analysis": "Para pisos y áticos, la tortuga de Little Tikes es la referencia más sensata por su base cerrada y tapa rígida, que evitan sobrepeso por lluvia y fugas de arena al sumidero. Con 2 o 3 sacos (50–75 kg) queda funcional por debajo de 120 kg/m².",
+      "queryES": "Little Tikes tortuga arenero con tapa",
+      "queryUS": "Little Tikes Turtle Sandbox with cover"
+    },
+    {
+      "name": "Step2 Mesa de Agua y Arena Cascading Cove",
+      "badge": "Opción ultraligera",
+      "bestFor": "Balcones estrechos o edificios antiguos con límite estricto de carga",
+      "category": "Mesa sensorial agua y arena",
+      "dimensions": "91 × 66 × 74 cm",
+      "material": "Plástico de doble pared resistente",
+      "sandCapacity": "10 – 15 kg de arena + 12 L de agua",
+      "ageRange": "18 meses a 5 años",
+      "priceRange": "85 € – 115 €",
+      "keySpecs": [
+        "Peso total cargada inferior a 40 kg",
+        "Incluye tapa rígida que sirve de pista de juego",
+        "Tapón de vaciado rápido para el compartimento de agua",
+        "Sombrilla incluida para proteger del sol directo"
+      ],
+      "pros": [
+        "Carga mínima apta para cualquier balcón o tarima",
+        "Los niños juegan de pie sin sentarse sobre suelo frío",
+        "Se recoge y limpia en menos de cinco minutos"
+      ],
+      "cons": [
+        "No permite enterrar los pies ni excavar grandes túneles"
+      ],
+      "analysis": "Si dudas de la resistencia de tu balcón, la mesa Step2 Cascading Cove elimina el problema: trabaja con 15 kg de arena y agua, manteniéndose por debajo de 40 kg totales e incluye sombrilla y tapa.",
+      "queryES": "Step2 mesa agua y arena Cascading Cove",
+      "queryUS": "Step2 Cascading Cove Sand and Water Table"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner un arenero de madera de 150×150 cm en un ático?",
+      "answer": "No es recomendable sin consultar antes los planos o a un arquitecto técnico. Lleno de arena seca pesa unos 365 kg y, si se moja, roza los 470 kg, superando los 200 kg/m² estándar cuando entran dos niños."
+    },
+    {
+      "question": "¿Cuánto pesa un saco de arena de sílice cuando se moja?",
+      "answer": "Un saco de 25 kg de arena seca puede absorber entre 7 y 8 litros de agua si queda a la intemperie, pasando a pesar unos 32–33 kg."
+    },
+    {
+      "question": "¿Es mejor poner el arenero pegado a la pared o junto a la barandilla?",
+      "answer": "Siempre pegado a la pared de fachada o cerca de un pilar. En los balcones en voladizo, el momento flector es mayor en el borde de la barandilla y menor junto al muro de apoyo."
+    },
+    {
+      "question": "¿Qué hago si el suelo de mi terraza tiene tarima de madera o césped artificial?",
+      "answer": "Coloca debajo una plancha fina de caucho o tablero hidrófugo para repartir el peso y evitar que la humedad retenida bajo la base pudra la tarima o aplaste el césped."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-areneros-plastico-con-tapa-ninos",
+    "mejores-areneros-concha-doble-agua-arena",
+    "little-tikes-turtle-sandbox-arenero-tortuga",
+    "step2-naturally-playful-sandbox-ii"
+  ]
+}

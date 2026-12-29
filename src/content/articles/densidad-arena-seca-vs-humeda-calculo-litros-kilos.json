@@ -1,0 +1,205 @@
+{
+  "id": 50,
+  "slug": "densidad-arena-seca-vs-humeda-calculo-litros-kilos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arena-infantil-silice-cinetica",
+  "title": "Densidad de la arena seca vs húmeda: litros a kilos",
+  "metaDescription": "Tabla de conversión precisa de metros cúbicos y litros a kilogramos según tipo de grano y humedad para acertar siempre al comprar sacos.",
+  "primaryKeyword": "densidad de la arena seca y húmeda kg por litro",
+  "secondaryKeywords": [
+    "cuanto pesa un litro de arena",
+    "pasar m3 a kilos arena",
+    "peso arena mojada arenero"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"densidad de la arena seca y húmeda kg por litro\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min",
+  "wordCount": 1174,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La arena de sílice seca tiene una densidad media de 1,45 a 1,55 kg por litro (1.450–1.550 kg/m³), mientras que la arena húmeda sube a 1,75–1,95 kg por litro y la saturada de agua alcanza los 2,05 kg/L. Para convertir el volumen de tu arenero en kilos, multiplica los litros totales por 1,5 si compras sacos secos.",
+  "sections": [
+    {
+      "id": "por-que-cambia-densidad-humedad",
+      "heading": "Por qué el agua cambia tanto el peso por litro de arena",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el cuarzo sólido tiene una densidad real de 2,65 kg/L, la arena suelta nunca es un bloque macizo: entre grano y grano queda aproximadamente un 35 % a 40 % de espacio vacío lleno de aire. Por eso un litro de arena de sílice seca pesa en torno a 1,5 kg y no 2,65 kg.",
+        "Cuando llueve o riegas el arenero para moldear castillos, el agua desplaza el aire de esos huecos intersticiales. Al no expandirse el volumen exterior de los granos de sílice, cada litro pasa a contener el mismo peso mineral más varios cientos de gramos de agua retenida, disparando el peso total del conjunto."
+      ]
+    },
+    {
+      "id": "tabla-densidades-segun-grano-humedad",
+      "heading": "Tabla de densidades: litros y metros cúbicos a kilogramos",
+      "level": 2,
+      "paragraphs": [
+        "No todas las arenas pesan lo mismo ni absorben el agua de igual forma. La siguiente tabla recoge los valores medios de densidad aparente utilizados para calcular cargas en areneros infantiles, jardinería y cálculo estructural."
+      ],
+      "table": {
+        "caption": "Conversión de volumen a peso según el estado de la arena",
+        "headers": [
+          "Estado o tipo de arena",
+          "Densidad (kg/L)",
+          "Peso de 1 m³",
+          "Volumen de 1 saco (25 kg)"
+        ],
+        "rows": [
+          [
+            "Sílice lavada seca (saco nuevo)",
+            "1,50 kg/L",
+            "1.500 kg",
+            "16,6 litros"
+          ],
+          [
+            "Arena muy fina seca (sin compactar)",
+            "1,40 kg/L",
+            "1.400 kg",
+            "17,8 litros"
+          ],
+          [
+            "Arena húmeda lista para moldear",
+            "1,80 kg/L",
+            "1.800 kg",
+            "13,9 litros"
+          ],
+          [
+            "Arena saturada tras lluvia intensa",
+            "2,05 kg/L",
+            "2.050 kg",
+            "12,2 litros"
+          ],
+          [
+            "Arena de río compactada",
+            "1,90 kg/L",
+            "1.900 kg",
+            "13,1 litros"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "formulas-conversion-practica",
+      "heading": "Fórmulas rápidas para pasar litros y m³ a sacos de 25 kg",
+      "level": 2,
+      "paragraphs": [
+        "Si el fabricante de tu arenero indica la capacidad en litros en lugar de kilos —algo muy habitual en conchas de plástico o mesas de juego—, puedes hacer la conversión exacta en diez segundos con una calculadora básica."
+      ],
+      "bullets": [
+        "De litros a kilos (arena seca): Kilos = Litros × 1,5. Por ejemplo, una concha de 100 litros necesita unos 150 kg (6 sacos de 25 kg).",
+        "De metros cúbicos a kilos: Kilos = Largo (m) × Ancho (m) × Profundidad (m) × 1.500.",
+        "De kilos a número de sacos comerciales: divide los kilos resultantes entre 25 y redondea siempre al entero superior."
+      ]
+    },
+    {
+      "id": "error-pesar-arena-mojada",
+      "heading": "El error de calcular el peso con arena mojada en terrazas",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a instalar un arenero en un jardín sobre tierra firme, que la arena pase de 200 kg a 270 kg tras una tormenta no supone ningún problema. Sin embargo, cuando el arenero se coloca en un balcón, una terraza volada o un ático, esa diferencia de densidad es crítica.",
+        "La arena saturada pesa un 35 % más que la arena seca de saco. Además, si no cuenta con una base drenante adecuada, el agua estancada en el fondo añade carga muerta extra sobre el forjado. Mantener el arenero tapado cuando no se usa evita que la arena acumule ese sobrepeso innecesario."
+      ],
+      "callout": {
+        "label": "Regla para terrazas y áticos",
+        "text": "Calcula siempre la carga máxima sobre el forjado usando la densidad de arena saturada (2,0 kg/L) más el peso de la caja y los niños, y no superes el límite estructural de tu vivienda."
+      }
+    },
+    {
+      "id": "elegir-granulometria-y-formato-compra",
+      "heading": "Cómo leer las etiquetas: sacos por kilos frente a sacos por litros",
+      "level": 2,
+      "paragraphs": [
+        "En tiendas de bricolaje y portales online conviven dos sistemas de etiquetado. Los sacos de arena de sílice infantil suelen venderse por peso neto (15 kg, 20 kg o 25 kg), mientras que algunos sustratos y áridos decorativos se etiquetan por volumen en litros (15 L o 20 L).",
+        "Ten en cuenta que un saco de 25 kg de arena húmeda de obra ocupa menos volumen real (unos 13–14 litros) que un saco de 25 kg de arena de sílice secada al horno (unos 16,5 litros). Por eso la arena de juego certificada seca rinde más volumen útil por cada kilo que pagas."
+      ],
+      "bullets": [
+        "Compara siempre el precio por litro útil cuando evalúes marcas secadas al horno frente a sacos húmedos.",
+        "Si compras a granel en big bag, ten presente que puede llegar con algo de humedad ambiental y pesar más por metro cúbico."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Arena de Sílice Lavada y Secada al Horno (Saco 25 kg / ~16,5 L)",
+      "badge": "Rendimiento exacto",
+      "bestFor": "Calcular el relleno sin sorpresas de humedad ni peso extra",
+      "category": "Arena de sílice infantil",
+      "dimensions": "25 kg netos (~16,5 litros de volumen)",
+      "material": "Sílice natural seca granulometría 0,2–0,8 mm",
+      "sandCapacity": "25 kg por unidad",
+      "ageRange": "Todas las edades",
+      "priceRange": "8 € – 14 € por saco",
+      "keySpecs": [
+        "Secado térmico en horno para garantizar 0 % de humedad inicial",
+        "Densidad estable de 1,5 kg/L para cálculos exactos",
+        "Libre de finos arcillosos que retienen agua en exceso"
+      ],
+      "pros": [
+        "Rinde más volumen por kilo que la arena almacenada a la intemperie",
+        "Fácil de verter y nivelar sin apelmazarse en el saco"
+      ],
+      "cons": [
+        "Conviene humedecerla ligeramente tras verterla si los niños quieren hacer figuras el primer día"
+      ],
+      "analysis": "Al venir secada al horno y envasada en plástico estanco, esta arena mantiene una densidad constante de 1,5 kg por litro. Eso te permite aplicar la fórmula matemática sin miedo a quedarte corto por haber pagado agua incluida en el peso del saco.",
+      "queryES": "arena silice lavada arenero 25 kg",
+      "queryUS": "washed play sand 50 lb bag"
+    },
+    {
+      "name": "Malla Geotextil Drenante para Base de Arenero (2×2 m)",
+      "badge": "Control de humedad",
+      "bestFor": "Evitar que la arena se sature de agua y duplique su peso",
+      "category": "Accesorios de montaje",
+      "dimensions": "200 × 200 cm (recortable)",
+      "material": "Polipropileno no tejido permeable",
+      "sandCapacity": "Compatible con cualquier volumen",
+      "ageRange": "Instalación adulta",
+      "priceRange": "10 € – 18 €",
+      "keySpecs": [
+        "Deja pasar el agua de lluvia hacia el subsuelo sin arrastrar arena",
+        "Bloquea el crecimiento de malas hierbas y la mezcla con barro",
+        "Resistente a la putrefacción bajo humedad continua"
+      ],
+      "pros": [
+        "Mantiene la arena seca más tiempo y reduce su peso tras llover",
+        "Fácil de grapar o fijar bajo el marco de madera"
+      ],
+      "cons": [
+        "No sustituye a una funda superior para evitar que entre lluvia directa"
+      ],
+      "analysis": "Colocar una lámina geotextil permeable en el fondo evita que el agua quede estancada convirtiendo la base en una masa saturada de 2 kg por litro. Además, impide que las lombrices o las raíces suban desde el césped y ensucien el relleno.",
+      "queryES": "malla geotextil base arenero infantil",
+      "queryUS": "landscape fabric sandbox liner"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto pesa 1 litro de arena seca frente a 1 litro de agua?",
+      "answer": "Un litro de agua pesa exactamente 1 kg, mientras que un litro de arena de sílice seca pesa entre 1,45 y 1,55 kg. Es decir, la arena es aproximadamente un 50 % más pesada que el agua a igualdad de volumen."
+    },
+    {
+      "question": "¿Cuánto pesa 1 metro cúbico de arena húmeda?",
+      "answer": "Un metro cúbico (1.000 litros) de arena húmeda pesa entre 1.750 y 1.950 kg, y puede superar los 2.000 kg si está completamente saturada de agua."
+    },
+    {
+      "question": "¿Cuántos litros son un saco de 25 kg de arena?",
+      "answer": "Si la arena está seca y suelta, un saco de 25 kg equivale a unos 16,5 o 17 litros. Si el saco contiene arena húmeda, el mismo peso ocupará solo entre 13 y 14 litros."
+    },
+    {
+      "question": "¿La arena se vuelve más ligera cuando la esponjas con el rastrillo?",
+      "answer": "El peso total de la arena en el arenero no cambia, pero al airearla aumenta ligeramente su volumen aparente porque introduces aire entre los granos, reduciendo temporalmente la densidad por litro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejor-arena-para-arenero-infantil-sacos",
+    "mejor-arena-cinetica-kits-moldeables-ninos",
+    "arena-silice-lavada-infantil-25kg-en71",
+    "quikrete-premium-play-sand-50lb"
+  ]
+}

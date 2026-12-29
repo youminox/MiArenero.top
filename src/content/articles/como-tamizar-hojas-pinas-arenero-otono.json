@@ -1,0 +1,194 @@
+{
+  "id": 111,
+  "slug": "como-tamizar-hojas-pinas-arenero-otono",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cubiertas-fundas-proteccion-arenero",
+  "title": "Cómo tamizar hojas, piñas y ramitas en 5 minutos",
+  "metaDescription": "Técnica rápida con rastrillo de púas finas y criba metálica de 6 mm para dejar la arena impecable cada fin de semana en jardines con árboles.",
+  "primaryKeyword": "cómo limpiar hojas secas y ramas del arenero",
+  "secondaryKeywords": [
+    "limpiar hojas arenero rapido",
+    "cribar arena jardin facil",
+    "mantenimiento semanal arenero"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"cómo limpiar hojas secas y ramas del arenero\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "6 min",
+  "wordCount": 1082,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar hojas secas, piñas y ramitas de un arenero en cinco minutos, pasa primero un rastrillo flexible de púas finas por la superficie para juntar los restos grandes, y después criba los primeros 5 cm de arena con un tamiz metálico de malla de 4 a 6 mm colocado sobre un cubo o carretilla.",
+  "sections": [
+    {
+      "id": "por-que-limpiar-restos-vegetales",
+      "heading": "Por qué no conviene dejar hojas ni piñas enterradas en la arena",
+      "level": 2,
+      "paragraphs": [
+        "Si tu arenero está bajo pinos, encinas o árboles caducifolios, basta descuidar la tapa una tarde ventosa para que la caja se llene de acículas, hojas secas y restos de corteza. El problema no es solo estético: cuando la materia orgánica se entierra y se moja con la lluvia, empieza a descomponerse.",
+        "Esa mezcla de hojas podridas y arena húmeda oscurece el sílice, retiene mal olor, atrae tijeretas u hormigas y empeora el drenaje de la capa superior."
+      ]
+    },
+    {
+      "id": "elegir-malla-criba-adecuada",
+      "heading": "Qué tamaño de malla necesita tu criba según la suciedad",
+      "level": 2,
+      "paragraphs": [
+        "Usar un colador de cocina pequeño convierte la limpieza de un arenero de 120×120 cm en una tarea interminable, mientras que una criba de obra demasiado abierta deja pasar acículas de pino y piedrecillas.",
+        "La tabla siguiente resume el paso de malla ideal según lo que necesites retirar."
+      ],
+      "table": {
+        "caption": "Paso de malla recomendado para tamizar arena de arenero infantil",
+        "headers": [
+          "Tipo de suciedad",
+          "Paso de malla ideal",
+          "Herramienta recomendada",
+          "Velocidad de trabajo"
+        ],
+        "rows": [
+          [
+            "Hojas grandes, piñas y juguetes",
+            "Rastrillado superficial",
+            "Rastrillo escoba de púas flexibles",
+            "Muy rápida (1–2 min)"
+          ],
+          [
+            "Acículas de pino, ramitas y grava",
+            "4 – 6 mm",
+            "Tamiz redondo de jardín Ø 35–40 cm",
+            "Rápida (4–5 min)"
+          ],
+          [
+            "Arena húmeda apelmazada",
+            "8 – 10 mm",
+            "Criba metálica rectangular sobre marco",
+            "Media (requiere arena seca)"
+          ],
+          [
+            "Excrementos secos o colillas",
+            "3 – 4 mm",
+            "Pala criba metálica tipo playa/detector",
+            "Puntual y muy higiénica"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rutina-rapida-5-minutos",
+      "heading": "Rutina semanal en 3 pasos para dejar la arena como nueva",
+      "level": 2,
+      "paragraphs": [
+        "El secreto para tardar cinco minutos y no media hora es tamizar siempre con la arena seca en superficie. Si acaba de llover, la arena mojada se pega a los alambres de la criba y bloquea la malla al segundo palazo.",
+        "Sigue este orden de trabajo cada domingo antes de colocar la funda protectora:"
+      ],
+      "bullets": [
+        "Paso 1 (Barrido superficial): pasa un rastrillo de jardín ligero con muy poca presión dibujando líneas paralelas hacia una esquina; las púas arrastran hojas y piñas dejando caer la arena limpia.",
+        "Paso 2 (Tamizado por sectores): con una pala ancha, echa dos paladas en el tamiz circular de 5 mm moviéndolo en vaivén lateral directamente dentro del arenero para no sacar arena fuera.",
+        "Paso 3 (Vaciado y aireado): vuelca los restos retenidos en la criba al cubo de compost y da un rastrillado final para nivelar y airear la superficie al sol."
+      ],
+      "callout": {
+        "label": "Truco con arenero bajo pinos",
+        "text": "Si tienes pinos cerca, el viento cuela acículas por debajo de los bordes de las lonas sueltas. Usa una funda con cordón elástico perimetral o coloca una red antigatos fina encima de la tapa rígida."
+      }
+    },
+    {
+      "id": "error-usar-soplador-hojas",
+      "heading": "Por qué no debes usar un soplador de hojas sobre el arenero",
+      "level": 2,
+      "paragraphs": [
+        "Muchos padres prueban a pasar el soplador de hojas por encima de la caja de arena para ahorrar tiempo. En la práctica, el chorro de aire levanta una nube de sílice por todo el jardín, vacía las esquinas del arenero y entierra las ramitas más pesadas debajo de la arena suelta.",
+        "El único momento en que el soplador resulta útil es antes de destapar el arenero: úsalo para barrer las hojas acumuladas encima de la funda impermeable o de los bancos de madera antes de levantar la cubierta."
+      ]
+    },
+    {
+      "id": "desinfeccion-natural-tras-limpieza",
+      "heading": "Aireado al sol y desinfección ligera tras el tamizado",
+      "level": 2,
+      "paragraphs": [
+        "Una vez retirada toda la materia orgánica, deja el arenero destapado dos o tres horas en un día soleado de otoño o primavera. La radiación ultravioleta del sol y el aireado tras rastrillar reducen la humedad acumulada de forma natural.",
+        "Si además quieres refrescar el olor tras una temporada húmeda, puedes espolvorear un puñado de sal gruesa o bicarbonato sódico muy repartido en las esquinas? Mejor aún: rastrilla bien para oxigenar hasta el fondo cada dos semanas y evita añadir productos químicos innecesarios."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Tamiz Redondo de Jardín Ø 37 cm con Mallas Intercambiables (3, 6 y 10 mm)",
+      "badge": "Herramienta clave",
+      "bestFor": "Cribar acículas de pino, ramitas y piedras sin agacharse en exceso",
+      "category": "Criba de jardín",
+      "dimensions": "Ø 37 × 7 cm",
+      "material": "Acero galvanizado inoxidable",
+      "sandCapacity": "Tamiza 3–4 kg por carga",
+      "ageRange": "Uso adulto (mantenimiento)",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Incluye mallas intercambiables de 3, 6 y 10 mm",
+        "Aro alto que evita que la arena salte por los lados al agitar",
+        "Acero resistente al óxido para dejar en caseta de jardín",
+        "Sirve también para cribar compost y tierra de macetas"
+      ],
+      "pros": [
+        "La malla de 6 mm limpia un arenero de 120×120 cm en pocos minutos",
+        "Muy robusto frente a golpes con piedras o piñas"
+      ],
+      "cons": [
+        "Con arena muy húmeda conviene usar la malla de 10 mm"
+      ],
+      "analysis": "Un tamiz de jardín de gran diámetro con malla intercambiable de 6 mm multiplica por cinco la velocidad frente a cualquier colador doméstico. Basta apoyar una esquina sobre un cubo o agitarlo a ras de arenero para separar al instante hojas secas, piñas y piedrecillas.",
+      "queryES": "tamiz jardin acero inoxidable 37 cm mallas intercambiables",
+      "queryUS": "garden soil sifter 14 inch stainless steel interchangeable mesh"
+    },
+    {
+      "name": "Rastrillo Escoba Ajustable de Jardín para Hojas (Ancho Regulable)",
+      "badge": "Barrido previo",
+      "bestFor": "Retirar hojas grandes encima de la funda y peinar la superficie de la arena",
+      "category": "Rastrillo de púas flexibles",
+      "dimensions": "Ancho regulable 19 – 55 cm",
+      "material": "Acero con mango telescópico",
+      "sandCapacity": "Universal",
+      "ageRange": "Uso adulto",
+      "priceRange": "14 € – 22 €",
+      "keySpecs": [
+        "Cabezal regulable que cabe en areneros estrechos o esquinas",
+        "Púas planas flexibles que no arrastran la malla geotextil del fondo",
+        "Mango ligero de aluminio o acero pintado"
+      ],
+      "pros": [
+        "Recoge hojas secas sin llevarse media tonelada de arena",
+        "Al plegarse ocupa muy poco espacio junto a la pared"
+      ],
+      "cons": [
+        "No retiene acículas finas de pino por sí solo (requiere tamiz)"
+      ],
+      "analysis": "Al poder estrechar el abanico de púas a 20 cm, este rastrillo entra cómodamente entre los bancos del arenero y barre las hojas acumuladas sobre la cubierta antes de destaparlo.",
+      "queryES": "rastrillo escoba hojas jardin ancho ajustable",
+      "queryUS": "adjustable leaf rake narrow expandable garden"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Con qué frecuencia hay que tamizar la arena del arenero?",
+      "answer": "Si el arenero está cubierto con funda cuando no se usa, basta con un tamizado superficial cada 2 o 3 semanas en otoño. Si permanece abierto bajo árboles, conviene pasar el rastrillo cada fin de semana."
+    },
+    {
+      "question": "¿Se puede tamizar la arena cuando está mojada?",
+      "answer": "Cuesta mucho más porque la humedad pega los granos entre sí y tapona los agujeros de 4–6 mm. Espera un día seco o deja el arenero destapado al sol un par de horas antes de cribar."
+    },
+    {
+      "question": "¿Qué hago si aparece moho verde en la arena por hojas húmedas?",
+      "answer": "Retira con pala toda la zona verdosa afectada, tamiza el resto, deja airear al sol todo el día y repón el volumen retirado con un saco nuevo de arena de sílice seca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-cubiertas-impermeables-arenero",
+    "mejores-mallas-geotextiles-base-arenero",
+    "funda-impermeable-arenero-oxford-600d-120x120",
+    "funda-impermeable-arenero-150x150-heavy-duty"
+  ]
+}

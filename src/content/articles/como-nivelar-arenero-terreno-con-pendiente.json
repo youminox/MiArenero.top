@@ -1,0 +1,186 @@
+{
+  "id": 256,
+  "slug": "como-nivelar-arenero-terreno-con-pendiente",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "areneros-madera-jardin",
+  "title": "Cómo nivelar un arenero en un jardín con pendiente",
+  "metaDescription": "Técnicas sencillas de excavación escalonada, traviesas limpias y drenaje superior para montar un arenero horizontal sobre un patio inclinado.",
+  "primaryKeyword": "cómo instalar un arenero en jardín con pendiente",
+  "secondaryKeywords": [
+    "arenero en terreno inclinado",
+    "nivelar base arenero jardin",
+    "evitar escorrentia lluvia arenero"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"cómo instalar un arenero en jardín con pendiente\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "6 min",
+  "wordCount": 939,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para nivelar un arenero en un jardín con pendiente, es mucho mejor excavar una plataforma horizontal en la parte alta del desnivel (enrasando en escalón) que calzar la parte baja con piedras sueltas. Coloca la madera sobre grava drenante nivelada con regla y nivel de burbuja, y abre una pequeña zanja de desvío aguas arriba para frenar la escorrentía de lluvia.",
+  "sections": [
+    {
+      "id": "por-que-no-calzar-solo-con-piedras",
+      "heading": "Por qué no debes apoyar un arenero inclinado ni calzarlo con ladrillos",
+      "level": 2,
+      "paragraphs": [
+        "Si montas un arenero de madera directamente sobre un césped con inclinación, en dos semanas toda la arena se habrá desplazado hacia el lado bajo, dejando la malla al descubierto arriba. Y si intentas levantar el lado bajo apoyándolo sobre dos ladrillos sueltos, el peso de 200 kg de arena abrirá huecos por debajo por donde escapará todo el sílice.",
+        "La única instalación duradera consiste en crear un plano horizontal firme antes de colocar la estructura de madera."
+      ]
+    },
+    {
+      "id": "metodo-segun-grado-pendiente",
+      "heading": "Qué técnica usar según el desnivel de tu jardín",
+      "level": 2,
+      "paragraphs": [
+        "Mide primero cuántos centímetros cae el terreno de un extremo al otro del espacio donde irá el arenero (por ejemplo, en 120 cm de largo) usando un listón recto y un nivel de burbuja."
+      ],
+      "table": {
+        "caption": "Solución recomendada según los centímetros de desnivel en el hueco del arenero",
+        "headers": [
+          "Desnivel medido",
+          "Técnica recomendada",
+          "Material de apoyo",
+          "Dificultad"
+        ],
+        "rows": [
+          [
+            "Hasta 4 cm",
+            "Cama nivelada de grava fina",
+            "Grava 4–8 mm compactada",
+            "Muy fácil (30 min)"
+          ],
+          [
+            "Entre 5 y 12 cm",
+            "Excavación en cuña (desmonte arriba)",
+            "Tierra rebajada + 3 cm de grava",
+            "Media (1–2 horas)"
+          ],
+          [
+            "Más de 15 cm",
+            "Bancal con traviesas o bordillos",
+            "2 traviesas ecológicas + grava",
+            "Alta (media jornada)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-excavacion-escalonada",
+      "heading": "Paso a paso para hacer una plataforma horizontal estable",
+      "level": 2,
+      "paragraphs": [
+        "Para desniveles habituales de 5 a 12 cm, el método más limpio es excavar la parte alta («desmonte») en lugar de rellenar la parte baja con tierra suelta que acabará hundiéndose con la lluvia:"
+      ],
+      "bullets": [
+        "Paso 1 (Marcado): presenta el marco vacío del arenero en el suelo dejando 15 cm extra por todo el perímetro y clava cuatro estacas con cuerda nivelada.",
+        "Paso 2 (Excavación): retira con azada y pala el césped y la tierra de la mitad alta hasta que toda la base quede horizontal comprobada con nivel.",
+        "Paso 3 (Cama de grava): extiende una capa de 3–4 cm de grava fina o gravilla compactada para asegurar drenaje bajo la madera.",
+        "Paso 4 (Malla y montaje): coloca la malla geotextil doblando los bordes hacia arriba por dentro del marco, asienta el arenero nivelado y rellena."
+      ],
+      "callout": {
+        "label": "Evita traviesas de tren antiguas",
+        "text": "Si necesitas contener un desnivel grande, usa traviesas nuevas de pino tratado sin creosota o bloques de jardín. Las traviesas ferroviarias recicladas contienen aceites tóxicos cancerígenos prohibidos en zonas infantiles."
+      }
+    },
+    {
+      "id": "drenaje-escorrentia-aguas-arriba",
+      "heading": "Cómo evitar que la lluvia de la cuesta entre dentro del arenero",
+      "level": 2,
+      "paragraphs": [
+        "Cuando rebajas la tierra en la parte alta de una pendiente, la pared del arenero queda parcialmente enterrada en ese lado. Si llueve fuerte, el agua que baja por la cuesta del jardín puede chocar contra la madera y filtrarse dentro.",
+        "Para evitarlo, deja un pasillo de 15 cm lleno de grava drenante entre el talud de tierra y la tabla trasera del arenero, o coloca una lámina plástica drenante vertical separando la madera de la tierra húmeda."
+      ]
+    },
+    {
+      "id": "alternativa-arenero-base-cerrada-o-elevado",
+      "heading": "Cuándo conviene más una mesa de arena con patas regulables",
+      "level": 2,
+      "paragraphs": [
+        "Si la pendiente del patio es muy pronunciada y no quieres cavar el césped (por ejemplo, en una vivienda de alquiler), una mesa elevada de agua y arena o un arenero con patas calzadas sobre cuñas de goma resulta mucho más sencillo de nivelar en cinco minutos."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Malla Geotextil Drenante Anti-Hierbas para Base de Arenero (2×2 m)",
+      "badge": "Base obligatoria",
+      "bestFor": "Separar la cama de grava nivelada de la arena de sílice dejando drenar la lluvia",
+      "category": "Malla geotextil base",
+      "dimensions": "200 × 200 cm (recortable)",
+      "material": "Geotextil de polipropileno no tejido 100–150 g/m²",
+      "sandCapacity": "Compatible hasta 180×180 cm",
+      "ageRange": "Instalación adulta",
+      "priceRange": "10 € – 16 €",
+      "keySpecs": [
+        "Deja pasar el agua hacia la grava sin encharcar la arena",
+        "Impide que la arena se mezcle con el barro o suban raíces",
+        "Resistente al punzonamiento de palas de plástico",
+        "Fácil de cortar con tijeras a medida del hueco"
+      ],
+      "pros": [
+        "Ahorra perder arena hacia el subsuelo tras lluvias intensas",
+        "Permite drenaje rápido en terrenos inclinados"
+      ],
+      "cons": [
+        "Conviene graparla o pillarla bajo las tablas para que no se levante con el rastrillo"
+      ],
+      "analysis": "Al nivelar sobre grava o tierra excavada, colocar una malla geotextil gruesa entre la base y la arena es imprescindible para que los granos de sílice no se cuelen entre las piedras de drenaje.",
+      "queryES": "malla geotextil drenante base arenero 2x2 m",
+      "queryUS": "landscape fabric heavy duty sandbox liner 6x6"
+    },
+    {
+      "name": "Nivel de Burbuja Magnético 60 cm con Regla de Precisión",
+      "badge": "Herramienta útil",
+      "bestFor": "Comprobar que la plataforma excavada y los bancos del arenero quedan horizontales",
+      "category": "Nivelación jardín",
+      "dimensions": "60 cm",
+      "material": "Aluminio reforzado con topes de goma",
+      "sandCapacity": "Uso bricolaje general",
+      "ageRange": "Uso adulto",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Tres burbujas (horizontal, vertical y 45°)",
+        "Longitud de 60 cm cómoda para apoyar sobre listones",
+        "Cuerpo rígido resistente a golpes en obra de jardín"
+      ],
+      "pros": [
+        "Evita instalar el arenero torcido a ojo",
+        "Útil para cualquier montaje futuro en casa"
+      ],
+      "cons": [
+        "Para tramos de más de 150 cm conviene apoyarlo sobre un listón recto largo"
+      ],
+      "analysis": "El ojo engaña muchísimo en jardines con pendiente. Comprobar la horizontalidad con un nivel de 60 cm sobre una tabla larga garantiza que la arena quede repartida por igual.",
+      "queryES": "nivel burbuja aluminio 60 cm bricolaje",
+      "queryUS": "24 inch aluminum box level bubble"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo nivelar el arenero rellenando solo con arena de obra debajo?",
+      "answer": "No es buena idea: la arena suelta sin contención lateral se lava y se escapa en cuanto llueve fuerte, desnivelando otra vez la estructura. Usa grava angular o rebaja la tierra."
+    },
+    {
+      "question": "¿La madera del lado enterrado se pudre antes?",
+      "answer": "Si está en contacto directo con tierra húmeda, sí. Sepárala con 10–15 cm de grava o una lámina drenante de nódulos para que respire."
+    },
+    {
+      "question": "¿Cuánta pendiente máxima tolera un arenero sin nivelar?",
+      "answer": "Hasta 1 o 2 cm de caída en todo el ancho apenas se nota. A partir de 4 cm ya conviene nivelar la base."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-areneros-infantiles-madera-jardin",
+    "mejores-areneros-madera-con-techo-tapa",
+    "outsunny-arenero-madera-techo-ajustable-118x118",
+    "kidkraft-arenero-barco-pirata-madera-00128"
+  ]
+}

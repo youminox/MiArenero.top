@@ -1,0 +1,271 @@
+{
+  "id": 200,
+  "slug": "baules-bancos-exterior-guardar-juguetes-jardin",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "cocinitas-barro-zonas-juego",
+  "title": "Baúles y arcones impermeables para juguetes de patio",
+  "metaDescription": "Selección de arcones de resina ventilados y bancos baúl Keter para guardar cubos, palas, camiones y lonas del arenero sin humedad ni moho.",
+  "primaryKeyword": "baúles de exterior para guardar juguetes de jardín",
+  "secondaryKeywords": [
+    "arcon jardin juguetes ninos",
+    "baul exterior impermeable resina",
+    "donde guardar juguetes arenero"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): posicionar \"baúles de exterior para guardar juguetes de jardín\" con análisis profundo de productos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Keter Sherwood Arcón 270L",
+    "Keter Comfy Baúl Jardín",
+    "Keter Eden Banco Baúl"
+  ],
+  "sandboxSpecBadge": {
+    "material": "Resina polipropileno con filtro UV",
+    "dimensions": "117 – 140 cm de largo",
+    "sandKg": "265 – 350 L de capacidad",
+    "ageRange": "Almacenaje familiar exterior"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "8 min",
+  "wordCount": 1708,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un arcón de resina ventilado de entre 265 y 350 litros es la forma más limpia y duradera de guardar cubos, camiones volcadores, regaderas y lonas del arenero al aire libre sin que aparezca moho ni se oxiden las piezas. En Amazon destacan tres modelos de Keter: el Keter Sherwood (270 L) como opción económica compacta, el Keter Comfy (270 L con ruedas) para moverlo fácil, y el Keter Eden (265 L) si prefieres un banco exterior real donde puedan sentarse dos adultos mientras vigilan el juego.",
+  "comparisonTable": {
+    "caption": "Mejores baúles y bancos de exterior para juguetes de jardín en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Medidas (cm)",
+      "Uso como asiento",
+      "Ruedas / Pistones"
+    ],
+    "rows": [
+      [
+        "Keter Sherwood 270L",
+        "270 L",
+        "117 × 45 × 57,5",
+        "Ocasional (tapa 200 kg)",
+        "Ruedas + asas laterales"
+      ],
+      [
+        "Keter Comfy 270L",
+        "270 L",
+        "116,7 × 44,7 × 57",
+        "Sí (hasta 220 kg)",
+        "Ruedas integradas"
+      ],
+      [
+        "Keter Eden Banco Baúl",
+        "265 L",
+        "140 × 60 × 84",
+        "Banco con respaldo (2 adultos)",
+        "Apertura con bloqueo"
+      ],
+      [
+        "Keter Borneo 416L",
+        "416 L",
+        "129,5 × 70 × 62,5",
+        "Sí (hasta 220 kg)",
+        "Pistones hidráulicos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Keter Sherwood Arcón de Jardín 270 Litros",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Guardar cubos, palas, pelotas y la funda del arenero gastando lo mínimo en resina duradera",
+      "category": "Arcón compacto de resina",
+      "dimensions": "117 × 45 × 57,5 cm",
+      "material": "Polipropileno imitación madera ventilado anti-UV",
+      "sandCapacity": "270 litros de volumen interior",
+      "ageRange": "Uso familiar (niños con supervisión)",
+      "priceRange": "50 € – 75 €",
+      "keySpecs": [
+        "Acabado efecto tablones de madera en color grafito o marrón",
+        "Paneles ventilados que evitan olores a humedad en juguetes mojados",
+        "Asas laterales y dos rueditas para deslizarlo fácilmente",
+        "Preparado para candado estándar (no incluido)"
+      ],
+      "pros": [
+        "Precio muy económico para su durabilidad exterior",
+        "Montaje sin herramientas en 10 minutos por sistema de clic",
+        "Tamaño estrecho de 45 cm que cabe pegado a cualquier pared"
+      ],
+      "cons": [
+        "No lleva amortiguadores hidráulicos en la tapa (cuidado con dedos pequeños)",
+        "Capacidad justa si guardas excavadoras muy grandes tipo Rolly Toys"
+      ],
+      "analysis": "El Keter Sherwood de 270 litros es el baúl más popular en patios familiares porque resuelve el desorden de juguetes de arena por unos sesenta euros sin requerir mantenimiento. Su fondo de 45 cm permite colocarlo en terrazas estrechas junto al arenero o la cocinita de barro, y al estar fabricado en resina ventilada evita que los cubos húmedos desarrollen moho en verano. Conviene añadir un pequeño tope o abrir la tapa con ayuda de un adulto si hay bebés cerca, ya que no incorpora pistones de cierre lento.",
+      "queryES": "Keter Sherwood arcon jardin 270L",
+      "queryUS": "Keter Sherwood 71 Gallon Deck Box"
+    },
+    {
+      "name": "Keter Comfy Baúl Exterior 270 Litros",
+      "badge": "Más robusto de tapa",
+      "bestFor": "Terrazas donde además del almacenaje se quiere apoyar peso o sentarse encima",
+      "category": "Arcón de resina reforzado",
+      "dimensions": "116,7 × 44,7 × 57 cm",
+      "material": "Resina de polipropileno texturizada",
+      "sandCapacity": "270 litros",
+      "ageRange": "Uso familiar",
+      "priceRange": "60 € – 85 €",
+      "keySpecs": [
+        "Tapa reforzada capaz de soportar hasta 220 kg sentado",
+        "Ruedas integradas en un lateral y asas empotradas",
+        "Ventilación pasiva e impermeabilidad frente a lluvia",
+        "Montaje rápido en 10–15 minutos"
+      ],
+      "pros": [
+        "Sirve de banco auxiliar para uno o dos niños o un adulto",
+        "Muy fácil de mover para barrer debajo",
+        "Resiste sol y lluvia sin decolorarse"
+      ],
+      "cons": [
+        "Tampoco incluye pistones hidráulicos de retención",
+        "Misma capacidad de 270 L que el Sherwood"
+      ],
+      "analysis": "El Keter Comfy comparte prácticamente las medidas del Sherwood pero refuerza la estructura de la tapa para soportar hasta 220 kg encima sin combarse. Es ideal si los niños tienden a sentarse sobre el baúl para ponerse las sandalias después de jugar en el arenero.",
+      "queryES": "Keter Comfy baul jardin 270L",
+      "queryUS": "Keter Comfy 71 Gallon Outdoor Storage Box"
+    },
+    {
+      "name": "Keter Eden Banco Baúl de Jardín 265 Litros",
+      "badge": "Banco con respaldo",
+      "bestFor": "Padres que quieren un banco cómodo con respaldo junto al arenero y almacenaje debajo",
+      "category": "Banco baúl de exterior",
+      "dimensions": "140 × 60 × 84 cm",
+      "material": "Resina imitación madera",
+      "sandCapacity": "265 litros bajo el asiento",
+      "ageRange": "Uso familiar",
+      "priceRange": "130 € – 175 €",
+      "keySpecs": [
+        "Asiento amplio con respaldo y reposabrazos para dos adultos",
+        "Compartimento inferior cerrado y ventilado de 265 L",
+        "Cierre con posibilidad de candado",
+        "Totalmente libre de mantenimiento frente a bancos de madera"
+      ],
+      "pros": [
+        "Dos muebles en uno: banco cómodo de jardín y baúl de juguetes",
+        "Respaldo ergonómico muy agradable para vigilar el juego",
+        "Mantiene cubos y cojines secos bajo lluvia"
+      ],
+      "cons": [
+        "Cuesta más del doble que un arcón simple de 270 L",
+        "Ocupa 140 cm de largo y 60 cm de fondo"
+      ],
+      "analysis": "El Keter Eden resuelve de una sola compra dónde sentarse cómodamente mientras los niños juegan en la cocinita o el arenero y dónde guardar todos los trastos al recoger. Aunque su volumen interior (265 L) es similar al del Sherwood, la comodidad del respaldo y los reposabrazos lo convierten en una pieza fija de mobiliario muy aprovechada.",
+      "queryES": "Keter Eden banco baul jardin",
+      "queryUS": "Keter Eden 70 Gallon Storage Bench"
+    },
+    {
+      "name": "Keter Borneo Arcón 416 Litros con Pistones",
+      "badge": "Alta capacidad segura",
+      "bestFor": "Familias con excavadoras grandes, triciclos pequeños y sacos de arena extra",
+      "category": "Arcón grande con pistones",
+      "dimensions": "129,5 × 70 × 62,5 cm",
+      "material": "Resina imitación ratán anti-UV",
+      "sandCapacity": "416 litros",
+      "ageRange": "Seguro con pistones hidráulicos",
+      "priceRange": "115 € – 155 €",
+      "keySpecs": [
+        "Pistones hidráulicos automáticos que sostienen la tapa abierta sin golpes",
+        "Capacidad gigante de 416 L para juguetes voluminosos",
+        "Soporta hasta 220 kg sentado encima",
+        "Acabado trenzado tipo ratán"
+      ],
+      "pros": [
+        "Los pistones evitan que la tapa caiga de golpe sobre las manos de los niños",
+        "Caben camiones grandes, cubos, piscinas plegables y fundas",
+        "Muy sólido y estanco frente a lluvia"
+      ],
+      "cons": [
+        "Necesita 70 cm de fondo libre en el patio",
+        "Precio superior a los modelos básicos de 270 L"
+      ],
+      "analysis": "Si tienes niños pequeños que abren y cierran el baúl solos, el Keter Borneo merece muchísimo la pena por sus pistones hidráulicos de seguridad y sus 416 litros reales. Caben sin apreturas camiones maxi, cubos y la lona del arenero.",
+      "queryES": "Keter Borneo arcon jardin 416L",
+      "queryUS": "Keter Borneo 110 Gallon Deck Box"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-resina-ventilada",
+      "heading": "Por qué elegir resina ventilada frente a madera o baúles herméticos",
+      "level": 2,
+      "paragraphs": [
+        "Los juguetes del arenero y de la mesa de agua casi nunca se guardan completamente secos y limpios: siempre llevan algo de humedad o granos de arena. Si los encierras en un baúl plástico hermético sin ventilación, a los pocos días aparece olor a cerrado y manchas de moho.",
+        "Los arcones de resina de exterior como la gama Keter combinan una tapa con solapa impermeable (para que no entre lluvia) con micro-ventilación en los paneles laterales. Así el aire circula ligeramente y los juguetes se mantienen secos sin pudrirse como ocurriría con un baúl de madera sin barnizar."
+      ],
+      "callout": {
+        "label": "Seguridad infantil con las tapas",
+        "text": "Si tus hijos menores de 5 años van a abrir el baúl por su cuenta para sacar sus palas, prioriza un modelo con pistones hidráulicos (como el Keter Borneo) para evitar atrapamientos de dedos si la tapa cae de golpe."
+      }
+    },
+    {
+      "id": "capacidad-real-270-vs-416",
+      "heading": "Qué capacidad necesitas: 270 litros frente a 400+ litros",
+      "level": 2,
+      "paragraphs": [
+        "Un baúl de 265–270 litros (alrededor de 117 cm de largo) es más que suficiente para guardar dos o tres cubos con palas, moldes, regaderas, camiones medianos y la funda impermeable de la mesa de agua.",
+        "En cambio, si además guardas una excavadora con asiento, una piscina hinchable plegada, cojines de terraza o sacos de arena de repuesto sin abrir, conviene dar el salto a un arcón de 400 litros con 70 cm de fondo."
+      ],
+      "bullets": [
+        "Pon una caja o cesta plástica dentro del baúl para separar los moldes pequeños de los juguetes con arena.",
+        "Sacude la arena gruesa de los cubos antes de guardarlos para no llenar el fondo del arcón.",
+        "Coloca el baúl sobre suelo nivelado para que la tapa encaje cuadrada y no entre agua."
+      ]
+    },
+    {
+      "id": "donde-colocar-el-baul",
+      "heading": "Dónde ubicar el arcón junto al arenero o cocinita",
+      "level": 2,
+      "paragraphs": [
+        "Colocar el baúl a menos de dos metros del arenero o de la cocinita de barro multiplica las probabilidades de que los niños colaboren recogiendo al final de la tarde. Si queda lejos, en el otro extremo del jardín, los cubos y las palas terminarán dispersos sobre el césped o junto al riego automático.",
+        "Las versiones estrechas de 45 cm de fondo (Sherwood y Comfy) se pegan perfectamente a la pared de la casa o a una valla sin robar zona de paso, mientras que el banco Eden luce mejor frente al arenero para que los adultos puedan sentarse cómodos."
+      ]
+    },
+    {
+      "id": "mantenimiento-estacional",
+      "heading": "Limpieza rápida y cuidados del arcón en invierno",
+      "level": 2,
+      "paragraphs": [
+        "El mantenimiento de estos baúles de polipropileno es mínimo frente a la madera: dos veces al año, vacía todos los juguetes, barre o aspira la arena suelta acumulada en el fondo y pasa un manguerazo rápido con jabón neutro aprovechando que la resina no absorbe humedad ni se pudre.",
+        "En zonas de viento muy fuerte o terrazas abiertas, conviene guardar dentro los objetos pesados (como sacos de arena sin abrir o la funda doblada) o añadir un candado pequeño en la pestaña frontal para que la tapa nunca se abra de golpe."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: qué baúl de exterior comprar para los juguetes del jardín",
+    "paragraphs": [
+      "Para la mayoría de familias que quieren recoger cubos, palas, camiones y lonas junto al arenero sin gastar mucho, el Keter Sherwood 270L (o el Keter Comfy si se va a usar también como asiento ocasional) ofrece la mejor relación precio-espacio del mercado.",
+      "Si prefieres un banco cómodo con respaldo y reposabrazos para sentarte mientras vigilas a los niños, elige el Keter Eden; y si tienes niños muy pequeños que abrirán solos el arcón o juguetes grandes como excavadoras de asiento, el Keter Borneo 416L con pistones hidráulicos es el más seguro y espacioso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Entra agua de lluvia dentro de los arcones Keter?",
+      "answer": "En condiciones normales de lluvia, no. La tapa monta sobre el borde con solapa protectora para desviar el agua hacia fuera, siempre que el baúl esté apoyado sobre una superficie nivelada."
+    },
+    {
+      "question": "¿Se pueden guardar sacos de arena de repuesto dentro?",
+      "answer": "Sí, pero conviene apoyarlos repartidos por el suelo del baúl sin superar la carga máxima del fondo ni dejarlos en un solo punto si vas a mover el arcón con las ruedas."
+    },
+    {
+      "question": "¿Pueden sentarse adultos encima?",
+      "answer": "En el Keter Comfy, Keter Borneo y especialmente en el banco Keter Eden sí (soportan entre 200 y 220 kg). En el Sherwood es preferible un uso ocasional ligero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cocinitas-exterior-barro-mud-kitchen",
+    "mejores-mesas-picnic-infantiles-arenero-oculto",
+    "plum-discovery-mud-pie-kitchen-cocinita-barro",
+    "tp-toys-deluxe-wooden-mud-kitchen"
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": 232,
+  "slug": "espacio-seguridad-perimetral-zona-juegos-jardin",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "areneros-madera-jardin",
+  "title": "Cuánto espacio libre dejar alrededor del arenero",
+  "metaDescription": "Cálculo de circulación segura alrededor del arenero, separación respecto a columpios, piscinas desmontables y barbacoas en patios familiares.",
+  "primaryKeyword": "espacio libre alrededor de un arenero en jardín",
+  "secondaryKeywords": [
+    "medidas zona juegos jardin casa",
+    "distancia seguridad columpio arenero",
+    "planificar patio infantil"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"espacio libre alrededor de un arenero en jardín\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "6 min",
+  "wordCount": 787,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Deja un pasillo libre mínimo de 60 a 80 cm alrededor de todo el arenero para que los niños caminen y se sienten sin tropezar. Si hay un columpio o tobogán cerca, respeta al menos 2 metros libres desde la trayectoria de balanceo, y separa la caja de arena unos 2,5 metros de piscinas desmontables o barbacoas.",
+  "sections": [
+    {
+      "id": "por-que-importa-el-perimetro",
+      "heading": "Por qué no debes medir solo el tamaño de la caja de arena",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los fallos más comunes al planificar un patio infantil es comprar un arenero de 120×120 cm porque cabe justo en un hueco de 130×130 cm entre un muro y un seto. Cuando el niño intenta sentarse en el banco exterior o rodear la caja con una carretilla, no tiene sitio para pasar las piernas y acaba pisando las plantas o golpeándose con la pared.",
+        "Además, los adultos necesitan espacio para pasar el cortacésped alrededor de la estructura de madera y para extender la funda impermeable sin enredarse. Dejar un pasillo despejado evita tropiezos cuando varios niños juegan corriendo alrededor de la caja con cubos llenos de agua."
+      ]
+    },
+    {
+      "id": "tabla-distancias-seguridad",
+      "heading": "Distancias de seguridad recomendadas en patios familiares",
+      "level": 2,
+      "paragraphs": [
+        "Toma estas medidas como referencia práctica antes de marcar la ubicación definitiva en el césped:"
+      ],
+      "table": {
+        "caption": "Separación mínima recomendada entre el arenero y otros elementos",
+        "headers": [
+          "Elemento cercano",
+          "Distancia mínima libre",
+          "Motivo principal"
+        ],
+        "rows": [
+          [
+            "Muro, valla o seto",
+            "60 – 80 cm",
+            "Paso cómodo, abrir bancos y poner funda"
+          ],
+          [
+            "Columpio (trayectoria frontal/trasera)",
+            "200 cm (2 m)",
+            "Evitar golpes si un niño sale hacia atrás"
+          ],
+          [
+            "Final de tobogán infantil",
+            "150 cm (1,5 m)",
+            "Zona de frenado despejada sin esquinas"
+          ],
+          [
+            "Piscina desmontable / Spa",
+            "250 cm (2,5 m)",
+            "Frenar arena en el agua y vigilar caídas"
+          ],
+          [
+            "Barbacoa o zona de brasas",
+            "300 cm (3 m)",
+            "Seguridad térmica y chispas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "circulacion-y-bancos-plegables",
+      "heading": "Margen extra si el arenero tiene bancos abatibles o toldo",
+      "level": 2,
+      "paragraphs": [
+        "En los areneros con tapas convertibles en bancos con respaldo, el ancho útil de la caja cerrada aumenta entre 20 y 30 cm al abrirse hacia los lados o apoyar el respaldo. Si pegas uno de los laterales a una valla, no podrás abrir ese banco por completo.",
+        "Por eso, para un modelo estándar de 120×120 cm conviene reservar un cuadrado limpio de al menos 240×240 cm en el jardín (60 cm de margen por cada lado). Si tu espacio es muy justo, elige un modelo con toldo vertical ajustable sin bancos sobresalientes o una mesa de picnic con arenero oculto."
+      ]
+    },
+    {
+      "id": "cerca-de-columpios-y-piscinas",
+      "heading": "Separación respecto a columpios, piscinas y ventanas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un niño está concentrado cavando en el arenero no presta atención a lo que ocurre a su espalda. Colocar la caja de arena detrás de un columpio es una receta segura para golpes accidentales. Deja siempre al menos dos metros desde la línea máxima de balanceo del asiento.",
+        "Respecto a las piscinas desmontables de verano, alejar el arenero unos 2,5 metros reduce muchísimo la cantidad de sílice que acaba en la depuradora y evita que un bebé pase gateando de la arena al agua sin que te des cuenta."
+      ],
+      "callout": {
+        "label": "Consejo de sombra",
+        "text": "Planifica la ubicación observando dónde da la sombra de la casa o de los árboles entre las 12:00 y las 17:00 en verano, y coloca el arenero visible desde la ventana de la cocina o el porche para supervisar sin esfuerzo."
+      }
+    },
+    {
+      "id": "suelo-perimetral-y-cortacesped",
+      "heading": "Cómo rematar el borde exterior para no dañar la madera al cortar el césped",
+      "level": 2,
+      "paragraphs": [
+        "Si instalas el arenero directamente sobre hierba, deja un pasillo suficiente para pasar el cortacésped o la desbrozadora sin golpear los listones inferiores de madera. Un truco muy limpio consiste en rodear la base con una fila de losetas de goma o piedra plana de 20 cm de ancho: frena las malas hierbas, protege la madera de golpes de hilo de desbrozadora y sirve de felpudo natural para sacudirse los pies antes de pisar el césped o entrar en casa."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Outsunny Arenero Infantil de Madera 118×118 cm con Techo Ajustable",
+      "badge": "Formato estándar",
+      "bestFor": "Patios medianos que disponen de un área libre de unos 2,4 × 2,4 m",
+      "category": "Arenero cuadrado con toldo",
+      "dimensions": "118 × 118 × 118 cm",
+      "material": "Madera de abeto tratada al agua",
+      "sandCapacity": "150 – 200 kg",
+      "ageRange": "2 a 6 años",
+      "priceRange": "95 € – 130 €",
+      "keySpecs": [
+        "Techo regulable que da sombra sin ocupar espacio lateral extra",
+        "Bancos integrados dentro del propio perímetro de 118 cm"
+      ],
+      "pros": [
+        "No requiere margen adicional para tapas abatibles laterales",
+        "Muy fácil de encajar en jardines de tamaño medio"
+      ],
+      "cons": [
+        "Conviene dejar al menos 60 cm libres alrededor para bajar el toldo cómodo"
+      ],
+      "analysis": "Gracias a su techo vertical regulable, el Outsunny 118×118 aprovecha muy bien el espacio en patios ajustados sin necesitar anchura extra para abrir tapas hacia fuera, permitiendo circular cómodo con un margen de 60 cm por lado.",
+      "queryES": "Outsunny arenero madera techo ajustable 118x118",
+      "queryUS": "Outsunny wooden sandbox adjustable canopy"
+    },
+    {
+      "name": "Losetas de Caucho Drenantes para Zona de Juegos (50×50 cm)",
+      "badge": "Protección perimetral",
+      "bestFor": "Rodear el arenero sobre césped o suavizar caídas en patios duros",
+      "category": "Pavimento infantil",
+      "dimensions": "50 × 50 × 2,5 cm",
+      "material": "Caucho reciclado permeable al agua",
+      "sandCapacity": "N/A",
+      "ageRange": "Todas las edades",
+      "priceRange": "18 € – 30 € (pack)",
+      "keySpecs": [
+        "Base drenante que evita charcos alrededor del arenero",
+        "Amortigua tropiezos de bebés al entrar y salir de la caja"
+      ],
+      "pros": [
+        "Evita que el cortacésped astille la madera inferior",
+        "Mantiene los pies limpios de barro alrededor de la arena"
+      ],
+      "cons": [
+        "Aumenta ligeramente el presupuesto inicial si rodeas los cuatro lados"
+      ],
+      "analysis": "Colocar cuatro o seis losetas de caucho en el lado de entrada del arenero evita que se forme un barrizal en el césped por las pisadas diarias, amortigua caídas de bebés y mantiene la zona perimetral limpia.",
+      "queryES": "losetas caucho suelo parque infantil exterior 50x50",
+      "queryUS": "outdoor rubber playground tiles 20x20"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo pegar un lado del arenero directamente a la pared de la casa?",
+      "answer": "Se puede si el modelo no tiene tapa abatible hacia ese lado, pero es mejor dejar al menos 20 o 30 cm de separación para que ventile la madera, no acumule humedad en la fachada y puedas pasar el cordón de la funda."
+    },
+    {
+      "question": "¿Cuánto espacio necesito para un arenero de 120×120 cm en total?",
+      "answer": "Contando el pasillo de circulación de 60 cm por cada lado, reserva un área despejada de aproximadamente 2,40 × 2,40 metros."
+    },
+    {
+      "question": "¿Es buena idea poner el arenero debajo de un árbol grande?",
+      "answer": "Da sombra natural muy agradable en verano, pero caerán muchas hojas, savia y excrementos de pájaros, por lo que será obligatorio taparlo con funda impermeable todos los días."
+    },
+    {
+      "question": "¿Qué hago si mi terraza solo mide 1,5 metros de ancho?",
+      "answer": "En terrazas estrechas funciona mucho mejor una mesa de picnic infantil con cubetas ocultas (90×89 cm) o una concha de plástico individual que un arenero cuadrado de jardín."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-areneros-infantiles-madera-jardin",
+    "mejores-areneros-madera-con-techo-tapa",
+    "outsunny-arenero-madera-techo-ajustable-118x118",
+    "kidkraft-arenero-barco-pirata-madera-00128"
+  ]
+}

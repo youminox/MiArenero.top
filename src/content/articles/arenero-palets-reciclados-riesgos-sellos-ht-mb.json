@@ -1,0 +1,168 @@
+{
+  "id": 245,
+  "slug": "arenero-palets-reciclados-riesgos-sellos-ht-mb",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "areneros-madera-jardin",
+  "title": "Arenero con palets reciclados: sellos HT vs MB",
+  "metaDescription": "Cómo leer el sello IPPC de un palet antes de acercarlo a niños: diferencia vital entre tratamiento térmico HT y bromuro de metilo MB tóxico.",
+  "primaryKeyword": "arenero con palets reciclados seguridad sello HT",
+  "secondaryKeywords": [
+    "palets seguros muebles ninos",
+    "sello ht madera reciclada",
+    "riesgos arenero palets"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"arenero con palets reciclados seguridad sello HT\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "5 min",
+  "wordCount": 927,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Solo es seguro construir un arenero infantil con palets reciclados si llevan grabado el sello IPPC con las siglas HT (tratamiento térmico sin químicos) y conoces su historial para descartar derrames industriales. Debes rechazar siempre cualquier palet marcado con MB (bromuro de metilo, pesticida tóxico), pintado de colores o sin sello legible.",
+  "sections": [
+    {
+      "id": "como-leer-sello-ippc-palet",
+      "heading": "Cómo leer el sello IPPC grabado en el taco del palet",
+      "level": 2,
+      "paragraphs": [
+        "Antes de aprovechar palets gratuitos encontrados junto a un polígono industrial, busca la marca de la espiga de trigo (norma internacional NIMF-15 / IPPC) grabada a fuego en los tacos laterales. Ese código indica el país de origen y el método usado para desinfectar la madera frente a plagas.",
+        "Las dos letras finales del código son las que deciden si esa madera puede acercarse a tus hijos o debe quedarse fuera del jardín."
+      ],
+      "bullets": [
+        "HT (Heat Treatment): madera horneada a 56 °C durante al menos 30 minutos; 100 % libre de pesticidas.",
+        "DB (Debarked): madera descortezada; suele acompañar a HT (DB-HT) y es segura.",
+        "MB (Methyl Bromide): fumigada con bromuro de metilo, un gas altamente tóxico prohibido en la UE pero aún presente en palets antiguos o importados."
+      ]
+    },
+    {
+      "id": "tabla-sellos-y-colores-palets",
+      "heading": "Tabla rápida de sellos y palets seguros frente a peligrosos",
+      "level": 2,
+      "paragraphs": [
+        "Además del tratamiento químico original, ten en cuenta qué mercancía ha transportado ese palet durante su vida útil."
+      ],
+      "table": {
+        "caption": "Guía de seguridad para reutilizar palets en mobiliario infantil",
+        "headers": [
+          "Marcado / Aspecto",
+          "Significado",
+          "¿Apto para arenero infantil?"
+        ],
+        "rows": [
+          [
+            "Sello IPPC con siglas HT / DB-HT",
+            "Tratamiento térmico sin químicos",
+            "Sí (si está limpio y bien lijado)"
+          ],
+          [
+            "Sello IPPC con siglas MB",
+            "Fumigado con bromuro de metilo",
+            "No (tóxico, descartar siempre)"
+          ],
+          [
+            "Palets pintados (azul, rojo, verde)",
+            "Palets de alquiler o químicos",
+            "No (pintura industrial y propiedad ajena)"
+          ],
+          [
+            "Sin sello o madera manchada de aceite",
+            "Origen desconocido o derrames",
+            "No (riesgo de disolventes o hongos)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "riesgos-ocultos-mas-alla-del-sello",
+      "heading": "Tres riesgos ocultos aunque el palet tenga sello HT",
+      "level": 2,
+      "paragraphs": [
+        "Que un palet lleve sello HT solo garantiza cómo se trató en origen, no qué viajó encima después. Un palet HT usado para transportar baterías, abonos agrícolas o productos de limpieza puede haber absorbido fugas tóxicas invisibles en la veta.",
+        "Además, la madera de palet suele ser pino basto sin cepillar lleno de astillas largas y clavos espiralados muy difíciles de extraer sin rajar las tablas.",
+        "Revisa también los tacos de las esquinas: muchos palets reciclados llevan clavos doblados o grietas profundas que acumulan humedad y hongos."
+      ],
+      "callout": {
+        "label": "Si quieres hacerlo DIY de verdad",
+        "text": "Pide palets nuevos HT sin usar en un almacén de embalaje o compra tablas cepilladas de pino en centro de bricolaje: te ahorras horas de lijado, clavos ocultos y dudas sanitarias."
+      }
+    },
+    {
+      "id": "preparacion-lijado-y-proteccion",
+      "heading": "Cómo preparar un palet HT seguro si decides usarlo",
+      "level": 2,
+      "paragraphs": [
+        "Si consigues palets HT nuevos de origen alimentario limpio, desmonta los clavos con pata de cabra, pasa lijadora orbital con grano 60 y 120 hasta dejar cada canto romo, sustituye los clavos por tornillos avellanados de acero inoxidable y aplica dos manos de lasur al agua certificado EN 71-3.",
+        "Refuerza las esquinas interiores con escuadras metálicas galvanizadas para que el empuje de 200 kg de arena no abra las uniones con el paso del tiempo. Además, cierra las rendijas entre las tablas laterales clavando un listón de remate o forrando el interior con una lámina geotextil resistente para que la arena de sílice seca no se escape por las juntas del palet.",
+        "Si apoyas la base directamente sobre césped o tierra, coloca cuatro calzos de goma reciclada o una cama fina de gravilla lavada debajo de las tablas inferiores para evitar que la madera absorba humedad constante por capilaridad y se pudra antes del segundo invierno."
+      ],
+      "bullets": [
+        "Coloca siempre malla geotextil en la base para aislar la arena del suelo.",
+        "Vigila que no asome ninguna punta metálica ni hueco donde pueda quedar atrapado un pie."
+      ]
+    },
+    {
+      "id": "cuando-sale-mas-barato-comprar-kit",
+      "heading": "Por qué un kit precortado suele salir más rentable",
+      "level": 2,
+      "paragraphs": [
+        "Sumando el precio de discos de lija, tornillería inoxidable, bisagras, lasur al agua EN 71-3 y diez horas de trabajo, fabricar un arenero con palets suele costar casi lo mismo que un kit precortado de 120×120 cm ya cepillado, seguro y con bancos abatibles.",
+        "Solo merece la pena construirlo desde cero si disfrutas de la carpintería como afición y quieres unas medidas a medida exactas para un rincón concreto de tu jardín, asumiendo el tiempo extra de lijado y barnizado."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Outsunny Arenero Infantil de Madera 120×120 cm con Bancos Abatibles",
+      "badge": "Alternativa segura",
+      "bestFor": "Evitar riesgos de palets reciclados, astillas y horas de lijado con un kit ya cepillado",
+      "category": "Arenero madera jardín",
+      "dimensions": "120 × 120 × 20 cm",
+      "material": "Madera de abeto cepillada y tratada al agua",
+      "sandCapacity": "150 – 200 kg",
+      "ageRange": "2 a 6 años",
+      "priceRange": "75 € – 105 €",
+      "keySpecs": [
+        "Madera nueva cepillada libre de químicos industriales",
+        "Cantos redondeados seguros para niños",
+        "Incluye bancos abatibles que cierran como tapa",
+        "Se monta en 45 minutos sin lijadora"
+      ],
+      "pros": [
+        "Cero dudas sobre procedencia o sustancias tóxicas",
+        "Incluye tela geotextil base en el paquete"
+      ],
+      "cons": [
+        "Requiere repaso de lasur al agua cada par de años"
+      ],
+      "analysis": "Para la mayoría de familias, comprar un kit precortado y cepillado de 120×120 cm sale casi al mismo coste que comprar consumibles para acondicionar palets y garantiza total seguridad infantil.",
+      "queryES": "Outsunny arenero madera bancos abatibles 120x120",
+      "queryUS": "Outsunny wooden sandbox foldable benches cover"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los europalets EPAL actuales son seguros?",
+      "answer": "Los europalets EPAL fabricados en Europa desde 2010 utilizan tratamiento térmico HT (el bromuro de metilo se prohibió en la UE), pero debes comprobar igualmente el sello y asegurarte de que no tengan manchas de uso industrial."
+    },
+    {
+      "question": "¿Qué significan las letras KD en un palet?",
+      "answer": "KD significa Kiln Dried (secado en horno). Es un proceso físico sin químicos, seguro si va acompañado del sello HT."
+    },
+    {
+      "question": "¿Puedo pintar un arenero de palets con pintura acrílica normal?",
+      "answer": "Usa únicamente esmaltes o lasures al agua certificados bajo la norma EN 71-3 (seguridad de juguetes) para evitar toxicidad si los niños chupan o rascan la madera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-areneros-infantiles-madera-jardin",
+    "mejores-areneros-madera-con-techo-tapa",
+    "outsunny-arenero-madera-techo-ajustable-118x118",
+    "kidkraft-arenero-barco-pirata-madera-00128"
+  ]
+}

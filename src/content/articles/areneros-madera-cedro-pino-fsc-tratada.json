@@ -1,0 +1,265 @@
+{
+  "id": 259,
+  "slug": "areneros-madera-cedro-pino-fsc-tratada",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "areneros-madera-jardin",
+  "title": "Areneros de cedro y pino FSC tratados para lluvia",
+  "metaDescription": "Comparamos cedro natural, abeto y pino impregnado en autoclave sin tóxicos: qué madera resiste mejor la humedad exterior sin pudrirse ni astillarse.",
+  "primaryKeyword": "areneros de madera de cedro y pino tratado FSC",
+  "secondaryKeywords": [
+    "arenero madera cedro exterior",
+    "arenero madera tratada autoclave",
+    "arenero certificado fsc"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): posicionar \"areneros de madera de cedro y pino tratado FSC\" con análisis profundo de productos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Backyard Discovery Cedar",
+    "EXIT Aksent Cedro FSC",
+    "Wickey Autoclave",
+    "Plum FSC"
+  ],
+  "sandboxSpecBadge": {
+    "material": "Cedro FSC / Pino Autoclave sin cromo",
+    "dimensions": "120×120 a 200×170 cm",
+    "sandKg": "180 – 450 kg",
+    "ageRange": "18 meses – 10 años"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "7 min",
+  "wordCount": 1329,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En climas húmedos o jardines con riego automático frecuente, los areneros de pino europeo tratado en autoclave sin cromo (como Wickey o Plum FSC) ofrecen la máxima resistencia estructural frente a pudrición en contacto con el césped. Si prefieres evitar tratamientos químicos y buscas tacto suave sin astillas, el cedro FSC (EXIT Aksent o Backyard Discovery) es la mejor alternativa.",
+  "comparisonTable": {
+    "caption": "Mejores areneros de cedro y pino tratado FSC resistentes a la lluvia",
+    "headers": [
+      "Modelo / Marca",
+      "Madera",
+      "Tratamiento",
+      "Medidas (cm)",
+      "Arena (kg)"
+    ],
+    "rows": [
+      [
+        "Backyard Discovery Cedar",
+        "Cedro 100 %",
+        "Aceites naturales + tinte agua",
+        "127 × 127 × 23",
+        "200 – 250 kg"
+      ],
+      [
+        "EXIT Aksent Hexagonal",
+        "Cedro FSC",
+        "Natural sin químicos agresivos",
+        "200 × 170 × 27",
+        "400 – 500 kg"
+      ],
+      [
+        "Wickey King Kong / Flip",
+        "Pino nórdico FSC",
+        "Autoclave ecológico sin cromo",
+        "120 × 120 × 26",
+        "180 – 240 kg"
+      ],
+      [
+        "Plum Giant Octagonal",
+        "Pino FSC",
+        "Autoclave clase exterior",
+        "177 × 177 × 23",
+        "350 – 450 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Backyard Discovery Arenero de Madera de Cedro (Con Bancos Esquinados)",
+      "badge": "Mejor en cedro",
+      "bestFor": "Familias que buscan madera aromática sin astillas y acabado cálido",
+      "category": "Arenero cuadrado de cedro",
+      "dimensions": "127 × 127 × 23 cm",
+      "material": "Madera de cedro 100 % precortada",
+      "sandCapacity": "200 – 250 kg (8 a 10 sacos de 25 kg)",
+      "ageRange": "2 a 8 años",
+      "priceRange": "125 € – 165 €",
+      "keySpecs": [
+        "Cedro naturalmente resistente a insectos, polillas y descomposición",
+        "Cuatro asientos triangulares reforzados en las esquinas",
+        "Incluye cubierta superior protectora y malla base",
+        "Piezas pretaladradas para montaje sin roturas"
+      ],
+      "pros": [
+        "Tacto muy suave y cálido sin olor a sales de autoclave",
+        "Incluye cubierta ajustada y tela de drenaje en la caja",
+        "Esquinas con asientos cómodos que dejan el centro libre"
+      ],
+      "cons": [
+        "No tiene toldo superior contra el sol",
+        "Agradece una mano de aceite o lasur cada dos años"
+      ],
+      "analysis": "Backyard Discovery es especialista en parques infantiles de cedro en Estados Unidos y Europa. Su arenero cuadrado de 127×127 cm aprovecha las resinas naturales del cedro para repeler insectos y frenar la humedad sin recurrir a impregnaciones industriales pesadas. Al incluir cuatro asientos esquineros en lugar de bancos laterales largos, los niños disponen de un área central más despejada para excavar y el montaje se resuelve en menos de 45 minutos gracias a los taladros de fábrica.",
+      "queryES": "Backyard Discovery arenero madera cedro",
+      "queryUS": "Backyard Discovery Cedar Sandbox with cover"
+    },
+    {
+      "name": "EXIT Aksent Arenero Hexagonal de Cedro FSC",
+      "badge": "Diseño nórdico",
+      "bestFor": "Jardines modernos y familias que buscan cedro certificado FSC",
+      "category": "Arenero hexagonal de cedro",
+      "dimensions": "200 × 170 × 27 cm",
+      "material": "Madera de cedro FSC certificada",
+      "sandCapacity": "400 – 500 kg (16 a 20 sacos de 25 kg)",
+      "ageRange": "3 a 9 años",
+      "priceRange": "135 € – 175 €",
+      "keySpecs": [
+        "Cedro FSC procedente de bosques gestionados de forma sostenible",
+        "Tres bancos integrados en los vértices alternos",
+        "Uniones con escuadras metálicas anticorrosión",
+        "Acabado gris antracita y madera natural"
+      ],
+      "pros": [
+        "Gran amplitud para varios hermanos o amigos",
+        "Madera libre de astillas con un envejecimiento muy noble"
+      ],
+      "cons": [
+        "La cubierta protectora suele venderse aparte"
+      ],
+      "analysis": "El EXIT Aksent hexagonal combina la resistencia natural del cedro FSC con una estética contemporánea que encaja en jardines cuidados. Su formato de seis lados con tres bancos fijos permite que jueguen cuatro o cinco niños cómodamente, aunque su gran capacidad exige invertir en unos 16 sacos de arena lavada y añadir una lona impermeable para cubrirlo por la noche.",
+      "queryES": "EXIT Aksent arenero madera hexagonal cedro",
+      "queryUS": "EXIT Aksent hexagonal wooden sandbox cedar"
+    },
+    {
+      "name": "Wickey Arenero de Madera Impregnada en Autoclave (Flip / King)",
+      "badge": "Máxima lluvia",
+      "bestFor": "Climas lluviosos del norte o jardines con riego diario por aspersión",
+      "category": "Arenero de pino en autoclave",
+      "dimensions": "120 × 120 × 26 cm (varias medidas)",
+      "material": "Pino macizo europeo impregnado en autoclave sin cromo",
+      "sandCapacity": "180 – 240 kg (7 a 10 sacos de 25 kg)",
+      "ageRange": "18 meses a 8 años",
+      "priceRange": "95 € – 150 €",
+      "keySpecs": [
+        "Impregnación a presión en autoclave libre de cromo y arsénico",
+        "Garantía de fabricante de hasta 10 años frente a pudrición",
+        "Disponible con tapa abatible convertible en dos bancos",
+        "Tablas macizas de gran espesor"
+      ],
+      "pros": [
+        "No requiere pintar ni barnizar antes de instalarlo",
+        "Aguanta contacto directo con césped mojado año tras año"
+      ],
+      "cons": [
+        "Tono ligeramente verdoso inicial hasta que el sol lo iguala",
+        "Acabado más rústico que el cedro lijado fino"
+      ],
+      "analysis": "Wickey domina el segmento de parques exteriores de pino tratado en autoclave. Gracias a la impregnación a presión en caldera, las sales ecológicas sin cromo penetran en profundidad en la madera de pino, protegiéndola incluso cuando los cantos inferiores están enterrados o sobre césped empapado todo el invierno. Es la opción más despreocupada si no quieres aplicar lasur cada primavera.",
+      "queryES": "Wickey arenero madera autoclave con tapa",
+      "queryUS": "Wickey wooden sandbox pressure treated lid"
+    },
+    {
+      "name": "Plum Giant Octagonal FSC (Pino Autoclave)",
+      "badge": "XL familiar",
+      "bestFor": "Jardines grandes que necesitan formato octogonal robusto y económico",
+      "category": "Arenero octogonal XL",
+      "dimensions": "177 × 177 × 23 cm",
+      "material": "Pino certificado FSC tratado en autoclave",
+      "sandCapacity": "350 – 450 kg (14 a 18 sacos de 25 kg)",
+      "ageRange": "18 meses a 10 años",
+      "priceRange": "115 € – 155 €",
+      "keySpecs": [
+        "Madera gruesa tratada contra hongos y humedad del suelo",
+        "Incluye funda ajustada impermeable y malla base geotextil",
+        "Diseño sin ángulos rectos de 90 grados"
+      ],
+      "pros": [
+        "Incluye todos los accesorios necesarios excepto la arena",
+        "Relación tamaño-precio difícil de batir"
+      ],
+      "cons": [
+        "Sin toldo superior integrado"
+      ],
+      "analysis": "El Plum Giant Octagonal demuestra que un arenero tratado en autoclave con sello FSC no tiene por qué ser caro. Al incluir tanto el vellón inferior como la funda protectora, resuelve de una sola compra la instalación sobre césped húmedo con espacio de sobra para grupos de niños.",
+      "queryES": "Plum arenero madera octogonal gigante FSC",
+      "queryUS": "Plum Giant Octagonal Wooden Sand Pit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-fsc-y-autoclave",
+      "heading": "Qué garantiza realmente el sello FSC y el autoclave sin cromo",
+      "level": 2,
+      "paragraphs": [
+        "El certificado FSC (Forest Stewardship Council) asegura que la madera procede de bosques gestionados de forma responsable y trazable, no de talas ilegales ni maderas recicladas con colas industriales. En productos infantiles, es el primer filtro de calidad para saber que compras madera limpia.",
+        "Por su parte, el tratamiento en autoclave consiste en introducir el pino seco en una cámara a presión para impregnar sales protectoras sin cromo ni arsénico (según normativa europea actual). Esto multiplica por tres la resistencia frente a hongos xilófagos respecto a un abeto simplemente barnizado por fuera."
+      ],
+      "callout": {
+        "label": "Manchas verdosas normales",
+        "text": "Si tu arenero de pino en autoclave llega con pequeños puntos verdes o cristalizaciones blanquecinas en la superficie, es resina mezclada con sales de cobre inocuas; desaparecen solas tras unas semanas al aire o pasando un cepillo seco."
+      }
+    },
+    {
+      "id": "cedro-vs-pino-autoclave",
+      "heading": "Cedro natural o pino en autoclave: cuál elegir según tu clima",
+      "level": 2,
+      "paragraphs": [
+        "El cedro (habitualmente Cunninghamia lanceolata o cedro rojo en modelos norteamericanos) es naturalmente imputrescible gracias a sus aceites esenciales y presenta una veta recta con muy pocas astillas. Funciona de maravilla en climas templados, secos o mediterráneos y en terrazas.",
+        "El pino europeo en autoclave es más denso y pesado, soportando mejor inviernos muy lluviosos, heladas y contacto directo con tierra encharcada. Si vives en la cornisa cantábrica, Galicia o zonas de montaña húmedas, el pino autoclave de Wickey o Plum te dará mayor tranquilidad."
+      ],
+      "bullets": [
+        "Cedro: tacto más suave, menor peso y estética cálida sin tintes verdosos.",
+        "Pino autoclave: mayor dureza frente a golpes y máxima vida útil en césped húmedo.",
+        "Abeto chino barato: solo recomendable si lo proteges con lasur desde el día uno y no toca charcos."
+      ]
+    },
+    {
+      "id": "aislar-base-humedad",
+      "heading": "Cómo aislar los cantos inferiores para duplicar la vida de la madera",
+      "level": 2,
+      "paragraphs": [
+        "Incluso la mejor madera sufre si permanece hundida en barro durante meses. Antes de montar el arenero, retira unos centímetros de césped si está irregular y coloca una cama fina de grava o arena nivelada debajo de las tablas perimetrales, o apoya el marco sobre la propia malla geotextil extendida unos centímetros por fuera.",
+        "Este pequeño detalle evita el contacto capilar constante con la hierba mojada por el rocío o el riego automático."
+      ]
+    },
+    {
+      "id": "mantenimiento-sin-toxicos",
+      "heading": "Mantenimiento seguro sin productos tóxicos",
+      "level": 2,
+      "paragraphs": [
+        "Si optas por un modelo de cedro, una mano ligera de lasur al agua certificado EN 71-3 cada 18 o 24 meses conserva el color miel y evita que la madera se reseque y agrise. En los modelos de pino tratado en autoclave no es obligatorio barnizar, aunque limpiar el musgo superficial con un cepillo antes del verano mantiene las tablas impecables."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué arenero FSC comprar según tu jardín",
+    "paragraphs": [
+      "Si buscas tacto sedoso, montaje rápido y un aspecto cuidado para un jardín mediterráneo o patio soleado, el Backyard Discovery de cedro (127×127 cm) ofrece un paquete completísimo con funda y malla incluidas.",
+      "Para familias que viven en zonas muy lluviosas o quieren instalar el arenero sobre césped con riego automático sin preocuparse por barnices anuales, el Wickey en autoclave o el Plum Giant Octagonal garantizan una durabilidad estructural superior."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es seguro el pino tratado en autoclave para bebés que tocan la madera?",
+      "answer": "Sí, siempre que sea fabricación europea reciente bajo normativa libre de cromo y arsénico (sales de cobre ecológicas) y cuente con certificación EN 71 o TÜV."
+    },
+    {
+      "question": "¿El cedro necesita barniz desde el primer día?",
+      "answer": "No es imprescindible porque viene con sus aceites naturales y a menudo un tinte al agua de fábrica, pero aplicar lasur UV cada dos años evita que tome color gris plateado."
+    },
+    {
+      "question": "¿Cuántos años dura un arenero de pino en autoclave?",
+      "answer": "Con un buen drenaje inferior y cubierta nocturna, un arenero de pino tratado de grosor medio dura entre 7 y 10 años en perfecto estado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-areneros-infantiles-madera-jardin",
+    "mejores-areneros-madera-con-techo-tapa",
+    "outsunny-arenero-madera-techo-ajustable-118x118",
+    "kidkraft-arenero-barco-pirata-madera-00128"
+  ]
+}

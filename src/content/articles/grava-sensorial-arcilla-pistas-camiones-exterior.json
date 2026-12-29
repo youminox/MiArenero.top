@@ -1,0 +1,261 @@
+{
+  "id": 187,
+  "slug": "grava-sensorial-arcilla-pistas-camiones-exterior",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "arena-infantil-silice-cinetica",
+  "title": "Grava pulida y bases alternativas a la arena",
+  "metaDescription": "Alternativas limpias a la arena fina para zonas de camiones y excavadoras en el jardín: canto rodado fino pulido (4–8 mm), corcho y guijarros suaves.",
+  "primaryKeyword": "grava redondeada y materiales sensoriales exterior",
+  "secondaryKeywords": [
+    "alternativa arena arenero jardin",
+    "piedrecitas redondas juego camiones",
+    "arenero con grava fina"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): posicionar \"grava redondeada y materiales sensoriales exterior\" con análisis profundo de productos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Canto Rodado Pulido Fino 6-10 mm",
+    "Grava Redondeada Jardín Infantil",
+    "Arena de Sílice Lavada"
+  ],
+  "sandboxSpecBadge": {
+    "material": "Canto rodado / Gravilla pulida sin aristas",
+    "dimensions": "Granulometría 4–10 mm (sin polvo)",
+    "sandKg": "Sacos de 20 – 25 kg",
+    "ageRange": "3 – 10 años (bajo supervisión)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "7 min",
+  "wordCount": 1415,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si quieres evitar que los niños entren arena fina en casa o buscas una zona de obras más limpia para camiones y excavadoras, el canto rodado fino pulido (6–10 mm) es la mejor alternativa exterior. A diferencia de la grava de construcción machacada, estas piedrecitas redondeadas no cortan, no levantan polvo, drenan la lluvia al instante y se sacuden de la ropa con un gesto.",
+  "comparisonTable": {
+    "caption": "Materiales sensoriales y bases limpias frente a la arena de sílice tradicional",
+    "headers": [
+      "Material",
+      "Limpieza en ropa/casa",
+      "Sirve para moldes",
+      "Drenaje lluvia",
+      "Edad mínima segura"
+    ],
+    "rows": [
+      [
+        "Canto rodado pulido (6–10 mm)",
+        "Excelente (cero polvo)",
+        "No (ideal camiones/palas)",
+        "Inmediato",
+        "3+ años (riesgo atragantamiento)"
+      ],
+      [
+        "Grava redondeada fina (4–8 mm)",
+        "Muy alta",
+        "No (pistas y trasvase)",
+        "Inmediato",
+        "3+ años"
+      ],
+      [
+        "Arena de sílice lavada (0,2–0,8 mm)",
+        "Media (se pega mojada)",
+        "Sí (castillos y túneles)",
+        "Bueno sobre geotextil",
+        "12+ meses supervisado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Canto Rodado Pulido Fino para Jardín (Grano 6–10 mm, Saco 20–25 kg)",
+      "badge": "Alternativa más limpia",
+      "bestFor": "Pistas de camiones volquete, excavadoras de asiento y zonas de obra sin manchar",
+      "category": "Gravilla decorativa redondeada",
+      "dimensions": "Saco de 20 o 25 kg (~14–16 litros)",
+      "material": "Piedra natural lavada y redondeada por erosión o tambor",
+      "sandCapacity": "6 a 8 sacos para caja de 120×120 cm (10 cm alto)",
+      "ageRange": "3 a 10 años (no apto <36 meses)",
+      "priceRange": "12 € – 20 € por saco",
+      "keySpecs": [
+        "Superficie lisa sin aristas cortantes ni polvo fino",
+        "No se pega a las manos ni entra dentro de zapatillas y calcetines",
+        "Drena el agua de lluvia al instante sin formar barro",
+        "Peso agradable que hace sonar realistas las tolvas de camiones"
+      ],
+      "pros": [
+        "Cero arena por el pasillo de casa después de jugar",
+        "No atrae tanto a los gatos del vecindario como la arena fina"
+      ],
+      "cons": [
+        "Prohibido para bebés menores de 3 años por riesgo de ingesta",
+        "No permite hacer castillos ni usar moldes de figuras"
+      ],
+      "analysis": "Muchas familias con terraza o césped impecable acaban hartas de barrer arena fina dentro de casa todos los días. Sustituir la arena por canto rodado pulido de 6 a 10 mm cambia las reglas del juego: los niños mayores de 3 años disfrutan muchísimo cargando piedrecitas con palas y excavadoras —de hecho, suena y pesa como una cantera real—, pero al terminar se sacuden las manos y entran limpios al salón.",
+      "queryES": "canto rodado pulido fino 6-10 mm saco jardin",
+      "queryUS": "polished pea gravel smooth river pebbles 20lb bag"
+    },
+    {
+      "name": "Grava Redondeada Lavada Natural para Zona Infantil (4–8 mm)",
+      "badge": "Grano más manejable",
+      "bestFor": "Cubos, tamices anchos y excavadoras manuales de plástico",
+      "category": "Grava fina redondeada",
+      "dimensions": "Saco de 25 kg",
+      "material": "Guijarro de río lavado y tamizado sin aristas",
+      "sandCapacity": "Densidad aprox. 1,6 kg/litro",
+      "ageRange": "3 a 9 años",
+      "priceRange": "10 € – 18 € por saco",
+      "keySpecs": [
+        "Tamaño 4–8 mm más ligero para palas infantiles",
+        "Lavada para eliminar arcilla y limos que manchen",
+        "Colores naturales variados (ocres, grises, blancos)"
+      ],
+      "pros": [
+        "Más fácil de cavar con palas de plástico que la piedra gruesa",
+        "Secado rapidísimo tras cualquier tormenta"
+      ],
+      "cons": [
+        "Si hay niños pequeños que lanzan piedras, conviene supervisar y marcar normas"
+      ],
+      "analysis": "El calibre 4–8 mm es el punto dulce entre comodidad de excavación y limpieza. Las piezas son suficientemente grandes para no colarse por los calcetines ni manchar la piel, pero lo bastante pequeñas para que una pala infantil cargue buen volumen sin esfuerzo.",
+      "queryES": "grava fina redondeada lavada 4-8 mm saco 25 kg",
+      "queryUS": "washed pea gravel 1/4 inch smooth landscape rock"
+    },
+    {
+      "name": "Arena de Sílice Lavada Infantil Certificada (Saco 25 kg)",
+      "badge": "Referencia clásica",
+      "bestFor": "Niños de 1 a 4 años que buscan moldes, castillos y juego táctil seguro",
+      "category": "Arena de sílice infantil",
+      "dimensions": "Saco de 25 kg",
+      "material": "Sílice lavada y secada 0,2–0,8 mm",
+      "sandCapacity": "8 sacos para 120×120 cm",
+      "ageRange": "12 meses en adelante",
+      "priceRange": "8 € – 14 € por saco",
+      "keySpecs": [
+        "Grano redondeado apto para bebés supervisados",
+        "Compacta con agua para hacer castillos y túneles",
+        "Libre de arcillas y polvo irritante"
+      ],
+      "pros": [
+        "Insustituible para castillos, moldes y juego sensorial temprano",
+        "Segura para pies descalzos desde el primer año"
+      ],
+      "cons": [
+        "Se pega más a la piel húmeda y entra algo más en casa que la grava"
+      ],
+      "analysis": "Mantenemos la arena de sílice lavada como referencia obligada porque la grava no sirve para todo. Si tienes hijos de 1 o 2 años o adoran hacer pasteles y castillos, la arena sigue siendo irreemplazable.",
+      "queryES": "arena silice lavada arenero infantil 25 kg",
+      "queryUS": "play sand washed silica 50 lb bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-sustituir-arena-por-grava",
+      "heading": "Cuándo conviene cambiar la arena por canto rodado fino",
+      "level": 2,
+      "paragraphs": [
+        "La arena de sílice es maravillosa para moldear castillos, pero tiene tres inconvenientes conocidos: se pega a la piel mojada, termina en el desagüe de la ducha y atrae a los gatos callejeros si olvidas poner la tapa una noche.",
+        "Cuando los niños superan los 3 o 4 años y su juego gira sobre todo en torno a excavadoras de asiento, camiones volquete y pistas de construcción, rellenar la caja con canto rodado fino pulido (4–10 mm) ofrece una experiencia sensorial igual de rica pero infinitamente más limpia."
+      ],
+      "table": {
+        "caption": "Kilos de grava fina necesarios según el tamaño de la caja (capa de 10 cm)",
+        "headers": [
+          "Tamaño de la caja",
+          "Superficie útil",
+          "Kilos recomendados",
+          "Sacos de 25 kg"
+        ],
+        "rows": [
+          [
+            "100 × 100 cm",
+            "0,85 m²",
+            "135 kg",
+            "5 a 6 sacos"
+          ],
+          [
+            "120 × 120 cm",
+            "1,15 m²",
+            "185 kg",
+            "7 a 8 sacos"
+          ],
+          [
+            "150 × 150 cm",
+            "1,85 m²",
+            "300 kg",
+            "12 sacos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-grava-machacada-vs-pulida",
+      "heading": "Por qué jamás debes usar grava de obra machacada",
+      "level": 2,
+      "paragraphs": [
+        "En almacenes de construcción venden grava caliza o granítica triturada muy barata. Ese material tiene aristas afiladas como cuchillas y viene cargado de polvo blanco de trituración que irrita los ojos y destroza los plásticos de los juguetes.",
+        "Exige siempre «canto rodado», «guijarro de río lavado» o «grava pulida». Al haber sido erosionadas por el agua o en tambor rotatorio, todas sus caras son redondeadas y suaves al tacto, sin picos que puedan arañar las rodillas al arrodillarse."
+      ],
+      "callout": {
+        "label": "Advertencia estricta de edad",
+        "text": "Los guijarros de 4 a 10 mm presentan riesgo real de atragantamiento en menores de 36 meses. Si tienes un bebé en casa que gatea hasta la caja de juegos, espera a que cumpla 3 años antes de cambiar la arena por grava."
+      }
+    },
+    {
+      "id": "otras-alternativas-corcho-madera",
+      "heading": "Otras bases limpias: granulado de corcho y viruta sin astillas",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas algo aún más ligero que la piedra para una mesa sensorial o un rincón de interior, el granulado de corcho natural grueso (5–10 mm) o los huesos de cereza limpios funcionan muy bien en cubetas pequeñas.",
+        "Para exteriores abiertos, sin embargo, el corcho vuela con la primera ráfaga de viento y la corteza de pino suelta astillas y mancha la ropa de resina. Por eso el canto rodado fino lavado sigue siendo el rey de las alternativas a la arena al aire libre."
+      ],
+      "bullets": [
+        "Lava la grava nueva con un manguerazo antes del primer uso si ves algo de polvo del transporte.",
+        "Coloca igualmente malla geotextil debajo para que las piedras no se hundan en el barro del césped.",
+        "Si mezclas grava con agua en verano, brillará con colores vivos y refrescará los pies sin formar barro."
+      ]
+    },
+    {
+      "id": "normas-seguridad-juego-piedras",
+      "heading": "Reglas sencillas para jugar con grava sin accidentes",
+      "level": 2,
+      "paragraphs": [
+        "Antes de estrenar la zona de grava, establece dos normas claras con los niños: las piedras siempre se quedan dentro de la caja (nada de llevarlas al césped donde las puede lanzar el cortacésped) y nunca se lanzan al aire.",
+        "Con esas dos pautas, una caja de canto rodado fino se convierte en una cantera fascinante que dura décadas sin necesidad de reponer material cada año."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: ¿arena de sílice o grava pulida en tu jardín?",
+    "paragraphs": [
+      "Elige grava redondeada o canto rodado fino (4–10 mm) si tus hijos tienen más de 3 años, juegan principalmente con excavadoras y camiones, y quieres olvidarte para siempre de la arena pegada en la ropa y en el suelo de casa.",
+      "Quédate con la arena de sílice lavada tradicional si tienes niños pequeños de 1 a 3 años o si su actividad favorita es llenar moldes, cavar túneles y construir castillos húmedos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hace daño caminar descalzo sobre canto rodado de 6–10 mm?",
+      "answer": "Al estar completamente pulido no corta ni pincha, aunque resulta más irregular que la arena fina. Es más cómodo jugar con sandalias o zapatillas de jardín."
+    },
+    {
+      "question": "¿Puedo mezclar grava fina con arena de sílice en el mismo arenero?",
+      "answer": "No es buena idea: la arena se irá al fondo y las piedras quedarán arriba, haciendo más difícil construir castillos y complicando la limpieza con tamiz."
+    },
+    {
+      "question": "¿Los gatos usan la grava fina como arenero?",
+      "answer": "Mucho menos que la arena fina porque les resulta incómoda para escarbar, aunque colocar una funda protectora por la noche sigue siendo recomendable frente a hojas y pájaros."
+    },
+    {
+      "question": "¿Se desgasta o se pierde la grava con el tiempo?",
+      "answer": "Prácticamente no. Al no volarse con el viento ni pegarse a la ropa, una carga de canto rodado dura años intacta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejor-arena-para-arenero-infantil-sacos",
+    "mejor-arena-cinetica-kits-moldeables-ninos",
+    "arena-silice-lavada-infantil-25kg-en71",
+    "quikrete-premium-play-sand-50lb"
+  ]
+}

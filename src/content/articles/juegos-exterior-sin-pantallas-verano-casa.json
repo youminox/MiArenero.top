@@ -1,0 +1,192 @@
+{
+  "id": 221,
+  "slug": "juegos-exterior-sin-pantallas-verano-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cocinitas-barro-zonas-juego",
+  "title": "Rutinas de juego exterior sin pantallas en casa",
+  "metaDescription": "Cómo estructurar la tarde en el patio alternando agua, arena, sombra y merienda en la mesa picnic para disfrutar del aire libre todo el verano.",
+  "primaryKeyword": "juegos de exterior sin pantallas para niños en casa",
+  "secondaryKeywords": [
+    "ocio infantil jardin sin pantallas",
+    "ideas verano patio casa",
+    "juego autonomo aire libre"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"juegos de exterior sin pantallas para niños en casa\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "6 min",
+  "wordCount": 758,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Conseguir tardes de verano sin pantallas en casa no depende de comprar decenas de juguetes caros, sino de organizar el patio en estaciones sencillas bajo sombra. Alternar un bloque de juego sensorial tranquilo (arenero o mesa de agua), una merienda al aire libre en su propia mesa picnic y una propuesta de cocinita de barro o trasvase mantiene la atención infantil durante horas.",
+  "sections": [
+    {
+      "id": "por-que-falla-el-patio-sin-estructura",
+      "heading": "Por qué los niños piden pantallas aunque tengan juguetes fuera",
+      "level": 2,
+      "paragraphs": [
+        "Muchas veces el jardín está lleno de juguetes sueltos tirados por el césped, pero los niños salen cinco minutos, se aburren y vuelven dentro pidiendo la tablet. El motivo suele ser la falta de una invitación clara al juego o el exceso de calor sin una zona cómoda de sombra.",
+        "Cuando agrupas los materiales en dos o tres rincones definidos —un arenero limpio, una mesa a su altura y un punto de agua fresca— el cerebro infantil identifica enseguida qué puede hacer sin necesidad de que un adulto dirija cada paso."
+      ],
+      "table": {
+        "caption": "Ejemplo de rutina de tarde en el patio (17:00 – 20:00 h)",
+        "headers": [
+          "Franja",
+          "Estación del patio",
+          "Actividad propuesta",
+          "Material necesario"
+        ],
+        "rows": [
+          [
+            "17:00 – 17:45",
+            "Mesa de picnic / sombra",
+            "Merienda fresca + pintura con agua",
+            "Mesa infantil, fruta, pincel y agua"
+          ],
+          [
+            "17:45 – 18:45",
+            "Arenero / Cocinita de barro",
+            "Recetas de barro o circuito de camiones",
+            "Arena, hojas, cacerolas o volquetes"
+          ],
+          [
+            "18:45 – 19:30",
+            "Zona de agua / Mesa sensorial",
+            "Lavado de juguetes o barquitos",
+            "Cubeta con agua, esponjas y embudos"
+          ],
+          [
+            "19:30 – 20:00",
+            "Cierre tranquilo",
+            "Riego de plantas y tapado del arenero",
+            "Regadera pequeña + ducha rápida"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rotacion-semanal-sin-gastar",
+      "heading": "La regla de la rotación semanal: menos juguetes, más tiempo de juego",
+      "level": 2,
+      "paragraphs": [
+        "Tener veinte moldes, diez camiones y cinco cubos amontonados en el arenero no aumenta el juego, sino el desorden. Prueba a guardar la mitad de los accesorios en un baúl cerrado y deja fuera solo un pequeño conjunto cada semana.",
+        "Una semana sacas los camiones y piedras de río para hacer carreteras; la siguiente cambias a moldes de heladería, cucharas de madera y agua en la cocinita de barro. La novedad periódica reactiva el interés sin gastar ni un euro.",
+        "Este sistema también facilita muchísimo la recogida diaria: cuando solo hay seis u ocho piezas fuera, incluso un niño de 2 años puede guardarlas en su cesta en dos minutos."
+      ]
+    },
+    {
+      "id": "estacion-agua-y-pintura-sin-manchas",
+      "heading": "Actividades refrescantes sin llenar la casa de suciedad",
+      "level": 2,
+      "paragraphs": [
+        "En tardes de mucho calor, el agua es el mejor imán para alejar las pantallas. Una actividad sorprendentemente duradera para niños de 2 a 6 años es pintar con brochas anchas y agua limpia sobre las baldosas calientes o una valla de madera: ven aparecer trazos oscuros que se evaporan mágicamente en cinco minutos.",
+        "También funciona muy bien montar un lavadero de coches o animales de plástico usando una cubeta con espuma suave y otra con agua limpia junto a la mesa picnic."
+      ],
+      "bullets": [
+        "Deja una toalla y chanclas cerca de la puerta para que entrar a casa no sea un drama.",
+        "Prepara una jarra de agua fresca con rodajas de fruta en su mesita para fomentar que beban solos."
+      ]
+    },
+    {
+      "id": "espacio-a-su-altura-autonomia",
+      "heading": "Muebles a su altura para fomentar el juego autónomo",
+      "level": 2,
+      "paragraphs": [
+        "Contar con una mesa de picnic infantil o una cocinita exterior a su medida permite que los niños preparen sus propias mezclas, merienden sentados a la sombra y ordenen sus cubos en los estantes inferiores sin depender de ayuda continua.",
+        "Si el patio es pequeño, una mesa de picnic con cubetas ocultas debajo reúne zona de merienda, manualidades y juego de arena en menos de un metro cuadrado."
+      ],
+      "callout": {
+        "label": "Hábito de recogida",
+        "text": "Convierte el cierre del arenero en parte del juego: regar dos macetas con el agua sobrante de la mesa sensorial y poner la tapa marca de forma natural el paso a la ducha."
+      }
+    },
+    {
+      "id": "adaptacion-a-terrazas-pequenas",
+      "heading": "Cómo aplicarlo si solo tienes terraza o balcón",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta un jardín enorme para disfrutar estas rutinas sin pantallas. En una terraza de piso basta con una mesa de agua y arena con tapa plana o una concha doble junto a un par de taburetes bajos bajo el toldo.",
+        "La clave sigue siendo la misma: ofrecer materiales abiertos (arena, agua, pinzas, pinceles) que permiten inventar usos nuevos cada tarde frente a juguetes con pilas que solo hacen una acción repetitiva.",
+        "Al mantener la constancia durante una semana, verás cómo los propios niños salen directamente hacia su rincón de juegos tras la siesta sin acordarse de pedir televisión ni móvil."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "EXIT Aksent Mesa de Picnic con Cubetas Arena y Agua",
+      "badge": "Centro del patio",
+      "bestFor": "Alternar merienda, pintura y juego sensorial sin pantallas en el mismo mueble",
+      "category": "Mesa picnic 2 en 1",
+      "dimensions": "94 × 94 × 50 cm",
+      "material": "Madera de cedro FSC + cubetas PP",
+      "sandCapacity": "25 – 40 kg en cubetas",
+      "ageRange": "2 a 6 años",
+      "priceRange": "125 € – 160 €",
+      "keySpecs": [
+        "Tapa desmontable que convierte la mesa sensorial en mesa de merienda",
+        "Dos bancos fijos para cuatro niños"
+      ],
+      "pros": [
+        "Facilita toda la rutina de tarde en un solo espacio ordenado",
+        "Cubetas fáciles de vaciar y limpiar"
+      ],
+      "cons": [
+        "No incluye sombrilla en todas las versiones"
+      ],
+      "analysis": "Una mesa picnic con cubetas ocultas es el corazón perfecto para tardes sin pantallas: sirve para merendar a las cinco y se transforma en estación de agua y arena al instante.",
+      "queryES": "EXIT Aksent mesa picnic arena agua",
+      "queryUS": "EXIT Aksent sand and water picnic table"
+    },
+    {
+      "name": "Set de Regadera, Cubo y Brochas de Juego Exterior",
+      "badge": "Básicos versátiles",
+      "bestFor": "Pintar con agua, regar plantas y trasvasar en la cocinita o arenero",
+      "category": "Accesorios aire libre",
+      "dimensions": "Tamaño infantil",
+      "material": "Plástico resistente / madera",
+      "sandCapacity": "N/A",
+      "ageRange": "2 a 7 años",
+      "priceRange": "12 € – 20 €",
+      "keySpecs": [
+        "Regadera ergonómica fácil de levantar llena",
+        "Herramientas ligeras de trasvase"
+      ],
+      "pros": [
+        "Fomentan autonomía y cuidado del jardín",
+        "Ocupan mínimo espacio"
+      ],
+      "cons": [
+        "Conviene elegir plástico grueso que no se raje al sol"
+      ],
+      "analysis": "Una regadera infantil y un par de brochas de pintor ofrecen horas de juego tranquilo con agua sin gastar en juguetes electrónicos.",
+      "queryES": "regadera infantil jardin juego exterior",
+      "queryUS": "kids watering can outdoor garden play set"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas horas al día es sano que jueguen fuera en verano?",
+      "answer": "Todo el tiempo posible evitando las horas de radiación UV extrema (12:00 a 16:30) o manteniéndose bajo sombra real con hidratación frecuente."
+    },
+    {
+      "question": "¿Qué hago si mi hijo solo quiere estar 10 minutos jugando solo?",
+      "answer": "Es normal al principio si está acostumbrado a pantallas. Siéntate con él los primeros cinco minutos para iniciar una historia en el arenero o cocinita y retírate poco a poco cuando esté concentrado."
+    },
+    {
+      "question": "¿Qué juguete dura más años en el jardín sin aburrir?",
+      "answer": "Los materiales abiertos como un buen arenero, una cocinita de barro o una mesa de agua y arena evolucionan con la edad del niño desde los 2 hasta los 7 años."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cocinitas-exterior-barro-mud-kitchen",
+    "mejores-mesas-picnic-infantiles-arenero-oculto",
+    "plum-discovery-mud-pie-kitchen-cocinita-barro",
+    "tp-toys-deluxe-wooden-mud-kitchen"
+  ]
+}

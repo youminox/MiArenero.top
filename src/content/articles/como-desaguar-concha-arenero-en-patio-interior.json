@@ -1,0 +1,197 @@
+{
+  "id": 233,
+  "slug": "como-desaguar-concha-arenero-en-patio-interior",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "areneros-plastico-conchas",
+  "title": "Cómo vaciar una concha con agua sin inundar el patio",
+  "metaDescription": "Trucos con sifón manual de manguera o bomba económica para vaciar en 2 minutos el agua de conchas grandes en patios interiores y regar las plantas.",
+  "primaryKeyword": "cómo vaciar agua de una concha arenero rápido",
+  "secondaryKeywords": [
+    "vaciar piscina concha terraza",
+    "sifon manual vaciar agua",
+    "reutilizar agua juego plantas"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"cómo vaciar agua de una concha arenero rápido\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "6 min",
+  "wordCount": 843,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para vaciar una concha arenero llena de agua en un patio interior sin inundar el suelo, no la vuelques de golpe: usa un sifón manual de pera o una manguera de jardín cebada por gravedad para dirigir el agua directo al sumidero o a las macetas en dos minutos. Si está al nivel del suelo sin desnivel, una bomba sumergible pequeña la vacía sin esfuerzo.",
+  "sections": [
+    {
+      "id": "problema-de-volcar-la-concha",
+      "heading": "Por qué volcar una concha llena de agua es mala idea en patios",
+      "level": 2,
+      "paragraphs": [
+        "Una concha de plástico doble (tipo 88×78 cm) llena hasta la mitad contiene entre 60 y 90 litros de agua: pesa casi 90 kilos y resulta imposible de levantar sin doblar el borde de plástico. Si intentas volcarla de golpe en un patio interior o terraza urbana, una ola de agua sucia inundará los rodapiés, las puertas de madera y las juntas de las baldosas.",
+        "Además, en terrazas comunitarias con bajantes pequeños, soltar 80 litros de golpe puede desbordar el sumidero y molestar a los vecinos de abajo."
+      ]
+    },
+    {
+      "id": "tabla-metodos-vaciado",
+      "heading": "Comparativa de métodos para vaciar conchas y piscinas pequeñas",
+      "level": 2,
+      "paragraphs": [
+        "Elige el método según si tu patio tiene desagüe cercano o si estás en un balcón plano:"
+      ],
+      "table": {
+        "caption": "Métodos para desaguar conchas infantiles en patios interiores",
+        "headers": [
+          "Método",
+          "Tiempo para 80 L",
+          "Requiere desnivel",
+          "Coste aproximado"
+        ],
+        "rows": [
+          [
+            "Sifón manual con pera de goma",
+            "3 a 5 minutos",
+            "Sí (aunque sea mínimo)",
+            "8 € – 14 €"
+          ],
+          [
+            "Manguera de jardín cebada al grifo",
+            "2 a 3 minutos",
+            "Sí (extremo más bajo)",
+            "0 € (si ya tienes manguera)"
+          ],
+          [
+            "Cubo y recogedor / regadera",
+            "8 a 10 minutos",
+            "No",
+            "0 €"
+          ],
+          [
+            "Mini bomba sumergible eléctrica",
+            "1 a 2 minutos",
+            "No (sube hasta 1,5 m)",
+            "18 € – 28 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-sifon-manguera-paso-a-paso",
+      "heading": "Cómo hacer un sifón con manguera en 30 segundos (sin aspirar con la boca)",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes una manguera normal en el patio, puedes vaciar la concha por gravedad sin gastar dinero y sin tragar agua sucia:",
+        "Conecta un extremo de la manguera al grifo del patio, mete el otro extremo dentro de la concha con agua y abre el grifo cinco segundos hasta que salga aire y se llene todo el tubo. Cierra el grifo, desconecta ese extremo rápido y llévalo directo al sumidero del suelo o a un arriate más bajo: la succión empezará al instante."
+      ],
+      "bullets": [
+        "Si no hay grifo cerca, sumerge toda la manguera enrollada dentro de la concha hasta que se llene de agua sin burbujas.",
+        "Tapa un extremo con el pulgar bajo el agua, sácalo y bájalo hacia la rejilla de desagüe o un cubo en un escalón inferior.",
+        "Suelta el pulgar y coloca una pinza en el borde de la concha para que el tubo no se mueva hasta vaciar el 95 % del agua."
+      ]
+    },
+    {
+      "id": "cuando-usar-bomba-sumergible",
+      "heading": "Cuándo compensa un sifón de pera o una mini bomba sumergible",
+      "level": 2,
+      "paragraphs": [
+        "El sifón por gravedad solo funciona si la punta de salida está más baja que el fondo de la concha (por ejemplo, en un sumidero empotrado en el suelo o bajando hacia un desagüe). Si estás en una terraza completamente plana y quieres llevar el agua hasta el fregadero o el inodoro, necesitas elevarla.",
+        "En ese caso, un sifón manual con pera de bombeo sirve para llenar cubos cómodamente, o bien una pequeña bomba sumergible de 25–40 W (como las de fuentes o acuarios grandes) conectada a un trozo de manguera vacía la concha entera en menos de dos minutos."
+      ],
+      "callout": {
+        "label": "Aprovecha el agua",
+        "text": "Si los niños solo jugaron con agua limpia y juguetes plásticos (sin jabón ni cloro), usa la manguera del sifón para regar directamente las macetas y jardineras del patio."
+      }
+    },
+    {
+      "id": "vaciar-ultimos-litros-sin-manchar",
+      "heading": "Cómo sacar los últimos dos centímetros de agua con arena",
+      "level": 2,
+      "paragraphs": [
+        "Ningún sifón ni bomba apura el último centímetro del fondo si hay algo de arena mezclada. Cuando quede poca agua, ya puedes inclinar la concha sin esfuerzo hacia una esquina y recoger el resto con una esponja grande de baño o un recogedor de goma hacia el cubo sin salpicar las paredes del patio.",
+        "Aclara la concha vacía con un chorro rápido, sécala con un paño y encaja la segunda mitad encima para guardarla limpia hasta el día siguiente, evitando que acumule hojas o agua de lluvia nocturna."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Sifón Manual de Trasvase con Pera de Bombeo y Manguera",
+      "badge": "Más económico",
+      "bestFor": "Vaciar conchas y piscinas pequeñas hacia cubos o desagües sin esfuerzo",
+      "category": "Accesorios de vaciado",
+      "dimensions": "Manguera flexible de 2 metros",
+      "material": "PVC transparente + pera de goma con válvula antirretorno",
+      "sandCapacity": "Caudal de 8–12 L/min",
+      "ageRange": "Uso adulto",
+      "priceRange": "9 € – 15 €",
+      "keySpecs": [
+        "Bomba de mano en línea: basta apretar 4 veces para iniciar el flujo",
+        "Válvula direccional integrada que evita el retroceso del agua",
+        "Ligero y fácil de guardar enrollado en un cajón"
+      ],
+      "pros": [
+        "No requiere electricidad ni grifo cercano para cebar el tubo",
+        "Control total del chorro para llenar regaderas sin salpicar"
+      ],
+      "cons": [
+        "Requiere que el punto de descarga esté ligeramente más bajo que la concha"
+      ],
+      "analysis": "Un sifón manual con pera cuesta poco más de 10 euros y elimina para siempre el problema de volcar 80 litros de agua en mitad de un patio interior.",
+      "queryES": "sifon manual trasvase agua pera manguera",
+      "queryUS": "manual siphon pump hose water transfer"
+    },
+    {
+      "name": "Mini Bomba Sumergible de Agua 25W–40W con Boquillas",
+      "badge": "Para terrazas planas",
+      "bestFor": "Subir el agua desde el suelo hasta un lavadero o desagüe elevado",
+      "category": "Bombas de vaciado",
+      "dimensions": "10 × 8 × 9 cm",
+      "material": "Carcasa ABS estanca IPX8",
+      "sandCapacity": "Hasta 1.500 – 2.000 L/hora",
+      "ageRange": "Uso adulto (sin niños dentro)",
+      "priceRange": "18 € – 28 €",
+      "keySpecs": [
+        "Ventosas inferiores para fijarla al fondo de la concha",
+        "Capaz de elevar agua hasta 1,5 – 2 metros de altura",
+        "Filtro desmontable que retiene hojas grandes"
+      ],
+      "pros": [
+        "Vacía una concha entera en menos de 2 minutos sin desnivel",
+        "Sirve también para vaciar piscinas hinchables infantiles"
+      ],
+      "cons": [
+        "Nunca debe usarse con niños dentro ni si hay mucha arena en el fondo"
+      ],
+      "analysis": "Si tu patio no tiene sumidero en el suelo y necesitas mandar el agua a un fregadero o desagüe alto, esta mini bomba sumergible hace todo el trabajo en dos minutos.",
+      "queryES": "mini bomba sumergible agua 25w vaciado piscina",
+      "queryUS": "small submersible water pump 400 gph"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo reutilizar el agua de la concha para regar las plantas del patio?",
+      "answer": "Sí, siempre que no hayáis echado espuma de baño, jabón ni pastillas de cloro. Para plantas ornamentales y macetas es una forma estupenda de no desperdiciar 80 litros cada tarde."
+    },
+    {
+      "question": "¿Qué hago si hay arena en el fondo de la concha antes de usar una bomba?",
+      "answer": "No pongas la bomba sumergible directamente sobre arena suelta porque rayará el rotor. Usa primero el sifón de manguera o deja reposar el agua 10 minutos y mantén la punta a dos centímetros del fondo."
+    },
+    {
+      "question": "¿Se puede dejar el agua varios días tapada con la otra mitad de la concha?",
+      "answer": "En verano no es recomendable dejarla más de 24 o 48 horas: aunque esté tapada, el calor favorece la proliferación de bacterias y algas en agua sin depurar."
+    },
+    {
+      "question": "¿Cómo evito que la concha se doble al vaciar los últimos litros?",
+      "answer": "Sujeta siempre por la parte más ancha del borde curvo cuando quede menos de un cubo de agua en el interior, nunca tires de una sola esquina con la concha llena."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-areneros-plastico-con-tapa-ninos",
+    "mejores-areneros-concha-doble-agua-arena",
+    "little-tikes-turtle-sandbox-arenero-tortuga",
+    "step2-naturally-playful-sandbox-ii"
+  ]
+}

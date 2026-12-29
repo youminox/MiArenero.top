@@ -1,0 +1,169 @@
+{
+  "id": 243,
+  "slug": "cuanto-ocupa-palet-sacos-arena-transporte-coche",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arena-infantil-silice-cinetica",
+  "title": "Cómo transportar sacos de arena sin dañar el coche",
+  "metaDescription": "Cálculo de carga útil del maletero si compras 12–16 sacos de 25 kg, reparto de peso sobre el eje trasero y cuándo compensa el envío a domicilio.",
+  "primaryKeyword": "cuántos sacos de 25 kg caben en el maletero",
+  "secondaryKeywords": [
+    "peso 15 sacos arena coche",
+    "envio domicilio sacos arena",
+    "reparto carga maletero sacos"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"cuántos sacos de 25 kg caben en el maletero\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "5 min",
+  "wordCount": 865,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque por volumen quepan 15 sacos de 25 kg en un maletero familiar, el peso total (375 kg) concentrado en el eje trasero supera la carga máxima de muchos turismos y daña la suspensión o la bandeja del maletero. Lo seguro es transportar un máximo de 6 a 8 sacos por viaje (150–200 kg) repartidos hacia los respaldos o pedir envío a domicilio.",
+  "sections": [
+    {
+      "id": "problema-peso-vs-volumen",
+      "heading": "Por qué el límite del coche es el peso y no el espacio del maletero",
+      "level": 2,
+      "paragraphs": [
+        "Un saco de 25 kg de arena de sílice ocupa apenas 17 litros (unos 50×35×12 cm), por lo que en cualquier maletero medio cabrían veinte sacos apilados sin tapar la luna trasera. El peligro es olvidar que veinte sacos pesan 500 kg: el equivalente a llevar seis adultos sentados sobre el parachoques trasero.",
+        "La carga útil total de un turismo compacto ronda los 400–450 kg incluyendo conductor, pasajeros y combustible. Concentrar 350 kg solo en el voladizo trasero levanta el morro del coche, reduce la adherencia de la dirección al frenar y puede partir el tablero falso que cubre la rueda de repuesto."
+      ],
+      "bullets": [
+        "Revisa la ficha técnica del vehículo (MMR / MMA menos tara) antes de cargar material de obra.",
+        "Los tableros de fibra del doble fondo del maletero suelen soportar un máximo de 75–100 kg puntuales."
+      ]
+    },
+    {
+      "id": "tabla-carga-por-tipo-coche",
+      "heading": "Cuántos sacos de 25 kg llevar según tu coche y dónde colocarlos",
+      "level": 2,
+      "paragraphs": [
+        "En la tabla tienes una referencia realista para transportar arena sin forzar amortiguadores ni arriesgarte a reventar un neumático en baches."
+      ],
+      "table": {
+        "caption": "Límite práctico de sacos de 25 kg por viaje según vehículo (solo conductor)",
+        "headers": [
+          "Tipo de vehículo",
+          "Sacos recomendados / viaje",
+          "Peso total arena",
+          "Colocación segura"
+        ],
+        "rows": [
+          [
+            "Utilitario pequeño",
+            "4 – 5 sacos",
+            "100 – 125 kg",
+            "2 en suelo tras asientos, 2–3 en maletero"
+          ],
+          [
+            "Compacto / Berlina",
+            "6 – 8 sacos",
+            "150 – 200 kg",
+            "Pegados al respaldo trasero en horizontal"
+          ],
+          [
+            "SUV / Familiar (Combi)",
+            "8 – 10 sacos",
+            "200 – 250 kg",
+            "Abatiendo asientos para repartir entre ejes"
+          ],
+          [
+            "Furgoneta pequeña",
+            "14 – 16 sacos",
+            "350 – 400 kg",
+            "Centrados entre eje delantero y trasero"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-repartir-carga-sin-romper-bandeja",
+      "heading": "Cómo proteger el maletero y repartir el peso entre ejes",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a recoger entre 6 y 8 sacos en tienda, pon primero una lona gruesa o cartón resistente en el maletero: los sacos de plástico suelen traer polvo fino por fuera o rasgarse con las esquinas del cierre.",
+        "Coloca los sacos lo más pegados posible al respaldo de los asientos traseros —nunca junto al portón— y, si llevas 8 o más, abate el respaldo trasero o coloca dos sacos en el suelo detrás de los asientos delanteros para centrar el peso entre las cuatro ruedas."
+      ],
+      "callout": {
+        "label": "Sube la presión de las ruedas",
+        "text": "Si vas a hacer un viaje cargado con 200 kg en el coche, ajusta la presión de los neumáticos traseros al valor de «carga máxima» indicado en la puerta del conductor."
+      }
+    },
+    {
+      "id": "cuando-compensa-envio-a-domicilio",
+      "heading": "Cuándo sale más rentable pedir los sacos por Internet",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas llenar un arenero estándar de 120×120 cm (8–10 sacos) o uno XXL de 150×150 cm (14–16 sacos), hacer dos viajes en coche más cargar y descargar 400 kg a pulso desde el carro hasta el jardín cuesta tiempo, gasolina y riesgo de lumbalgia.",
+        "Pedir lotes de 6, 8 o 10 sacos en Amazon o almacenes con envío a pie de calle suele compensar con creces por apenas 10–20 € de diferencia frente a tienda física."
+      ],
+      "bullets": [
+        "Comprueba si el transportista entrega con transpaleta en la puerta del garaje.",
+        "Ten preparada una carretilla de mano o un carrito plegable para llevar los sacos del portal al jardín."
+      ]
+    },
+    {
+      "id": "que-es-un-palet-completo",
+      "heading": "Cuánto ocupa un palet completo de arena si compras al por mayor",
+      "level": 2,
+      "paragraphs": [
+        "Un palet europeo estándar (120×80 cm) suele traer entre 40 y 42 sacos de 25 kg (1.000 kg en total), una cantidad pensada para colegios o guarderías, nunca para un arenero doméstico que necesita entre 4 y 12 sacos."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Pack de Sacos de Arena de Sílice Lavada Infantil 25 kg (Envío a domicilio)",
+      "badge": "Sin cargar coche",
+      "bestFor": "Recibir 150 a 250 kg directamente en casa sin dañar la suspensión del turismo",
+      "category": "Arena de sílice envío",
+      "dimensions": "Sacos de 25 kg",
+      "material": "Sílice lavada y tamizada infantil",
+      "sandCapacity": "Packs de 4, 6, 8 o 10 sacos",
+      "ageRange": "Todas las edades",
+      "priceRange": "10 € – 15 € / saco en lote",
+      "keySpecs": [
+        "Lotes preparados para areneros estándar sin viajes al almacén",
+        "Sacos sellados limpios sin polvo exterior",
+        "Grano certificado para uso infantil",
+        "Ahorra tiempo, combustible y esfuerzo físico"
+      ],
+      "pros": [
+        "Evita sobrecargar el eje trasero del coche",
+        "Suele salir más barato por saco comprando packs de 6–10 unidades"
+      ],
+      "cons": [
+        "La entrega estándar suele ser a pie de calle o portal"
+      ],
+      "analysis": "Pedir la arena en packs con entrega a domicilio es la forma más cómoda y segura de llenar un arenero mediano o grande sin destrozar el maletero.",
+      "queryES": "arena silice arenero infantil pack sacos 25 kg",
+      "queryUS": "play sand washed 50 lb bags delivery"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos sacos de 25 kg caben en el suelo detrás de los asientos delanteros?",
+      "answer": "Dos sacos tumbados (uno a cada lado, 50 kg totales) caben bien en casi cualquier coche y ayudan mucho a equilibrar el peso hacia el centro del vehículo."
+    },
+    {
+      "question": "¿Se puede llevar un palet en un remolque ligero?",
+      "answer": "No: los remolques ligeros sin freno tienen una MMA máxima de 750 kg (incluyendo el propio remolque), y un palet de arena pesa 1.000 kg."
+    },
+    {
+      "question": "¿Cómo evito que se rompan los sacos al sacarlos del maletero?",
+      "answer": "Agárralos siempre abrazando el centro del saco por debajo, nunca tirando de las esquinas soldadas del plástico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejor-arena-para-arenero-infantil-sacos",
+    "mejor-arena-cinetica-kits-moldeables-ninos",
+    "arena-silice-lavada-infantil-25kg-en71",
+    "quikrete-premium-play-sand-50lb"
+  ]
+}

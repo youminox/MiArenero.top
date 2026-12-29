@@ -1,0 +1,200 @@
+{
+  "id": 47,
+  "slug": "como-instalar-grifo-agua-real-cocinita-exterior",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cocinitas-barro-zonas-juego",
+  "title": "Cómo poner un grifo de agua real en una mud kitchen",
+  "metaDescription": "Dos sistemas sencillos sin obras: garrafa dispensadora elevada con grifo dosificador (ahorro de agua) o conector rápido de manguera con llave reguladora.",
+  "primaryKeyword": "cómo poner un grifo con agua real en cocinita exterior",
+  "secondaryKeywords": [
+    "deposito agua cocinita barro",
+    "grifo funcional mud kitchen",
+    "ahorrar agua juegos jardin"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"cómo poner un grifo con agua real en cocinita exterior\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min",
+  "wordCount": 1206,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Existen dos formas sencillas de poner agua real en una cocinita exterior sin hacer obras: colocar una garrafa de 5 a 10 litros con grifo dosificador sobre el salpicadero (ideal para ahorrar agua y controlar el caudal por gravedad), o instalar un grifo real de jardín bajo la trasera conectado a la manguera mediante un racor rápido con llave de paso reguladora.",
+  "sections": [
+    {
+      "id": "comparativa-sistemas-agua",
+      "heading": "Depósito por gravedad frente a conexión directa de manguera",
+      "level": 2,
+      "paragraphs": [
+        "Antes de taladrar la encimera o comprar racores de fontanería, decide cuánta agua quieres que salga realmente. Una manguera abierta a presión normal vacía 12 litros por minuto: si dos niños de 3 años la dejan abierta mientras recogen piñas, en diez minutos tendrás un barrizal intransitable en la terraza.",
+        "La tabla siguiente compara los dos métodos más usados para que elijas el que mejor encaja con tu espacio y presupuesto."
+      ],
+      "table": {
+        "caption": "Comparativa de sistemas de agua real para cocinitas de barro",
+        "headers": [
+          "Criterio",
+          "Garrafa elevada con grifo",
+          "Grifo real conectado a manguera"
+        ],
+        "rows": [
+          [
+            "Coste aproximado",
+            "10 € – 18 €",
+            "25 € – 45 €"
+          ],
+          [
+            "Control del gasto de agua",
+            "Total (limitado a 5–10 L)",
+            "Medio (exige llave reguladora)"
+          ],
+          [
+            "Herramientas necesarias",
+            "Ninguna o un listón de sujeción",
+            "Taladro, corona 20 mm y llave inglesa"
+          ],
+          [
+            "Riesgo de encharcamiento",
+            "Muy bajo",
+            "Alto si no se limita el caudal"
+          ],
+          [
+            "Ideal para",
+            "Terrazas, patios y juego diario",
+            "Jardines grandes con césped drenante"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "opcion-1-garrafa-grifo-gravedad",
+      "heading": "Opción 1: garrafa dispensadora por gravedad (la más práctica)",
+      "level": 2,
+      "paragraphs": [
+        "Es el sistema que incluyen de serie las mejores cocinitas comerciales y el más recomendable para casi todas las familias. Consiste en apoyar un depósito rígido de plástico alimentario (5 a 10 litros) con grifo inferior en una repisa situada justo encima del fregadero.",
+        "Al abrir el tapón superior ligeramente para que entre aire, el agua cae con un chorrito constante y realista en cuanto el niño gira la palanca. Si el depósito pesa lleno unos 8 o 10 kg, fíjalo al panel trasero con una correa de nailon o dos listones laterales para evitar vuelcos."
+      ],
+      "bullets": [
+        "Elige garrafas con grifo de palanca giratoria o pulsador suave: los grifos de rosca duros cuestan mucho a manos de 2 años.",
+        "Puedes rellenarla con agua tibia en días frescos para alargar el juego en primavera u otoño.",
+        "Cuando se acaba el depósito, se acaba el barro líquido sin discusiones ni grifos olvidados."
+      ]
+    },
+    {
+      "id": "opcion-2-grifo-real-manguera",
+      "heading": "Opción 2: cómo conectar un grifo real de jardín a la manguera",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas el realismo total de un grifo metálico en la encimera y tienes una toma de agua cerca, puedes instalar un grifo sencillo de jardín (tipo esfera o pico curvo de 1/2 pulgada) fijado detrás del fregadero.",
+        "Perfora un orificio pasante en la madera de la encimera o del salpicadero con una broca de pala de 21 mm, pasa un codo roscado macho-hembra de 1/2 pulgada con junta de goma y enrosca por debajo un conector rápido tipo Gardena para enchufar la manguera cuando vayan a jugar."
+      ],
+      "bullets": [
+        "Paso 1: Coloca siempre una llave de paso reguladora en el conector de la manguera para reducir la presión a un hilo de agua suave.",
+        "Paso 2: Sella el orificio de la madera con silicona neutra o una arandela de goma para que el agua no pudra la encimera.",
+        "Paso 3: Desconecta la manguera y vacía el grifo antes de las heladas de invierno."
+      ],
+      "callout": {
+        "label": "Truco para no malgastar agua",
+        "text": "Si usas conexión a manguera, intercala un reductor de caudal o abre la llave de pared apenas un cuarto de vuelta. Con un hilo fino de agua llenan igual sus cacerolas y evitas salpicaduras en la ropa."
+      }
+    },
+    {
+      "id": "alternativa-dispensador-bomba-usb",
+      "heading": "Alternativa sin presión: dispensador automático recargable",
+      "level": 2,
+      "paragraphs": [
+        "Otra opción muy limpia es adaptar un dispensador eléctrico USB de los que se usan en garrafas de agua mineral. Esconde una garrafa de 5 o 8 litros en el estante inferior de la cocinita, pasa el tubo de silicona por un agujero de 10 mm en la encimera y fija el caño encima del fregadero.",
+        "Con solo pulsar el botón superior sale agua al instante durante unos segundos y vuelve a parar. Eso sí, al llevar batería interna, conviene retirar el cabezal si va a llover fuerte o guardarlo dentro de casa al terminar."
+      ]
+    },
+    {
+      "id": "desague-y-limpieza-sin-atascos",
+      "heading": "Cómo gestionar el agua sucia y evitar atascos con barro",
+      "level": 2,
+      "paragraphs": [
+        "Poner agua real implica pensar adónde va el agua sucia. Nunca conectes un desagüe con sifón doméstico a una cocinita de barro: la arena, la tierra arcillosa y las hojas forman un tapón sólido en el primer codo.",
+        "La solución más cómoda es combinar el grifo con un bol de acero inoxidable extraíble (sin agujero de desagüe) o, si perforas un desagüe directo, colocar debajo un cubo ancho con un colador metálico arriba que retenga piedras y hojas antes de regar el jardín con el agua restante."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Depósito Bidón de Agua 10 Litros con Grifo Dosificador Libre de BPA",
+      "badge": "Sistema recomendado",
+      "bestFor": "Conseguir agua corriente realista en cocinitas de barro sin gastar de más",
+      "category": "Depósito de agua por gravedad",
+      "dimensions": "31 × 17 × 26 cm (10 L)",
+      "material": "Polietileno alimentario HD resistente a golpes",
+      "sandCapacity": "10 litros de agua",
+      "ageRange": "2 a 7 años",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Grifo inferior desmontable con giro suave para niños",
+        "Boca ancha superior para rellenar y limpiar por dentro",
+        "Asa integrada para transportarlo lleno desde el grifo",
+        "Sin conexión a mangueras ni riesgo de fuga continua"
+      ],
+      "pros": [
+        "Limita el consumo total de agua por sesión a 10 litros",
+        "Instalación en cero minutos sobre cualquier balda superior"
+      ],
+      "cons": [
+        "Hay que dejar el tapón superior ligeramente desenroscado para que no haga vacío"
+      ],
+      "analysis": "Un bidón rígido de camping de 10 litros con grifo inferior es la manera más rápida, barata y sostenible de dar agua real a una mud kitchen. Su boca ancha permite limpiarlo con facilidad si queda verdín en verano y su caudal por gravedad evita que el jardín acabe convertido en una piscina.",
+      "queryES": "bidon agua 10 litros grifo camping libre bpa",
+      "queryUS": "10L water jug with spigot camping dispenser bpa free"
+    },
+    {
+      "name": "Dispensador Automático de Agua USB con Caño Inoxidable para Garrafa",
+      "badge": "Opción moderna sin repisa",
+      "bestFor": "Esconder la garrafa bajo la encimera y tener un caño minimalista arriba",
+      "category": "Bomba dispensadora de agua",
+      "dimensions": "Caño de 13 cm + tubo silicona 55 cm",
+      "material": "ABS + acero inoxidable 304",
+      "sandCapacity": "Compatible con garrafas de 5 a 20 L",
+      "ageRange": "3 a 7 años",
+      "priceRange": "11 € – 17 €",
+      "keySpecs": [
+        "Activación por botón táctil apto para niños",
+        "Batería recargable por USB de larga duración",
+        "Permite ocultar el depósito en la balda inferior",
+        "Caudal constante de bajo consumo"
+      ],
+      "pros": [
+        "Estética muy limpia similar a un grifo de cocina real",
+        "No requiere fuerza para girar válvulas"
+      ],
+      "cons": [
+        "No es resistente a lluvia intensa: hay que resguardarlo en invierno"
+      ],
+      "analysis": "Si tu cocinita no tiene repisa alta para apoyar una garrafa por gravedad, esta pequeña bomba USB resuelve el problema en cinco minutos. Colocas el depósito oculto debajo de la encimera, pasas el tubito de silicona por un agujero discreto y los niños disfrutan de un grifo de botón con flujo controlado.",
+      "queryES": "dispensador bomba agua usb garrafa acero inoxidable",
+      "queryUS": "usb water bottle pump dispenser stainless steel"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánta agua necesita una tarde de juego en cocinita de barro?",
+      "answer": "Con entre 5 y 8 litros es más que suficiente para una tarde entera de trasvases, sopas de hojas y mezcla de barro para uno o dos niños."
+    },
+    {
+      "question": "¿Por qué deja de salir agua del bidón al cabo de un minuto?",
+      "answer": "Porque se crea vacío en el interior al salir el líquido. Basta con dejar el tapón superior girado media vuelta flojo o hacer un microagujero de 1 mm en la tapa para que entre aire."
+    },
+    {
+      "question": "¿Es seguro usar un dispensador eléctrico USB cerca del agua?",
+      "answer": "Sí, funciona con batería interna de 5V (baja tensión sin peligro de descarga) y no va enchufado a la red mientras juegan. Solo asegúrate de desconectar el cable de carga y tapar el puerto USB con su goma."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cocinitas-exterior-barro-mud-kitchen",
+    "mejores-mesas-picnic-infantiles-arenero-oculto",
+    "plum-discovery-mud-pie-kitchen-cocinita-barro",
+    "tp-toys-deluxe-wooden-mud-kitchen"
+  ]
+}

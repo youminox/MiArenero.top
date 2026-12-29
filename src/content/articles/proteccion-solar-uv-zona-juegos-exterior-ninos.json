@@ -1,0 +1,191 @@
+{
+  "id": 81,
+  "slug": "proteccion-solar-uv-zona-juegos-exterior-ninos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cocinitas-barro-zonas-juego",
+  "title": "Protección solar UV en la zona de juegos del jardín",
+  "metaDescription": "Horarios seguros según índice UV, diferencias entre tejido HDPE transpirable y poliéster UPF 50+, y cálculo de sombra móvil según el sol de tarde.",
+  "primaryKeyword": "protección solar UPF 50+ zona juegos jardín",
+  "secondaryKeywords": [
+    "indice uv juego exterior ninos",
+    "tela upf 50 toldo infantil",
+    "sombra segura patio verano"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"protección solar UPF 50+ zona juegos jardín\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "6 min",
+  "wordCount": 839,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para crear una zona de juegos segura en el jardín durante el verano combina dos medidas: limita el juego al aire libre sin sombra cuando el índice UV supere 6 (habitualmente de 12:00 a 16:30) e instala un toldo o vela de sombra con factor UPF 50+ o tejido HDPE transpirable que bloquee al menos el 95 % de la radiación ultravioleta dejando circular el aire caliente.",
+  "sections": [
+    {
+      "id": "indice-uv-y-horarios-seguros",
+      "heading": "Índice UV y horarios recomendados para jugar en el jardín",
+      "level": 2,
+      "paragraphs": [
+        "La piel infantil es mucho más fina y sensible a la radiación acumulada que la de un adulto. En lugar de guiarte solo por la sensación de calor, consulta el índice UV diario en la aplicación meteorológica de tu móvil: un día fresco con viento de mayo puede tener un índice UV tan alto como uno caluroso de julio.",
+        "Cuando el índice UV se sitúa entre 3 y 5 basta con crema solar, gorra y sombra parcial; a partir de índice 6 o superior (muy frecuente de mayo a septiembre en España y Latinoamérica), la exposición directa sin toldo debe evitarse en las horas centrales."
+      ],
+      "table": {
+        "caption": "Guía de protección según el índice UV del día",
+        "headers": [
+          "Índice UV",
+          "Nivel de riesgo",
+          "Medida en la zona de juegos",
+          "Franja habitual en verano"
+        ],
+        "rows": [
+          [
+            "1 – 2",
+            "Bajo",
+            "Juego libre al sol con protección básica",
+            "Antes de 10:00 y tras 19:00"
+          ],
+          [
+            "3 – 5",
+            "Moderado",
+            "Crema SPF 50+, gorra y descansos a la sombra",
+            "10:00 – 12:00 y 17:30 – 19:00"
+          ],
+          [
+            "6 – 7",
+            "Alto",
+            "Imprescindible toldo UPF 50+ o sombra densa",
+            "12:00 – 13:30 y 16:30 – 17:30"
+          ],
+          [
+            "8 – 11+",
+            "Muy alto / Extremo",
+            "Evitar exterior directo; jugar bajo porche o interior",
+            "13:30 – 16:30"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hdpe-vs-poliester-upf50",
+      "heading": "Tejido HDPE transpirable o poliéster UPF 50+: cuál elegir",
+      "level": 2,
+      "paragraphs": [
+        "Al comprar un toldo vela o parasol para cubrir un arenero, una cocinita de barro o una mesa sensorial verás dos materiales principales: el polietileno de alta densidad (HDPE) microperforado y el poliéster recubierto de poliuretano.",
+        "El HDPE de 185–220 g/m² es ideal en zonas muy calurosas porque deja pasar la brisa caliente hacia arriba, reduciendo la sensación de bochorno debajo, mientras bloquea entre el 90 % y el 95 % de los rayos UV. El poliéster con certificado UPF 50+ bloquea el 98 % de la radiación y además es impermeable frente a lluvias ligeras, aunque retiene algo más el calor si está muy bajo."
+      ],
+      "bullets": [
+        "HDPE microperforado: máxima ventilación, no embolsa agua de lluvia ni sufre tanto el viento.",
+        "Poliéster UPF 50+: bloqueo máximo UV e impermeable, requiere inclinación para evacuar agua."
+      ]
+    },
+    {
+      "id": "calculo-de-sombra-movil",
+      "heading": "Cómo calcular la sombra móvil de la tarde",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente es instalar un toldo cuadrado justo encima de la cocinita o del arenero pensando que dará sombra todo el día. A partir de las 16:30, el sol desciende en diagonal hacia el oeste y la sombra se desplaza varios metros hacia el lado contrario.",
+        "Para proteger la zona de juego durante toda la tarde, orienta el toldo ligeramente hacia el suroeste-oeste o elige modelos con techo inclinable y postes regulables en altura. En velas triangulares o cuadradas, instala el borde oeste unos 40 cm más bajo que el este para frenar la entrada del sol rasante."
+      ],
+      "callout": {
+        "label": "Reflejo en la arena",
+        "text": "La arena clara y el agua reflejan entre un 15 % y un 25 % de la radiación UV hacia arriba. Incluso bajo toldo, aplica protector solar en cara, hombros y empeines."
+      }
+    },
+    {
+      "id": "superficies-que-queman",
+      "heading": "Cuidado con el suelo y juguetes que acumulan calor",
+      "level": 2,
+      "paragraphs": [
+        "La radiación solar directa no solo afecta a la piel: las losetas de caucho oscuro, el césped artificial y las tapas de plástico de colores intensos pueden superar fácilmente los 55 °C tras dos horas al sol de julio.",
+        "Antes de dejar que los niños salgan descalzos a la zona de juegos, toca con la palma de la mano el borde del arenero, los utensilios metálicos de la cocinita de barro y el pavimento. Mantener esas piezas bajo sombra continua evita quemaduras por contacto al primer apoyo."
+      ]
+    },
+    {
+      "id": "anclaje-seguro-sin-riesgos",
+      "heading": "Instalación segura de velas y sombrillas en zonas infantiles",
+      "level": 2,
+      "paragraphs": [
+        "Si optas por una sombrilla de pie lateral o central junto a una mesa de juegos, asegúrala siempre con una base rellenable de al menos 25–30 kg para que una racha de viento no la vuelque sobre los niños.",
+        "En velas de sombra tensadas entre muros o postes de madera, fija los anclajes por encima de los 2,20 metros de altura para que ningún cable tensor o mosquetón quede al alcance de las manos.",
+        "Revisa periódicamente la tensión de los cables tras tormentas de verano y retira las velas ligeras si anuncian rachas fuertes para evitar desgarros en las costuras. Con una buena planificación de sombra y horarios, los niños podrán disfrutar del jardín con seguridad incluso en los meses más calurosos."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Toldo Vela Sombra HDPE 3 × 3 m (Bloqueo UV 95%)",
+      "badge": "Más transpirable",
+      "bestFor": "Crear sombra fresca sobre cocinitas, mesas sensoriales o areneros sin toldo",
+      "category": "Vela de sombra HDPE",
+      "dimensions": "300 × 300 cm",
+      "material": "HDPE 185 g/m² microperforado + anillas acero",
+      "sandCapacity": "Cubre 9 m² de zona de juego",
+      "ageRange": "Uso familiar exterior",
+      "priceRange": "22 € – 35 €",
+      "keySpecs": [
+        "Tejido permeable al aire que evita efecto invernadero debajo",
+        "Anillas en D de acero inoxidable en cada esquina"
+      ],
+      "pros": [
+        "Reduce la temperatura bajo el toldo sin embolsar aire caliente",
+        "Fácil de tensar con kit de mosquetones"
+      ],
+      "cons": [
+        "No es impermeable si llueve fuerte"
+      ],
+      "analysis": "Instalar una vela HDPE de 3×3 metros sobre la zona de juegos es la forma más económica y fresca de cubrir tanto el arenero como la cocinita de barro con ventilación natural.",
+      "queryES": "toldo vela sombra HDPE 3x3 jardin anti UV",
+      "queryUS": "HDPE sun shade sail 10x10 UV block backyard"
+    },
+    {
+      "name": "Base de Sombrilla Rellenable 30 kg con Ruedas",
+      "badge": "Seguridad antivuelco",
+      "bestFor": "Sujetar sombrillas de jardín junto a mesas de agua o areneros",
+      "category": "Soporte de parasol",
+      "dimensions": "50 × 50 cm",
+      "material": "Resina HDPE rellenable con agua o arena",
+      "sandCapacity": "Hasta 30 kg de lastre",
+      "ageRange": "Uso exterior",
+      "priceRange": "28 € – 42 €",
+      "keySpecs": [
+        "Compatible con mástiles de 38 a 48 mm",
+        "Peso suficiente para evitar vuelcos con brisas de verano"
+      ],
+      "pros": [
+        "Permite mover la sombra siguiendo el sol de la tarde",
+        "Evita accidentes por caída de mástiles"
+      ],
+      "cons": [
+        "Ocupa algo de espacio en terrazas estrechas"
+      ],
+      "analysis": "Si usas una sombrilla móvil para seguir la sombra del patio, una base pesada de al menos 25–30 kg es imprescindible para garantizar la estabilidad cerca de niños pequeños.",
+      "queryES": "base sombrilla jardin rellenable 30 kg",
+      "queryUS": "heavy duty fillable umbrella base 60 lb"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué diferencia hay entre SPF de crema y UPF de un toldo?",
+      "answer": "El SPF mide la protección de cremas solares frente a rayos UVB, mientras que el UPF mide cuánta radiación UV total (UVA y UVB) bloquea un tejido. Un tejido UPF 50+ solo deja pasar 1/50 parte (2 %) de la radiación."
+    },
+    {
+      "question": "¿El color del toldo influye en la protección solar?",
+      "answer": "Los colores más oscuros absorben más radiación UV y ofrecen ligeramente mayor bloqueo en tejidos sin recubrimiento, pero también irradian más calor hacia abajo. Los tonos crema, arena o gris claro dan una sombra más fresca."
+    },
+    {
+      "question": "¿Hay que poner crema solar a los niños aunque jueguen bajo toldo?",
+      "answer": "Sí, porque la arena clara, el agua y las paredes del patio reflejan parte de la radiación UV lateral hacia la piel."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cocinitas-exterior-barro-mud-kitchen",
+    "mejores-mesas-picnic-infantiles-arenero-oculto",
+    "plum-discovery-mud-pie-kitchen-cocinita-barro",
+    "tp-toys-deluxe-wooden-mud-kitchen"
+  ]
+}

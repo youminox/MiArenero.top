@@ -1,0 +1,186 @@
+{
+  "id": 79,
+  "slug": "como-evitar-que-se-decolore-plastico-arenero-sol",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "areneros-plastico-conchas",
+  "title": "Cómo evitar que el sol queme el plástico del arenero",
+  "metaDescription": "Causas de la degradación por rayos UV en polietileno y consejos sencillos de ubicación, limpieza neutra y cubiertas para mantener colores vivos años.",
+  "primaryKeyword": "cómo proteger plástico del arenero del sol UV",
+  "secondaryKeywords": [
+    "proteger plastico anti uv jardin",
+    "renovar color arenero plastico",
+    "durabilidad areneros polietileno"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"cómo proteger plástico del arenero del sol UV\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "6 min",
+  "wordCount": 803,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar que el sol decolore y vuelva quebradizo el plástico de tu arenero, colócalo en semisombra durante las horas centrales de radiación UV, límpialo solo con jabón neutro (nunca lejía ni disolventes) y cúbrelo con una funda transpirable si pasa meses sin usarse en invierno. También conviene elegir de inicio modelos rotomoldeados con estabilizadores anti-UV como Little Tikes, Step2 o Smoby.",
+  "sections": [
+    {
+      "id": "por-que-el-sol-degrada-el-plastico",
+      "heading": "Por qué los rayos UV queman el plástico y lo vuelven quebradizo",
+      "level": 2,
+      "paragraphs": [
+        "La radiación ultravioleta del sol rompe progresivamente las cadenas de polímeros en la capa superficial del polietileno y el polipropileno. Este proceso, conocido como fotodegradación, se nota primero como una pérdida de brillo y un aspecto blanquecino o tizoso en los colores vivos como el rojo, el azul o el verde.",
+        "El problema no es solo estético: cuando el plástico pierde sus plastificantes superficiales, se vuelve rígido y quebradizo. Un golpe con una pala o el peso de un niño apoyado en el borde puede rajar de golpe una concha económica tras dos veranos a pleno sol."
+      ],
+      "table": {
+        "caption": "Resistencia al sol según el tipo de plástico del arenero",
+        "headers": [
+          "Tipo de plástico",
+          "Tratamiento UV habitual",
+          "Resistencia a grietas",
+          "Vida útil al sol"
+        ],
+        "rows": [
+          [
+            "Polietileno rotomoldeado (Little Tikes, Step2)",
+            "Estabilizado en masa",
+            "Muy alta (doble pared)",
+            "8 – 15 años"
+          ],
+          [
+            "Polipropileno con filtro (Smoby, BIG)",
+            "Aditivo anti-UV",
+            "Media-Alta",
+            "4 – 7 años"
+          ],
+          [
+            "Plástico fino genérico de bazar",
+            "Sin aditivos o mínimo",
+            "Baja",
+            "1 – 2 veranos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ubicacion-y-sombra-estrategica",
+      "heading": "Ubicación inteligente: evita el sol directo de 12:00 a 17:00",
+      "level": 2,
+      "paragraphs": [
+        "La medida más eficaz y gratuita es aprovechar la sombra natural de un árbol, un muro o un porche durante las horas de mayor índice ultravioleta. El sol de primera hora de la mañana apenas castiga el plástico, mientras que la radiación vertical de mediodía multiplica la temperatura superficial de las tapas oscuras.",
+        "Además de proteger el material, mantener el arenero en semisombra evita que los bordes de plástico quemen los muslos y las manos de los niños en pleno julio y agosto.",
+        "Si tu patio no tiene árboles ni pérgola fija, orienta el arenero junto a una valla alta o instala una vela de sombra HDPE encima: reducirás la radiación directa hasta en un 95 % sin encerrar el calor."
+      ]
+    },
+    {
+      "id": "limpieza-neutra-sin-abrasivos",
+      "heading": "Productos de limpieza que estropean el color sin darte cuenta",
+      "level": 2,
+      "paragraphs": [
+        "Muchos padres desinfectan los juguetes de jardín con lejía concentrada, amoníaco o estropajos verdes abrasivos. Estos productos eliminan la microcapa protectora del polietileno y dejan poros microscópicos donde el sol penetra mucho más rápido.",
+        "Para limpiar un arenero de plástico basta con agua tibia, unas gotas de lavavajillas neutro y un paño suave o esponja blanda. Si hay verdín por humedad invernal, usa una mezcla suave de agua y vinagre blanco de limpieza y aclara bien con manguera."
+      ],
+      "bullets": [
+        "Prohibido usar lejía pura, acetona o limpiadores desengrasantes fuertes.",
+        "Evita hidrolimpiadoras a máxima presión muy cerca del plástico envejecido."
+      ]
+    },
+    {
+      "id": "protectores-uv-y-fundas",
+      "heading": "Uso de fundas exteriores y sprays protectores anti-UV",
+      "level": 2,
+      "paragraphs": [
+        "Cuando termine la temporada de calor y el arenero vaya a quedar semanas sin abrirse en el jardín, cubrirlo completo (incluida la tapa) con una funda impermeable con protección UV frena casi por completo el desgaste invernal.",
+        "También existen acondicionadores en spray para plásticos exteriores libres de siliconas tóxicas (como los formulados para mobiliario de jardín de resina) que hidratan la superficie y devuelven parte del tono original, aunque nunca deben aplicarse en zonas donde los bebés se lleven las manos a la boca."
+      ],
+      "callout": {
+        "label": "Nota de seguridad infantil",
+        "text": "Si usas un renovador de plástico para jardín, aclara bien con agua y jabón después de que actúe o resérvalo exclusivamente para la cara exterior fuera del alcance de bebés."
+      }
+    },
+    {
+      "id": "cuando-guardar-o-renovar",
+      "heading": "Almacenamiento invernal en conchas ligeras",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes una concha doble económica en terraza o patio, vaciar la arena al final del otoño, lavar ambas piezas y guardarlas apiladas en un trastero o bajo techo durante el invierno duplica su vida útil.",
+        "Las heladas nocturnas combinadas con el sol de mediodía crean dilataciones térmicas que fatigan el polipropileno fino; resguardarlo esos cuatro meses mantiene el plástico flexible para la primavera siguiente.",
+        "En el caso de modelos grandes rotomoldeados que permanecen todo el año en el jardín, revisa cada primavera que no haya acumulación de agua estancada sobre la tapa ni fisuras en las zonas de apoyo. Con una limpieza suave al inicio de la temporada y una funda protectora en los meses de desuso, los colores se mantendrán vivos durante muchas primaveras sin perder resistencia estructural."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Funda Protectora Impermeable Oxford 420D Anti-UV",
+      "badge": "Escudo solar y lluvia",
+      "bestFor": "Cubrir areneros de plástico completos cuando no se usan durante semanas",
+      "category": "Funda exterior anti-UV",
+      "dimensions": "120 × 120 cm / 150 × 150 cm",
+      "material": "Tejido Oxford 420D con revestimiento plateado UV",
+      "sandCapacity": "Universal",
+      "ageRange": "Uso exterior",
+      "priceRange": "16 € – 25 €",
+      "keySpecs": [
+        "Cordón ajustable inferior contra viento",
+        "Bloquea radiación UV directa sobre la tapa plástica"
+      ],
+      "pros": [
+        "Protege tanto la tapa original como los colores del cajón",
+        "Evita que el viento levante tapas ligeras"
+      ],
+      "cons": [
+        "Hay que retirarla cada vez que se juega"
+      ],
+      "analysis": "Cubrir un arenero de plástico con una funda Oxford 420D durante los meses de menor uso evita que la tapa superior se queme al sol y alarga años la intensidad del color.",
+      "queryES": "funda impermeable arenero 120x120 oxford 420d",
+      "queryUS": "heavy duty sandbox cover waterproof UV resistant"
+    },
+    {
+      "name": "Little Tikes Turtle Sandbox (Polietileno Anti-UV)",
+      "badge": "El más duradero",
+      "bestFor": "Quienes buscan un arenero de plástico que no se raje al sol",
+      "category": "Arenero rotomoldeado",
+      "dimensions": "109 × 96 × 30 cm",
+      "material": "Polietileno rotomoldeado doble pared",
+      "sandCapacity": "68 – 75 kg",
+      "ageRange": "12 meses a 6 años",
+      "priceRange": "75 € – 105 €",
+      "keySpecs": [
+        "Estabilizadores UV integrados en la resina",
+        "Paredes gruesas resistentes a impactos"
+      ],
+      "pros": [
+        "Dura muchos años sin volverse quebradizo",
+        "Cero montaje"
+      ],
+      "cons": [
+        "Precio superior a las conchas finas"
+      ],
+      "analysis": "Elegir de partida un modelo rotomoldeado como la tortuga de Little Tikes es la mejor garantía de no tener que reemplazar plástico agrietado cada dos veranos.",
+      "queryES": "Little Tikes arenero tortuga con tapa",
+      "queryUS": "Little Tikes Classic Turtle Sandbox"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede restaurar el color de un arenero de plástico quemado por el sol?",
+      "answer": "Puede mejorar visualmente aplicando un acondicionador de plásticos exteriores o limpiando la capa blanquecina superficial, pero la pérdida de pigmento por UV no es reversible al 100 %. Evita usar sopletes de calor en juguetes infantiles porque debilitan la estructura."
+    },
+    {
+      "question": "¿Es seguro usar un arenero que ya está descolorido?",
+      "answer": "Si solo ha perdido brillo, sigue siendo seguro. Pero si al presionar los bordes notas grietas finas, astillas de plástico o crujidos secos, conviene sustituirlo para evitar cortes."
+    },
+    {
+      "question": "¿Los colores oscuros se decoloran más que los claros?",
+      "answer": "Los rojos, azules intensos y verdes oscuros absorben más calor y muestran antes el blanqueamiento por UV que los tonos piedra, arena o beige."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-areneros-plastico-con-tapa-ninos",
+    "mejores-areneros-concha-doble-agua-arena",
+    "little-tikes-turtle-sandbox-arenero-tortuga",
+    "step2-naturally-playful-sandbox-ii"
+  ]
+}

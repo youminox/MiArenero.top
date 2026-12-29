@@ -1,0 +1,237 @@
+{
+  "id": 212,
+  "slug": "areneros-smoby-guia-modelos-jardin",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "areneros-plastico-conchas",
+  "title": "Areneros y mesas Smoby Green: guía de gama",
+  "metaDescription": "Analizamos la línea de exterior Smoby fabricada con plástico anti-UV reciclado: concha doble Green, arenero mariposa con aspersor y mesa agua/arena.",
+  "primaryKeyword": "areneros Smoby comparativa de modelos",
+  "secondaryKeywords": [
+    "smoby areneros opiniones",
+    "smoby life green exterior",
+    "smoby juguetes jardin"
+  ],
+  "searchIntentSummary": "Intención comercial (brand): posicionar \"areneros Smoby comparativa de modelos\" con análisis profundo de productos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Smoby Concha Doble Green",
+    "Smoby Mariposa Aspersor",
+    "Smoby Mesa Agua y Arena 2 en 1"
+  ],
+  "sandboxSpecBadge": {
+    "material": "Polipropileno anti-UV (gama Green reciclada)",
+    "dimensions": "87×78 a 167×111 cm",
+    "sandKg": "10 – 45 kg",
+    "ageRange": "18 meses – 6 años"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "7 min",
+  "wordCount": 975,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La gama de areneros y mesas de exterior Smoby destaca por fabricarse en Francia con plástico tratado anti-UV (incluyendo su línea ecológica Smoby Life / Green de material reciclado) a precios mucho más accesibles que los modelos rotomoldeados americanos. La Concha Doble Green es ideal para balcones, la Mariposa brilla con su aspersor en jardines y la Mesa 2 en 1 ofrece altura cómoda para terrazas.",
+  "comparisonTable": {
+    "caption": "Comparativa de los tres modelos principales de areneros y mesas Smoby en Amazon",
+    "headers": [
+      "Modelo Smoby",
+      "Medidas (cm)",
+      "Arena (kg)",
+      "Sistema agua / tapa",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Smoby Concha Doble Green (850205)",
+        "87 × 78 × 20 (pieza)",
+        "25 – 35 kg",
+        "Segunda concha hace de tapa o piscina",
+        "Balcones, terrazas y presupuesto ajustado"
+      ],
+      [
+        "Smoby Mariposa con Aspersor (850101)",
+        "167 × 111 × 18",
+        "30 – 45 kg",
+        "Conector manguera + tapón + funda",
+        "Jardines en verano con dos niños"
+      ],
+      [
+        "Smoby Mesa Agua y Arena 2 en 1",
+        "69 × 69 × 46",
+        "10 – 15 kg",
+        "2 tapas rígidas + accesorios barco/molde",
+        "Jugar de pie en patios sin mancharse"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Smoby Concha Doble Green (850205)",
+      "badge": "Más vendida",
+      "bestFor": "Terrazas urbanas, balcones y familias que buscan ligereza y cierre rápido",
+      "category": "Arenero concha de dos piezas",
+      "dimensions": "87 × 78 × 20 cm (cada mitad)",
+      "material": "Polipropileno 100 % reciclado estabilizado UV",
+      "sandCapacity": "25 – 35 kg (1 a 1,5 sacos de 25 kg)",
+      "ageRange": "18 meses a 5 años",
+      "priceRange": "32 € – 46 €",
+      "keySpecs": [
+        "Dos piezas independientes apilables para guardar en invierno",
+        "Gama Smoby Green con certificación ecológica de plástico reciclado",
+        "Tratamiento anti-UV que evita que se vuelva quebradizo al sol",
+        "Fondo texturizado antideslizante para usar con agua"
+      ],
+      "pros": [
+        "Muy económica y con gasto mínimo en arena (un solo saco)",
+        "La segunda pieza sirve de piscina de agua de día y de tapa de noche",
+        "Se limpia con manguera en dos minutos"
+      ],
+      "cons": [
+        "Sin tapón de desagüe: hay que volcar la pieza para vaciar el agua",
+        "Capacidad limitada si juegan dos niños mayores de 4 años"
+      ],
+      "analysis": "La Concha Doble Green 850205 es el producto estrella de Smoby para iniciarse en el juego de arena en casa. Frente a las conchas genéricas de bazar, mantiene un grosor uniforme en los bordes y un tratamiento anti-UV real que resiste varios veranos sin agrietarse. Su uso dual permite llenar una mitad con agua fresca en los días de calor y la otra con arena fina, cerrando todo por la noche al invertir la concha vacía encima. Además, al estar fabricada en Francia dentro de la serie reciclada Green, presenta tonos suaves verde-turquesa muy agradables en cualquier terraza.",
+      "queryES": "Smoby concha doble arenero green 850205",
+      "queryUS": "Smoby Green shell sandbox two piece"
+    },
+    {
+      "name": "Smoby Arenero Mariposa con Aspersor (850101)",
+      "badge": "Mejor para jardín",
+      "bestFor": "Niños de 2 a 6 años en patios o césped durante el verano",
+      "category": "Arenero doble conectado",
+      "dimensions": "167 × 111 × 18 cm (abierto)",
+      "material": "Polipropileno tratado anti-UV",
+      "sandCapacity": "30 – 45 kg (1,5 a 2 sacos de 25 kg)",
+      "ageRange": "2 a 6 años",
+      "priceRange": "55 € – 75 €",
+      "keySpecs": [
+        "Dos alas amplias unidas por un asiento central estable",
+        "Toma universal para conectar manguera de jardín y crear fuente",
+        "Tapón de desagüe integrado en la zona de agua",
+        "Incluye funda de plástico protectora para cubrir la arena"
+      ],
+      "pros": [
+        "El asiento puente central evita que el niño se siente sobre la arena mojada",
+        "El tapón inferior facilita vaciar el agua sucia sin esfuerzo",
+        "El aspersor refresca la zona de juego en días de calor"
+      ],
+      "cons": [
+        "No se cierra plegando un ala sobre la otra (depende de la funda)",
+        "Requiere un espacio de 1,70 m de largo al desplegarse"
+      ],
+      "analysis": "La Mariposa 850101 mejora la experiencia de la concha doble cuando tienes espacio en el jardín. Al estar ambas cubetas unidas mediante una pieza puente que hace de banco, la estructura gana mucha estabilidad y evita que las mitades se separen al jugar. Su punto diferencial es el racor central para manguera de jardín, que proyecta un pequeño chorro de agua suave ideal para refrescarse en julio y agosto, junto con un tapón de vaciado que ahorra tener que levantar la cubeta llena.",
+      "queryES": "Smoby mariposa arenero agua arena 850101",
+      "queryUS": "Smoby Butterfly sandbox water sprinkler"
+    },
+    {
+      "name": "Smoby Mesa de Actividades Agua y Arena 2 en 1",
+      "badge": "Para jugar de pie",
+      "bestFor": "Niños de 18 meses a 4 años en terrazas o pisos donde se busca limpieza",
+      "category": "Mesa sensorial infantil",
+      "dimensions": "69 × 69 × 46 cm",
+      "material": "Plástico soplado/inyectado anti-UV",
+      "sandCapacity": "10 – 15 kg (medio saco de 25 kg)",
+      "ageRange": "18 meses a 5 años",
+      "priceRange": "50 € – 70 €",
+      "keySpecs": [
+        "Dos cubetas extraíbles independientes para agua y arena",
+        "Dos tapas rígidas que convierten la mesa en mesa de dibujo o picnic",
+        "Incluye rastrillo, pala, barquito y dos moldes de arena",
+        "Patas desmontables con fijación estable anti-UV"
+      ],
+      "pros": [
+        "Al taparla sirve como mesita normal de terraza para merendar o pintar",
+        "Las cubetas se sacan para lavarlas en el fregadero o con manguera",
+        "Orificio central preparado para añadir una sombrilla estándar"
+      ],
+      "cons": [
+        "Altura fija de 46 cm: a partir de los 5 años queda algo baja",
+        "No incluye la sombrilla de serie en la mayoría de packs"
+      ],
+      "analysis": "Si prefieres que los niños jueguen de pie sin llenarse los pantalones de arena ni agacharse sobre el suelo, la Mesa 2 en 1 de Smoby es la alternativa más práctica de la marca. Sus dos cubetas extraíbles permiten separar el agua de la arena con cero mezclas accidentales, y cuando colocas las dos tapas rígidas superiores obtienes una superficie plana perfecta para merendar o hacer manualidades al aire libre.",
+      "queryES": "Smoby mesa agua y arena 2 en 1",
+      "queryUS": "Smoby Sand and Water Table 2 in 1"
+    }
+  ],
+  "sections": [
+    {
+      "id": "gama-smoby-green-y-anti-uv",
+      "heading": "Qué aporta la línea Smoby Life / Green frente al plástico genérico",
+      "level": 2,
+      "paragraphs": [
+        "Smoby fabrica la mayor parte de su catálogo exterior en Francia bajo estrictos controles europeos EN 71. En los últimos años ha renovado sus modelos clásicos con la gama Smoby Green (o Smoby Life), que utiliza un alto porcentaje de plástico reciclado procedente de residuos industriales limpios sin perder resistencia mecánica.",
+        "Todos sus areneros y mesas incorporan tratamiento anti-UV en la propia resina. Esto evita que el color se degrade en polvo blanco tras el primer verano y mantiene la flexibilidad del polipropileno frente a golpes de palas o cambios de temperatura.",
+        "Además, los tintes suaves en tonos pastel y verde agua de la línea Green se integran mucho mejor en terrazas y jardines familiares que los plásticos estridentes de generaciones anteriores."
+      ]
+    },
+    {
+      "id": "smoby-vs-little-tikes-y-step2",
+      "heading": "Smoby frente a marcas rotomoldeadas como Little Tikes o Step2",
+      "level": 2,
+      "paragraphs": [
+        "Conviene entender la diferencia de fabricación y precio: mientras Little Tikes y Step2 usan rotomoldeo de doble pared (más grueso, pesado y alrededor de 90–130 euros), Smoby apuesta por inyección y soplado ligero con precios entre 35 y 75 euros.",
+        "Esto hace que los productos Smoby sean mucho más fáciles de mover, apilar y guardar en un trastero durante el invierno, aunque no están pensados para que un adulto se siente encima de sus bordes. Para niños de 18 meses a 5 años, su durabilidad resulta excelente."
+      ],
+      "callout": {
+        "label": "Dato útil",
+        "text": "Al ser piezas ligeras, en terrazas muy ventosas conviene dejar la concha llena de arena o colocar un peso suave sobre la tapa cuando no se esté usando."
+      }
+    },
+    {
+      "id": "cuidado-y-limpieza-smoby",
+      "heading": "Mantenimiento rápido para que duren varios veranos",
+      "level": 2,
+      "paragraphs": [
+        "La ventaja de los tres modelos Smoby es que tienen fondo cerrado y superficies lisas no porosas. Al final de la temporada basta con vaciar la arena, lavar con agua y jabón neutro (evitando lejía pura) y guardar las piezas apiladas o tapadas.",
+        "En la Mesa 2 en 1, recuerda sacar las cubetas interiores tras lluvias fuertes para vaciar cualquier resto de agua bajo las tapas y evitar malos olores."
+      ],
+      "bullets": [
+        "Usa arena de sílice lavada fina (0,2–0,8 mm) para evitar rayar los colores.",
+        "En la Mariposa 850101, desconecta la manguera y vacía el agua antes de poner la funda."
+      ]
+    },
+    {
+      "id": "espacio-y-edad-ideal",
+      "heading": "Qué modelo Smoby elegir según tu espacio y la edad del niño",
+      "level": 2,
+      "paragraphs": [
+        "La elección dentro del catálogo Smoby es muy clara según dónde vivas. En un balcón estrecho o terraza de piso, la Concha Doble Green ocupa menos de un metro cuadrado cerrada y cabe en cualquier rincón.",
+        "Si tienes jardín con toma de manguera y dos hermanos pequeños, la Mariposa con aspersor multiplica la diversión veraniega. Y si prefieres una estación limpia a media altura que sirva también para dibujar o merendar, la Mesa 2 en 1 es la más polivalente.",
+        "En los tres casos conviene comprar aparte un saco de 25 kg de arena de sílice lavada infantil (con uno solo llenas la concha o haces dos cargas completas de la mesa sensorial)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra en la gama Smoby",
+    "paragraphs": [
+      "Por debajo de 45 euros, la Smoby Concha Doble Green 850205 ofrece la mejor combinación de resistencia anti-UV, tamaño compacto y facilidad de cierre del mercado.",
+      "Si cuentas con patio o jardín y quieres sumar juegos de agua con manguera y asiento integrado, sube a la Smoby Mariposa 850101; y si buscas evitar que los niños se sienten en el suelo, la Mesa Agua y Arena 2 en 1 amortiza su precio usándola todo el año como mesa de actividades.",
+      "Recuerda apilar las conchas bajo techo durante los meses de heladas intensas si no se usan en invierno para conservar la elasticidad del plástico intacta durante años."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los areneros Smoby vienen montados?",
+      "answer": "La Concha Doble viene lista para usar sin montaje. La Mariposa y la Mesa 2 en 1 requieren apenas 5 a 10 minutos de encaje de piezas sin herramientas complejas."
+    },
+    {
+      "question": "¿Se puede poner una sombrilla en la Mesa Agua y Arena Smoby?",
+      "answer": "Sí, la mesa incluye un orificio central diseñado para insertar una sombrilla infantil o de playa de mástil fino."
+    },
+    {
+      "question": "¿La funda de la Smoby Mariposa resiste la lluvia?",
+      "answer": "La funda incluida protege bien frente a hojas, gatos y lloviznas, aunque en tormentas intensas conviene revisarla para que no forme bolsa de agua en el centro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-areneros-plastico-con-tapa-ninos",
+    "mejores-areneros-concha-doble-agua-arena",
+    "little-tikes-turtle-sandbox-arenero-tortuga",
+    "step2-naturally-playful-sandbox-ii"
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": 202,
+  "slug": "condensacion-bajo-lona-arenero-como-evitarla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cubiertas-fundas-proteccion-arenero",
+  "title": "Cómo evitar condensación bajo la cubierta del arenero",
+  "metaDescription": "Por qué las lonas herméticas generan humedad en primavera y cómo alternar aireación solar 1 hora semanal o usar fundas con rejilla de ventilación.",
+  "primaryKeyword": "evitar condensación debajo de la funda del arenero",
+  "secondaryKeywords": [
+    "ventilacion funda arenero",
+    "humedad atrapada lona pvc",
+    "airear arena cubierta"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"evitar condensación debajo de la funda del arenero\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "6 min",
+  "wordCount": 1099,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La condensación bajo la funda del arenero surge cuando la humedad del suelo se evapora de día y se enfría contra una lona hermética por la noche. Para evitar moho y mal olor, destapa el arenero 1 hora semanal al sol, eleva el centro de la lona y usa fundas con ventilación junto a malla geotextil drenante.",
+  "sections": [
+    {
+      "id": "por-que-aparece-condensacion",
+      "heading": "Por qué se forman gotas de agua bajo una funda impermeable",
+      "level": 2,
+      "paragraphs": [
+        "Muchos padres se sorprenden al levantar la cubierta impermeable tras varios días sin lluvia y encontrar la cara interna de la lona empapada y la madera superior húmeda. No se trata de una filtración: es el efecto invernadero natural entre la tierra húmeda y el aire exterior.",
+        "Durante el día, el sol calienta el aire atrapado entre la arena y la funda, haciendo que la humedad residual del suelo o de los juegos con agua suba en forma de vapor. Al llegar la noche y enfriarse bruscamente la lona de PVC o poliéster, ese vapor se condensa en gotas que vuelven a caer sobre la madera y la arena."
+      ]
+    },
+    {
+      "id": "riesgos-moho-y-madera",
+      "heading": "Qué problemas provoca la humedad atrapada en madera y arena",
+      "level": 2,
+      "paragraphs": [
+        "Si la condensación se mantiene semanas seguidas en primavera u otoño sin abrir el arenero, los listones superiores de abeto o pino empiezan a desarrollar manchas negras de moho superficial y la arena adquiere olor a humedad estancada.",
+        "Además, los bordes húmedos atraen cochinillas de la humedad y hormigas que buscan refugio oscuro y templado justo debajo de las tablas."
+      ],
+      "table": {
+        "caption": "Causas habituales de condensación y solución práctica según el tipo de cubierta",
+        "headers": [
+          "Tipo de cubierta",
+          "Nivel de condensación",
+          "Causa principal",
+          "Solución recomendada"
+        ],
+        "rows": [
+          [
+            "Lona PVC totalmente hermética",
+            "Alto en primavera/otoño",
+            "Cero intercambio de aire",
+            "Airear 1 h semanal + elevar centro"
+          ],
+          [
+            "Funda Oxford con rejilla aireación",
+            "Bajo",
+            "Solo tras lluvias muy largas",
+            "Mantener rejillas despejadas"
+          ],
+          [
+            "Tapa rígida de plástico (Step2/Little Tikes)",
+            "Medio si se tapa húmeda",
+            "Arena mojada sin base drenante",
+            "Secar arena al sol antes de tapar"
+          ],
+          [
+            "Techo corredizo de madera (Gaspo)",
+            "Muy bajo",
+            "Ventilación natural lateral",
+            "Bajar sin sellar el suelo húmedo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "regla-aireacion-semanal",
+      "heading": "La rutina de aireación solar de 1 hora a la semana",
+      "level": 2,
+      "paragraphs": [
+        "La medida más eficaz y gratuita es destapar por completo el arenero al menos una vez por semana cuando haga buen tiempo, preferiblemente al mediodía, y remover la capa superficial de arena con un rastrillo.",
+        "En 45 a 60 minutos de sol directo y brisa suave, la humedad atrapada se evapora, la madera seca por completo y la radiación solar actúa como desinfectante natural de la arena."
+      ],
+      "callout": {
+        "label": "Truco de los cubos bajo la lona",
+        "text": "Coloca un cubo grande boca abajo en el centro del arenero antes de poner la lona: creará una tienda cónica que evita bolsas de agua de lluvia por fuera y facilita una cámara de aire más alta por dentro."
+      }
+    },
+    {
+      "id": "malla-geotextil-y-rejillas",
+      "heading": "Importancia de la malla geotextil en la base y las fundas transpirables",
+      "level": 2,
+      "paragraphs": [
+        "Si colocaste un plástico impermeable cerrado (como una bolsa o lona azul) en el fondo del arenero de madera, el agua de condensación y de lluvia no tiene por dónde escapar y se pudre en el fondo. Sustitúyelo siempre por malla geotextil permeable que deje drenar el agua hacia la tierra.",
+        "A la hora de renovar la cubierta superior, prioriza fundas en tejido Oxford 420D/600D que incluyan ojales o pequeñas solapas de ventilación lateral protegidas contra la lluvia."
+      ]
+    },
+    {
+      "id": "que-hacer-si-ya-hay-moho",
+      "heading": "Qué hacer si ya han salido manchas de humedad en la madera",
+      "level": 2,
+      "paragraphs": [
+        "Si al levantar la lona ves manchas verdosas o negras en el borde de madera, deja secar el marco dos días al sol, limpia con un cepillo y una mezcla suave de agua con vinagre blanco o jabón neutro, y aplica una mano de lasur protector al agua cuando esté totalmente seco."
+      ],
+      "bullets": [
+        "No guardes juguetes mojados dentro del arenero cerrado.",
+        "Asegúrate de que el riego automático del césped no empape la base del arenero cada noche.",
+        "Evita apoyar la lona directamente sobre la arena húmeda; ténzala sobre el borde."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Funda Impermeable Arenero Oxford 600D con Rejilla de Ventilación (120×120 cm)",
+      "badge": "Recomendada",
+      "bestFor": "Areneros cuadrados de madera que sufren condensación bajo lonas plásticas cerradas",
+      "category": "Funda impermeable ventilada",
+      "dimensions": "125 × 125 × 20 cm",
+      "material": "Tejido Oxford 600D con solapas de aireación",
+      "sandCapacity": "Para areneros de 118–122 cm",
+      "ageRange": "Accesorio adulto",
+      "priceRange": "19 € – 28 €",
+      "keySpecs": [
+        "Solapas laterales transpirables que evacuan vapor sin dejar entrar lluvia",
+        "Cordón elástico perimetral antideslizante",
+        "Costuras selladas anti-UV"
+      ],
+      "pros": [
+        "Reduce drásticamente la condensación interna en primavera",
+        "Mucho más resistente que el plástico fino"
+      ],
+      "cons": [
+        "Sigue siendo recomendable abrirla 1 hora semanal para airear"
+      ],
+      "analysis": "Cambiar una lona plástica totalmente hermética por una funda Oxford con pequeñas aberturas de ventilación protegidas permite que el vapor de humedad salga de forma gradual, protegiendo tanto la madera como la arena.",
+      "queryES": "funda impermeable arenero oxford 600d 120x120 ventilacion",
+      "queryUS": "breathable waterproof sandbox cover 48x48 oxford"
+    },
+    {
+      "name": "Malla Geotextil Permeable Antihierbas 100 g/m²",
+      "badge": "Base drenante",
+      "bestFor": "Garantizar el drenaje natural del fondo en areneros de madera sobre césped",
+      "category": "Malla geotextil de jardín",
+      "dimensions": "Rollo 1,5 × 2 m (recortable)",
+      "material": "Polipropileno tejido permeable",
+      "sandCapacity": "Apto para cualquier arenero sin fondo",
+      "ageRange": "Accesorio instalación",
+      "priceRange": "10 € – 16 €",
+      "keySpecs": [
+        "Deja pasar el agua de lluvia y condensación hacia el subsuelo",
+        "Bloquea lombrices, raíces y malas hierbas",
+        "Fácil de cortar con tijeras"
+      ],
+      "pros": [
+        "Evita encharcamientos y barro en el fondo del arenero",
+        "Muy económica y fácil de instalar"
+      ],
+      "cons": [
+        "No sirve para suelos de baldosa (ahí se necesita base cerrada)"
+      ],
+      "analysis": "Una base permeable es el complemento obligatorio de cualquier cubierta ventilada: si el agua puede drenar hacia abajo y el vapor salir por arriba, el arenero se mantiene seco todo el año.",
+      "queryES": "malla geotextil permeable base arenero jardin",
+      "queryUS": "landscape fabric sandbox liner permeable"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué aparece agua debajo de la lona si no ha llovido nada?",
+      "answer": "Es condensación causada por la humedad que sube desde el suelo o la arena tibia durante el día y se condensa al enfriarse la cara interior de la lona por la noche."
+    },
+    {
+      "question": "¿Es malo dejar la arena ligeramente húmeda tapada?",
+      "answer": "Si solo está algo húmeda un día no pasa nada, pero si permanece tapada semanas en ambiente cálido sin ventilar puede generar olor a humedad o moho en los bordes de madera."
+    },
+    {
+      "question": "¿Sirve hacer agujeros pequeños con un punzón en una lona de PVC?",
+      "answer": "No es buena idea hacer agujeros arriba porque entrará el agua de lluvia por ahí. Es mejor elevar el centro con un cubo para que respire por debajo o usar una funda con rejillas laterales protegidas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-cubiertas-impermeables-arenero",
+    "mejores-mallas-geotextiles-base-arenero",
+    "funda-impermeable-arenero-oxford-600d-120x120",
+    "funda-impermeable-arenero-150x150-heavy-duty"
+  ]
+}

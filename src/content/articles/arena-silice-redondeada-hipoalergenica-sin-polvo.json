@@ -1,0 +1,234 @@
+{
+  "id": 145,
+  "slug": "arena-silice-redondeada-hipoalergenica-sin-polvo",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "arena-infantil-silice-cinetica",
+  "title": "Arena de sílice redondeada sin polvo para bebés",
+  "metaDescription": "Qué diferencia a la arena de sílice subredondeada y doblemente lavada de la arena común: protección ocular, respiratoria y certificaciones EN 71.",
+  "primaryKeyword": "arena de sílice redondeada sin polvo hipoalergénica",
+  "secondaryKeywords": [
+    "arena hipoalergenica arenero",
+    "arena infantil sin polvo silice",
+    "mejor arena bebes alergias"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): posicionar \"arena de sílice redondeada sin polvo hipoalergénica\" con análisis profundo de productos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Arena Sílice Lavada EN 71 25 kg",
+    "Arena Cuarzo Blanca Fina",
+    "Quikrete Premium Play Sand"
+  ],
+  "sandboxSpecBadge": {
+    "material": "Sílice lavada subredondeada",
+    "dimensions": "Granulometría 0,2 – 0,8 mm",
+    "sandKg": "Sacos de 22 – 25 kg",
+    "ageRange": "12 meses – 10 años"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "readTime": "6 min",
+  "wordCount": 1289,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La arena de sílice redondeada sin polvo (granulometría 0,2–0,8 mm) se diferencia de la arena de construcción en que ha sido lavada, tamizada y secada al horno para eliminar arcillas, limos y partículas respirables. Su grano romo no araña la piel sensible de los bebés ni levanta nubes irritantes, cumpliendo la norma europea EN 71-3 de seguridad infantil.",
+  "comparisonTable": {
+    "caption": "Comparativa de arenas infantiles sin polvo disponibles en Amazon",
+    "headers": [
+      "Producto / Tipo",
+      "Granulometría",
+      "Lavado / Secado",
+      "Certificación",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Arena Sílice Lavada EN 71 (25 kg)",
+        "0,2 – 0,8 mm",
+        "Lavada + secada al horno",
+        "EN 71 / Libre polvo",
+        "Bebés y areneros jardín"
+      ],
+      [
+        "Arena Cuarzo Blanca Fina",
+        "0,1 – 0,5 mm",
+        "Doble lavado sin arcilla",
+        "Uso infantil / acuarios",
+        "Mesas sensoriales y terrazas"
+      ],
+      [
+        "Quikrete Premium Play Sand",
+        "0,2 – 0,6 mm",
+        "Lavada y tamizada (50 lb)",
+        "ASTM / Sin sílice cristalina fina",
+        "Mercado USA / Latam"
+      ],
+      [
+        "Arena de obra común (NO usar)",
+        "Irregular + limo",
+        "Sin lavar ni tamizar",
+        "Ninguna",
+        "No apta para niños"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arena de Sílice Lavada Infantil Certificada EN 71 (Saco 25 kg)",
+      "badge": "Más segura para bebés",
+      "bestFor": "Areneros de jardín para niños desde 12 meses y pieles atópicas",
+      "category": "Arena de sílice infantil",
+      "dimensions": "Saco de 25 kg (~16,5 litros)",
+      "material": "Sílice natural subredondeada 0,2–0,8 mm",
+      "sandCapacity": "25 kg por saco",
+      "ageRange": "Desde 12 meses",
+      "priceRange": "9 € – 15 € / saco (más económico en packs)",
+      "keySpecs": [
+        "Doble lavado hidráulico y secado térmico a alta temperatura",
+        "Granulometría controlada sin polvo fino en suspensión",
+        "Libre de metales pesados, arcillas y aditivos químicos",
+        "Apta para moldear castillos añadiendo un poco de agua"
+      ],
+      "pros": [
+        "No irrita los ojos ni las vías respiratorias al cavar rápido",
+        "No mancha la ropa de color amarillo ni deja barro pegajoso",
+        "Higienizada por secado térmico al horno"
+      ],
+      "cons": [
+        "Para areneros grandes hay que pedir packs de 6 a 10 sacos"
+      ],
+      "analysis": "Cuando un bebé de 12 a 24 meses juega en un arenero, se sienta directamente sobre la arena, se frota los ojos con los nudillos y a veces prueba un grano por curiosidad. La arena de sílice lavada certificada bajo norma EN 71 pasa por un proceso de cribado y secado al horno que elimina casi por completo las fracciones inferiores a 0,1 mm —responsables del polvo flotante— así como las impurezas orgánicas y la arcilla. Al tener cantos subredondeados de forma natural, resulta suave en las rodillas y se sacude fácilmente de la piel seca.",
+      "queryES": "arena silice lavada arenero infantil EN 71 25 kg",
+      "queryUS": "washed play sand dust free 50 lb bag"
+    },
+    {
+      "name": "Arena de Cuarzo Blanca Fina Lavada (Sacos 25 kg)",
+      "badge": "Ultra limpia",
+      "bestFor": "Mesas sensoriales de terraza y balcones donde se busca cero suciedad",
+      "category": "Arena blanca fina",
+      "dimensions": "Saco de 25 kg",
+      "material": "Cuarzo blanco lavado 0,1–0,5 mm",
+      "sandCapacity": "25 kg por saco",
+      "ageRange": "18 meses a 8 años",
+      "priceRange": "12 € – 18 € / saco",
+      "keySpecs": [
+        "Color blanco luminoso de gran pureza mineral",
+        "Libre de hierro y óxidos que tiñan calcetines o bañadores",
+        "Secado uniforme con humedad residual casi nula"
+      ],
+      "pros": [
+        "Aspecto visual muy limpio que refleja menos el calor del sol",
+        "Ideal para mesas de agua y arena en pisos urbanos"
+      ],
+      "cons": [
+        "Al ser un poco más cara, llenar un arenero XL sale menos rentable"
+      ],
+      "analysis": "La arena de cuarzo blanca lavada es la preferida para balcones, terrazas y mesas sensoriales pequeñas donde el volumen necesario es de uno o dos sacos. Al carecer de óxidos de hierro y restos arcillosos, no tiñe la ropa clara ni ensucia las juntas del suelo, y su color claro mantiene la superficie bastante más fresca al tacto cuando recibe sol directo.",
+      "queryES": "arena cuarzo blanca fina lavada 25 kg",
+      "queryUS": "white silica play sand clean 50 lb"
+    },
+    {
+      "name": "Quikrete Premium Play Sand (Saco 50 lb / 22,7 kg)",
+      "badge": "Estándar USA / Latam",
+      "bestFor": "Familias en Estados Unidos o compra en Amazon US",
+      "category": "Arena de juego lavada",
+      "dimensions": "Saco de 22,7 kg (50 lb)",
+      "material": "Sílice lavada y redondeada",
+      "sandCapacity": "22,7 kg por saco",
+      "ageRange": "18 meses a 10 años",
+      "priceRange": "12 $ – 20 $ / saco (online con envío)",
+      "keySpecs": [
+        "Lavada, tamizada y secada específicamente para uso infantil",
+        "Grano natural suave para manos sensibles",
+        "Fórmula sin polvo fino añadido ni colorantes"
+      ],
+      "pros": [
+        "Disponibilidad constante en Amazon US y grandes superficies",
+        "Buena cohesión al humedecer para hacer figuras"
+      ],
+      "cons": [
+        "En Amazon el peso del envío sube el precio por saco frente a recogida local"
+      ],
+      "analysis": "En el mercado norteamericano y latinoamericano, Quikrete Premium Play Sand es el referente comercial más extendido para rellenar areneros domésticos. A diferencia de la arena multiusos de ferretería de la misma marca —que tiene grano anguloso para mortero—, la versión Play Sand viene lavada y tamizada con aristas suavizadas para reducir el polvo y mejorar la seguridad en el juego infantil.",
+      "queryES": "arena de juego infantil lavada sin polvo",
+      "queryUS": "Quikrete Premium Play Sand 50 lb"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-grano-redondeado",
+      "heading": "Por qué importa que el grano sea subredondeado y sin polvo",
+      "level": 2,
+      "paragraphs": [
+        "Si miras bajo una lupa la arena de obra triturada de cantera, verás fragmentos con aristas afiladas y una gran cantidad de polvo microscópico adherido. Cuando un niño pequeño remueve esa arena con una pala, el polvo queda suspendido a la altura de su cara y puede provocar tos, picor de ojos o irritación en pieles atópicas.",
+        "La arena de sílice de río o depósito natural sometida a lavado hidráulico y tamizado conserva granos redondeados sin cantos cortantes. Además, al secarse al horno a más de 100 °C, se eliminan bacterias, semillas de malas hierbas y humedad residual."
+      ],
+      "callout": {
+        "label": "Cómo comprobar la pureza en casa",
+        "text": "Coge un puñado de arena en un vaso con agua limpia y agítalo: si el agua se vuelve marrón y turbia al instante, contiene arcilla y polvo. La arena infantil de calidad deja el agua prácticamente clara."
+      }
+    },
+    {
+      "id": "evitar-quimicos-repelentes",
+      "heading": "Cuidado con las arenas tratadas con repelentes químicos",
+      "level": 2,
+      "paragraphs": [
+        "En el mercado existen arenas anunciadas como «antigatos» que añaden aceites esenciales fuertes o compuestos sintéticos amargantes para ahuyentar animales. Aunque la idea suena práctica, en bebés menores de 2 años que se llevan los dedos a la boca pueden causar irritación gástrica o reacciones cutáneas.",
+        "La barrera verdaderamente segura e hipoalergénica es física: usar arena de sílice 100 % natural sin aditivos y cubrir el arenero cada noche con su tapa o lona ajustada."
+      ]
+    },
+    {
+      "id": "como-moldear-sin-barro",
+      "heading": "Cómo conseguir que la arena lavada compacte para hacer castillos",
+      "level": 2,
+      "paragraphs": [
+        "Algunos padres se sorprenden el primer día porque la arena de sílice limpia recién salida del saco está tan seca que se escurre entre los dedos y no mantiene la forma de los moldes. Es completamente normal: al no tener arcilla pegajosa, necesita un poco de agua para crear puentes capilares entre los granos.",
+        "Basta con rociar ligeramente la superficie con una regadera antes de empezar a jugar. Con un 5 % de humedad, la arena limpia se vuelve firme y moldeable sin ensuciar la ropa."
+      ],
+      "bullets": [
+        "No la empapes con la manguera directa o se encharcará el fondo.",
+        "Usa granulometría 0,2–0,8 mm si quieres buen equilibrio entre suavidad y capacidad de moldeo.",
+        "Evita la arena demasiado gruesa (> 1 mm) para bebés: no sujeta bien los castillos."
+      ]
+    },
+    {
+      "id": "conservacion-e-higiene",
+      "heading": "Higiene a largo plazo y cuándo renovar los sacos",
+      "level": 2,
+      "paragraphs": [
+        "Manteniendo el arenero tapado frente a mascotas y hojas en descomposición, la arena de sílice lavada conserva sus propiedades higiénicas entre 18 y 24 meses. Cada primavera conviene airearla al sol con un rastrillo y añadir un par de sacos nuevos para compensar lo que se pierde en los juegos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué arena elegir según la edad y el tipo de arenero",
+    "paragraphs": [
+      "Si el arenero es para bebés de 12 a 36 meses o niños con dermatitis atópica, elige sin dudar sacos certificados bajo norma EN 71 con granulometría 0,2–0,8 mm y doble lavado, evitando ofertas genéricas de jardinería o construcción sin ficha técnica.",
+      "Para mesas sensoriales pequeñas en terraza donde buscas máxima limpieza estética, la arena de cuarzo blanca fina es impecable. Y si vas a llenar un arenero grande de 120×120 cm o 150×150 cm, busca packs de 8 o 10 sacos de 25 kg en Amazon para abaratar el transporte por kilo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La arena de sílice infantil es peligrosa si el niño se mete un poco en la boca?",
+      "answer": "Al estar lavada y secada al horno sin aditivos químicos, ingerir unos pocos granos accidentalmente no es tóxico, aunque lógicamente debe vigilarse a los bebés para evitar que traguen puñados."
+    },
+    {
+      "question": "¿Sirve la arena de sílice para filtros de piscina?",
+      "answer": "Es el mismo mineral base, pero la arena para filtros de piscina suele tener granulometría algo más gruesa (0,4–0,8 mm o 0,5–1,0 mm) y no siempre declara certificación de juguete EN 71, aunque suele ser muy limpia y sin polvo."
+    },
+    {
+      "question": "¿Por qué la arena blanca es más cara que la dorada?",
+      "answer": "Porque pasa por procesos adicionales de selección mineral y lavado para eliminar cualquier traza de hierro o arcilla que le dé tono amarillento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejor-arena-para-arenero-infantil-sacos",
+    "mejor-arena-cinetica-kits-moldeables-ninos",
+    "arena-silice-lavada-infantil-25kg-en71",
+    "quikrete-premium-play-sand-50lb"
+  ]
+}

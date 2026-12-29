@@ -1,0 +1,231 @@
+{
+  "id": 116,
+  "slug": "kidkraft-mesa-picnic-madera-con-toldo",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cocinitas-barro-zonas-juego",
+  "title": "KidKraft Mesa Picnic de madera con sombrilla",
+  "metaDescription": "Revisión de la mesa de picnic infantil de madera resistente KidKraft con cojines acolchados y sombrilla plegable para completar la zona del arenero.",
+  "primaryKeyword": "KidKraft mesa picnic madera con toldo",
+  "secondaryKeywords": [
+    "kidkraft mesa picnic jardin",
+    "kidkraft mesa exterior ninos",
+    "mesa picnic cedro kidkraft"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): posicionar \"KidKraft mesa picnic madera con toldo\" con análisis profundo de productos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "KidKraft Outdoor Table & Bench Set",
+    "Outsunny Mesa Picnic 3 en 1",
+    "EXIT Aksent Mesa Picnic"
+  ],
+  "sandboxSpecBadge": {
+    "material": "Madera de cedro/abeto tratado + cojines y sombrilla",
+    "dimensions": "107 × 58 × 48 cm (mesa)",
+    "sandKg": "Sin arenero (mesa de apoyo y juego)",
+    "ageRange": "3 – 8 años"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "7 min",
+  "wordCount": 1183,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El conjunto KidKraft Outdoor Table & Bench Set con sombrilla destaca por sus dos bancos independientes con cojines acolchados lavables, su gran sombrilla plegable de protección solar y una estructura sólida de madera tratada para exterior. Es ideal para merendar, pintar o apoyar bandejas sensoriales junto al arenero, aunque no incluye cubetas ocultas bajo el tablero.",
+  "comparisonTable": {
+    "caption": "KidKraft Mesa Picnic con sombrilla frente a otras mesas de picnic infantiles",
+    "headers": [
+      "Modelo",
+      "Diseño de bancos",
+      "Sombrilla / Toldo",
+      "Arenero oculto integrado",
+      "Edad ideal"
+    ],
+    "rows": [
+      [
+        "KidKraft Table & Bench Set",
+        "2 bancos independientes + cojines",
+        "Sí (sombrilla plegable)",
+        "No (tablero liso)",
+        "3 – 8 años"
+      ],
+      [
+        "Outsunny Mesa Picnic 3 en 1",
+        "Bancos fijos unidos al marco",
+        "Sí (sombrilla incluida)",
+        "Sí (2 cubetas bajo tapa)",
+        "3 – 7 años"
+      ],
+      [
+        "EXIT Aksent Mesa Picnic",
+        "Bancos fijos cedro FSC",
+        "No (opcional aparte)",
+        "Sí en versión agua/arena",
+        "2 – 7 años"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "KidKraft Conjunto Mesa Picnic Infantil con Cojines y Sombrilla",
+      "badge": "Modelo analizado",
+      "bestFor": "Merendar, hacer manualidades y descansar a la sombra junto a la zona de arena",
+      "category": "Mesa de picnic infantil con sombrilla",
+      "dimensions": "107 × 58 × 48 cm (altura mesa)",
+      "material": "Madera resistente a la intemperie + lona poliéster",
+      "sandCapacity": "Tablero liso sin cubetas",
+      "ageRange": "3 a 8 años",
+      "priceRange": "125 € – 170 €",
+      "keySpecs": [
+        "Mesa rectangular acompañada de 2 bancos independientes",
+        "Cojines acolchados con cintas de sujeción lavables",
+        "Sombrilla central alta plegable que cubre toda la mesa",
+        "Acabado barnizado en tonos neutros o madera miel"
+      ],
+      "pros": [
+        "Los bancos separados permiten entrar y salir sin pasar la pierna por encima",
+        "Cojines mucho más cómodos que la madera dura para estar sentado pintando",
+        "Estética cuidada que combina con mobiliario adulto de terraza"
+      ],
+      "cons": [
+        "No esconde arenero ni cubetas de agua bajo el tablero",
+        "Los cojines y la sombrilla deben guardarse si llueve fuerte"
+      ],
+      "analysis": "KidKraft aplica en su mobiliario de jardín la misma robustez que en sus cocinitas de madera. La gran ventaja frente a las mesas de picnic tradicionales de una sola pieza es que los dos bancos son independientes: un niño de 3 años o una abuela pueden acercar o separar el banco sin tropezar con travesaños laterales. Los cojines acolchados con lazos de tela suman confort real para sesiones largas de plastilina, dibujo o merienda al aire libre bajo su amplia sombrilla plegable.",
+      "queryES": "KidKraft mesa picnic infantil madera sombrilla cojines",
+      "queryUS": "KidKraft Outdoor Table and Bench Set with Cushions Umbrella"
+    },
+    {
+      "name": "Outsunny Mesa Picnic Infantil 3 en 1 con Arenero Oculto y Sombrilla",
+      "badge": "Alternativa 3 en 1",
+      "bestFor": "Terrazas pequeñas que quieren mesa de merienda y cubetas de arena/agua en un mueble",
+      "category": "Mesa picnic convertible",
+      "dimensions": "93 × 85 × 50 cm",
+      "material": "Madera de abeto tratada",
+      "sandCapacity": "2 cubetas plásticas integradas",
+      "ageRange": "3 a 7 años",
+      "priceRange": "80 € – 115 €",
+      "keySpecs": [
+        "Tablero central extraíble que descubre dos bandejas",
+        "Sombrilla incluida en el centro",
+        "Formato compacto todo en uno",
+        "Precio más económico que KidKraft"
+      ],
+      "pros": [
+        "Dos funciones en un solo metro cuadrado",
+        "Precio muy competitivo"
+      ],
+      "cons": [
+        "Madera más ligera y sin cojines acolchados",
+        "Bancos fijos unidos a la mesa"
+      ],
+      "analysis": "Si todavía no tienes arenero ni mesa sensorial y buscas ahorrar espacio, la Outsunny 3 en 1 esconde dos cubetas bajo el tablero. En cambio, si ya tienes un arenero en el jardín y quieres una mesa cómoda y bonita para comer y pintar, la KidKraft gana en acabados y comodidad.",
+      "queryES": "Outsunny mesa picnic infantil 3 en 1 arenero sombrilla",
+      "queryUS": "Outsunny kids picnic table convertible sand water"
+    },
+    {
+      "name": "EXIT Aksent Mesa Picnic de Madera de Cedro",
+      "badge": "Alternativa nórdica",
+      "bestFor": "Jardines modernos que buscan cedro gris FSC sin cojines textiles",
+      "category": "Mesa picnic de cedro",
+      "dimensions": "94 × 94 × 50 cm",
+      "material": "Madera de cedro FSC 100%",
+      "sandCapacity": "Disponible en versión lisa o con 2 cubetas",
+      "ageRange": "2 a 7 años",
+      "priceRange": "95 € – 135 €",
+      "keySpecs": [
+        "Cedro FSC sin tratamientos químicos agresivos",
+        "Diseño minimalista gris y madera natural",
+        "Versiones convertibles con cubetas extraíbles"
+      ],
+      "pros": [
+        "Sin telas que recoger cuando amenaza lluvia",
+        "El cedro envejece muy bien al aire libre"
+      ],
+      "cons": [
+        "No incluye sombrilla en el modelo básico"
+      ],
+      "analysis": "Si prefieres olvidarte de guardar cojines y sombrilla cada tarde, el cedro gris de EXIT Aksent ofrece una resistencia natural superior a la lluvia, aunque sin la comodidad acolchada ni la sombra de serie del conjunto KidKraft.",
+      "queryES": "EXIT Aksent mesa picnic madera cedro infantil",
+      "queryUS": "EXIT Aksent wooden picnic table kids cedar"
+    }
+  ],
+  "sections": [
+    {
+      "id": "bancos-independientes-y-ergonomia",
+      "heading": "Ventaja de los bancos independientes frente a las mesas fijas",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de mesas de picnic infantiles, los bancos están atornillados a la base de la mesa a una distancia fija. Eso obliga a los niños pequeños a pasar la pierna por encima del asiento para sentarse y les impide acercarse al borde si están pintando.",
+        "El conjunto de KidKraft resuelve esto con dos bancos sueltos que se deslizan como un banco de comedor real. Así cabe un niño de 3 años bien arrimado al tablero sin que se le caiga el vaso, y un niño de 8 años puede separar el banco para tener más espacio para las rodillas."
+      ]
+    },
+    {
+      "id": "sombrilla-y-cojines-mantenimiento",
+      "heading": "Sombrilla plegable y cojines: comodidad real y qué cuidar",
+      "level": 2,
+      "paragraphs": [
+        "Los cojines incluidos llevan espuma firme y funda resistente al exterior con lazos para atarlos a los listones del banco. Transforman la experiencia de uso: los niños aguantan mucho más tiempo sentados haciendo manualidades o jugando con arena cinética en bandejas portátiles.",
+        "Eso sí, como cualquier textil de jardín, conviene meter los cojines bajo techo cuando llueve y plegar la sombrilla en días de viento fuerte para que no doble las varillas ni vuelque el mástil."
+      ],
+      "bullets": [
+        "Altura de mesa de 48 cm: ergonómica desde los 3 hasta los 8 años.",
+        "Caben cómodamente 4 niños (2 por banco) sin apreturas.",
+        "La sombrilla se retira en segundos dejando libre el tablero para juegos de mesa grandes."
+      ],
+      "callout": {
+        "label": "Cómo proteger la madera todo el año",
+        "text": "Aunque la madera viene tratada para exterior, aplicar una mano de protector al agua incoloro antes del primer invierno y cubrir el conjunto con una funda transpirable evita que el barniz se reseque bajo el sol de agosto."
+      }
+    },
+    {
+      "id": "complemento-para-arenero-o-cocinita",
+      "heading": "Cómo integrarla junto al arenero o la cocinita de barro",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes un arenero grande o una mud kitchen en el jardín, esta mesa de KidKraft funciona como «zona limpia» de apoyo: allí pueden merendar con las manos lavadas, apoyar libros de campo, o usar bandejas de arena cinética y acuarelas bajo la sombra de la sombrilla.",
+        "También puedes usarla como mostrador de «restaurante» a dos metros de la cocinita de barro para que sirvan sus platos de hojas y piedras."
+      ]
+    },
+    {
+      "id": "montaje-y-peso-estructura",
+      "heading": "Montaje, tornillería y estabilidad en césped o terraza",
+      "level": 2,
+      "paragraphs": [
+        "Las piezas llegan bien embaladas con instrucciones paso a paso numeradas. El montaje completo de mesa, dos bancos y sombrilla lleva alrededor de 45–60 minutos con un destornillador o atornillador eléctrico.",
+        "Una vez montada, tiene peso suficiente para no moverse con facilidad sobre baldosas o césped corto, y sus patas llevan protectores plásticos inferiores para evitar contacto directo con charcos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿vale la pena la mesa picnic KidKraft con sombrilla?",
+    "paragraphs": [
+      "La KidKraft Outdoor Table & Bench Set es una compra muy acertada si buscas una mesa infantil cómoda, elegante y duradera para merendar, dibujar o hacer actividades tranquilas al aire libre con sombra garantizada.",
+      "Solo conviene optar por otro modelo si necesitas un mueble 2 en 1 con arenero o cubetas escondidas debajo del tablero (donde la Outsunny 3 en 1 o la EXIT Aksent convertible cumplen esa función). Si la quieres como mesa limpia de jardín, KidKraft ofrece mejor confort gracias a sus cojines y bancos independientes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los cojines se pueden lavar si se manchan de barro o comida?",
+      "answer": "Sí, se limpian fácilmente con un paño húmedo y jabón neutro, dejándolos secar al aire antes de volver a atarlos."
+    },
+    {
+      "question": "¿Cuántos niños caben sentados cómodamente?",
+      "answer": "Caben 4 niños de 3 a 8 años sin problema (dos en cada banco), e incluso un adulto en un extremo para acompañarles."
+    },
+    {
+      "question": "¿La sombrilla lleva base pesada aparte o se sujeta en la mesa?",
+      "answer": "El mástil pasa por el orificio central del tablero y apoya en un soporte inferior de la propia estructura de la mesa, aunque conviene cerrarla cuando hace viento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cocinitas-exterior-barro-mud-kitchen",
+    "mejores-mesas-picnic-infantiles-arenero-oculto",
+    "plum-discovery-mud-pie-kitchen-cocinita-barro",
+    "tp-toys-deluxe-wooden-mud-kitchen"
+  ]
+}

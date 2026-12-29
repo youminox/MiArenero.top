@@ -1,0 +1,209 @@
+{
+  "id": 229,
+  "slug": "arena-silice-lavada-blanca-vs-arena-rio-lavada",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "arena-infantil-silice-cinetica",
+  "title": "Arena de sílice lavada vs arena de río en areneros",
+  "metaDescription": "Comparamos cohesión para castillos, color, densidad en kg/L, polvo en suspensión y precio por saco de 25 kg entre sílice blanca y arena de río lavada.",
+  "primaryKeyword": "arena de sílice lavada vs arena de río para arenero",
+  "secondaryKeywords": [
+    "silice o arena de rio arenero",
+    "que arena moldea mejor castillos",
+    "diferencia arena blanca y rio"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison): posicionar \"arena de sílice lavada vs arena de río para arenero\" con análisis profundo de productos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Arena Sílice Lavada Infantil 25 kg",
+    "Arena de Río Lavada Tamizada 25 kg"
+  ],
+  "sandboxSpecBadge": {
+    "material": "Sílice EN 71 vs Río cribada",
+    "dimensions": "Granulometría 0,2–0,7 vs 0,5–2 mm",
+    "sandKg": "Sacos de 25 kg (~1,5 kg/L)",
+    "ageRange": "18 meses – 10 años"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "7 min",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La arena de sílice lavada certificada EN 71 es muy superior a la arena de río para un arenero infantil: tiene grano fino redondeado (0,2–0,7 mm), no levanta polvo ni contiene arcilla que manche la ropa, y moldea castillos firmes con poca agua. La arena de río lavada solo conviene si buscas ahorrar en un arenero enorme, siempre que esté cribada sin piedrecillas ni limo.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Arena de sílice lavada vs Arena de río lavada",
+    "headers": [
+      "Propiedad",
+      "Arena de sílice lavada (EN 71)",
+      "Arena de río lavada"
+    ],
+    "rows": [
+      [
+        "Granulometría habitual",
+        "0,2 – 0,7 mm (uniforme)",
+        "0,5 – 2,0 mm (heterogénea)"
+      ],
+      [
+        "Cohesión para castillos",
+        "Alta (con humedad ligera)",
+        "Media-Baja (se desmorona antes)"
+      ],
+      [
+        "Manchas en ropa / piel",
+        "Nula (sin arcilla ni limo)",
+        "Baja-Media (restos terrosos)"
+      ],
+      [
+        "Forma del grano",
+        "Subredondeado suave",
+        "Irregular (a veces con aristas)"
+      ],
+      [
+        "Densidad aproximada",
+        "~1,50 kg/litro",
+        "~1,60 kg/litro"
+      ],
+      [
+        "Precio saco 25 kg (Amazon)",
+        "12 € – 18 €",
+        "8 € – 14 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arena de Sílice Lavada Infantil 25 kg (Certificada EN 71)",
+      "badge": "Recomendada para niños",
+      "bestFor": "Areneros domésticos, escuelas infantiles, mesas sensoriales y terrazas",
+      "category": "Arena infantil certificada",
+      "dimensions": "Saco de 25 kg (~16,5 litros)",
+      "material": "Sílice natural lavada y secada en horno",
+      "sandCapacity": "Grano fino 0,2 – 0,7 mm",
+      "ageRange": "18 meses a 10 años",
+      "priceRange": "12 € – 18 € por saco",
+      "keySpecs": [
+        "Triple lavado y secado térmico en horno para higienizar",
+        "Cumple norma europea EN 71-3 de seguridad en juguetes",
+        "Color marfil claro muy limpio que no tiñe tejidos",
+        "Granulometría calibrada libre de piedras y gravilla"
+      ],
+      "pros": [
+        "Textura sedosa que no araña rodillas ni manos pequeñas",
+        "Cero barro naranja ni cercos en calcetines blancos",
+        "Compacta perfectamente en moldes con un poco de agua"
+      ],
+      "cons": [
+        "Precio algo superior por saco frente a áridos de río",
+        "Si se deja destapada y seca al viento, el grano fino vuela algo más"
+      ],
+      "analysis": "La arena de sílice lavada en horno con certificación EN 71 está procesada específicamente para contacto infantil prolongado. A diferencia de los áridos genéricos, pasa por lavados sucesivos que eliminan por completo la fracción fina de limo y arcilla —la culpable de que la ropa vuelva marrón del parque— y se somete a secado térmico que destruye esporas, semillas de malas hierbas y microorganismos. Su tamaño de grano uniforme entre 0,2 y 0,7 mm ofrece el punto exacto de fricción: seca fluye suavemente por embudos y molinos de arena, y pulverizada con un poco de agua permite levantar torres y muros firmes sin deshacerse. Es la opción más limpia si el arenero está cerca de casa o en una terraza.",
+      "queryES": "arena silice lavada arenero infantil 25 kg EN71",
+      "queryUS": "washed silica play sand 50 lb EN71"
+    },
+    {
+      "name": "Arena de Río Lavada y Tamizada 25 kg (Uso Jardín)",
+      "badge": "Alternativa económica",
+      "bestFor": "Areneros muy grandes de jardín rústico o mezcla para drenaje",
+      "category": "Árido natural lavado",
+      "dimensions": "Saco de 25 kg (~15,5 litros)",
+      "material": "Arena fluvial lavada y cribada",
+      "sandCapacity": "Grano mixto 0,5 – 2,0 mm",
+      "ageRange": "3 a 10 años",
+      "priceRange": "8 € – 14 € por saco",
+      "keySpecs": [
+        "Color grisáceo o pardo natural de origen fluvial",
+        "Lavada para reducir limos y cribada a malla fina",
+        "Drenaje muy rápido frente a lluvias intensas"
+      ],
+      "pros": [
+        "Más barata por kilo si necesitas llenar 400 o 500 kg",
+        "No se apelmaza fácilmente tras aguaceros fuertes"
+      ],
+      "cons": [
+        "Grano más grueso e irregular, menos suave para bebés",
+        "Peor cohesión para hacer castillos y figuras detalladas"
+      ],
+      "analysis": "La arena de río lavada y tamizada es una opción válida solo cuando se busca abaratar el llenado de un arenero gigante (más de 400 kg) o cuando se compra en un almacén de jardinería local de confianza. Al tener granos más gruesos (hasta 2 mm) y mezcla de pequeños minerales oscuros, drena el agua de lluvia a gran velocidad y no se compacta en bloques duros. Sin embargo, esa misma irregularidad hace que sea menos agradable para bebés que gatean sobre ella y bastante peor para desmoldar castillos definidos. Además, si el lavado industrial no ha sido exhaustivo, puede soltar un ligero polvillo grisáceo en las manos húmedas.",
+      "queryES": "arena de rio lavada tamizada saco 25 kg",
+      "queryUS": "washed river sand 50 lb bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cohesion-y-castillos",
+      "heading": "Cuál moldea mejor castillos y túneles sin desmoronarse",
+      "level": 2,
+      "paragraphs": [
+        "Para que un castillo de arena mantenga las paredes verticales al retirar el cubo, los granos deben ser finos y relativamente uniformes para que los puentes de agua capilar los mantengan unidos.",
+        "La arena de sílice infantil (0,2–0,7 mm) gana claramente en este punto: con una mínima humedad conserva aristas nítidas y permite excavar túneles pequeños sin derrumbes. La arena de río, al incluir granos de 1,5 a 2 mm, deja huecos demasiado grandes entre partículas y tiende a desgranarse en cuanto pierde agua, frustrando a los niños más pequeños al desmoldar."
+      ]
+    },
+    {
+      "id": "seguridad-polvo-y-manchas",
+      "heading": "Polvo respirable, aristas cortantes y manchas en la ropa",
+      "level": 2,
+      "paragraphs": [
+        "El lavado industrial y el tamizado marcan la gran diferencia higiénica. Una arena de río destinada a jardinería o albañilería ligera conserva restos de arcilla parda y partículas de cuarzo anguloso que pueden resultar ásperas en pieles atópicas.",
+        "Por el contrario, la sílice lavada y secada en horno certificada EN 71 carece de arcilla, no tiñe la ropa y minimiza el polvo en suspensión cuando los niños la lanzan o trasvasan con embudos y molinos de arena."
+      ],
+      "callout": {
+        "label": "Diferencia clave",
+        "text": "Nunca confundas arena de río lavada de jardinería con arena de río sucia de obra. La de obra sin lavar contiene barro, caliza y gravilla cortante y no debe usarse jamás con niños."
+      }
+    },
+    {
+      "id": "densidad-y-calculo-de-sacos",
+      "heading": "Densidad en kg/L: cuántos sacos necesitas en cada caso",
+      "level": 2,
+      "paragraphs": [
+        "La densidad aparente de la arena de sílice seca ronda los 1,50 kg por litro, mientras que la arena de río lavada es ligeramente más pesada (~1,60 kg/L) por su mezcla de tamaños.",
+        "En la práctica, para llenar un arenero estándar de 120×120 cm a 15 cm de profundidad (216 litros de volumen), necesitarás unos 8 a 9 sacos de 25 kg tanto de una como de otra. La diferencia real en peso total es apenas de medio saco, por lo que el factor decisivo es la limpieza y el precio por entrega a domicilio."
+      ]
+    },
+    {
+      "id": "se-pueden-mezclar",
+      "heading": "Se pueden mezclar arena de sílice y arena de río",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes arena de río lavada en el fondo de un arenero grande y quieres mejorar el tacto superficial sin tirarla toda, puedes añadir 3 o 4 sacos de sílice lavada encima.",
+        "Con el juego diario acabarán mezclándose, obteniendo un tono beige intermedio más suave que la arena de río sola y con mejor comportamiento en los moldes. Recuerda rastrillar la mezcla para airearla y uniformar la textura antes de tapar la caja."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: qué arena comprar para tu arenero",
+    "paragraphs": [
+      "Para el 95 % de las familias, la arena de sílice lavada infantil certificada EN 71 en sacos de 25 kg es la elección correcta: es más limpia, no mancha la ropa, resulta suave para niños desde 18 meses y hace castillos mucho mejores sin levantar polvo molesto.",
+      "Solo merece la pena recurrir a arena de río lavada y tamizada si tienes que rellenar una fosa gigante de más de 500 kg en un jardín rural y consigues los sacos a mitad de precio en un almacén cercano, asegurándote siempre de que esté bien cribada y libre de barro, limos y piedrecillas cortantes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La arena de sílice blanca deslumbra mucho al sol en verano?",
+      "answer": "La arena de sílice infantil suele tener un tono marfil o beige muy claro que refleja algo más de luz que la arena oscura de río, pero resulta mucho más fresca al tacto para los pies descalzos porque absorbe menos calor."
+    },
+    {
+      "question": "¿La arena de sílice para filtros de piscina sirve para areneros de niños?",
+      "answer": "Aunque es sílice lavada, la de filtros de piscina suele ser ligeramente más gruesa o tener aristas trituradas para filtrar agua. Es preferible comprar sílice específica de uso infantil con norma EN 71."
+    },
+    {
+      "question": "¿Cuánto cuesta llenar un arenero de 120×120 cm con sílice EN 71?",
+      "answer": "Con 8 sacos de 25 kg (200 kg en total), el presupuesto suele situarse entre 95 y 140 euros en Amazon con envío a domicilio incluido."
+    },
+    {
+      "question": "¿Por qué la arena de río se queda dura si no se remueve?",
+      "answer": "Porque al tener tamaños de grano muy distintos (finos y gruesos mezclados), los granos pequeños rellenan los huecos entre los grandes y se compactan como un mortero natural."
+    }
+  ],
+  "relatedSlugs": [
+    "mejor-arena-para-arenero-infantil-sacos",
+    "mejor-arena-cinetica-kits-moldeables-ninos",
+    "arena-silice-lavada-infantil-25kg-en71",
+    "quikrete-premium-play-sand-50lb"
+  ]
+}

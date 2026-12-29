@@ -1,0 +1,186 @@
+{
+  "id": 254,
+  "slug": "arena-fria-o-caliente-sol-como-evitar-quemaduras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arena-infantil-silice-cinetica",
+  "title": "Por qué la arena quema al sol y cómo mantenerla fresca",
+  "metaDescription": "Diferencia térmica entre arena blanca reflectante y arena oscura bajo sol directo en julio y agosto, más trucos de sombra y pulverizado ligero.",
+  "primaryKeyword": "temperatura de la arena al sol en verano",
+  "secondaryKeywords": [
+    "arena blanca mas fresca sol",
+    "evitar calor arenero verano",
+    "enfriar arena patio"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"temperatura de la arena al sol en verano\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "6 min",
+  "wordCount": 973,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La arena seca tiene un calor específico muy bajo y apenas conduce el calor hacia el fondo, por lo que la capa superficial concentra la radiación solar y puede superar los 50–55 °C en julio y agosto. Para mantener el arenero fresco, elige arena de sílice blanca reflectante, coloca un toldo o vela de sombra encima y humedece ligeramente la superficie con un pulverizador.",
+  "sections": [
+    {
+      "id": "fisica-calor-en-arena-seca",
+      "heading": "Por qué los primeros centímetros de arena queman tanto al sol",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez has hundido el pie en la playa en agosto, habrás notado que la superficie arde pero a cinco centímetros de profundidad la arena está fresca. Esto ocurre porque entre los granos secos hay muchísimo aire atrapado, que actúa como aislante térmico e impide que el calor baje.",
+        "Toda la energía del sol se queda acumulada en los primeros dos centímetros superiores. En un arenero infantil sin sombra, los niños se sientan y apoyan las rodillas y manos justo en esa película superficial ardiente."
+      ]
+    },
+    {
+      "id": "arena-blanca-vs-arena-oscura",
+      "heading": "Diferencia de temperatura entre arena blanca y arena oscura o dorada",
+      "level": 2,
+      "paragraphs": [
+        "El color del sílice influye directamente en cuántos grados sube la superficie bajo el mismo sol de mediodía. La arena blanca de cuarzo refleja gran parte de la radiación visible, mientras que la arena grisácea, rojiza o de río oscura absorbe mucha más energía."
+      ],
+      "table": {
+        "caption": "Comportamiento térmico aproximado del arenero en verano (34 °C ambiente)",
+        "headers": [
+          "Tipo de arena y condición",
+          "Temperatura superficial aprox.",
+          "Sensación al tacto infantil"
+        ],
+        "rows": [
+          [
+            "Arena oscura / río al sol directo",
+            "52 – 60 °C",
+            "Quema plantas de pies y manos"
+          ],
+          [
+            "Arena de sílice blanca al sol directo",
+            "40 – 45 °C",
+            "Templada-caliente, tolerable más tiempo"
+          ],
+          [
+            "Arena bajo toldo o vela de sombra",
+            "26 – 31 °C",
+            "Fresca y muy agradable"
+          ],
+          [
+            "Arena ligeramente pulverizada con agua",
+            "24 – 28 °C",
+            "Fresca por evaporación y moldeable"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuatro-trucos-enfriar-arenero",
+      "heading": "Cuatro trucos rápidos para refrescar el arenero antes de jugar",
+      "level": 2,
+      "paragraphs": [
+        "Si tu jardín recibe sol directo por la tarde y la arena ha cogido temperatura, puedes bajarla más de 15 grados en dos minutos antes de que salgan los niños:"
+      ],
+      "bullets": [
+        "Rastrilla en profundidad: mezcla los 2 cm superiores calientes con la capa inferior fresca para equilibrar la temperatura al instante.",
+        "Pulveriza agua en lluvia fina: humedecer ligeramente la superficie roba calor al evaporarse y además mejora la cohesión para hacer castillos.",
+        "Instala un toldo o vela de sombreo: bloquear el sol entre las 12:00 y las 17:30 protege tanto la arena como la piel de los niños.",
+        "Evita fundas negras al sol: si tapas el arenero con una lona oscura todo el día, hace efecto horno debajo; elige fundas claras o retira el plástico bajo pérgola."
+      ],
+      "callout": {
+        "label": "Prueba del dorso de la mano",
+        "text": "Antes de dejar entrar descalzo a un niño pequeño en verano, apoya el dorso de tu mano o tu antebrazo cinco segundos sobre la arena. Si a ti te resulta incómoda, para su piel fina puede quemar."
+      }
+    },
+    {
+      "id": "arena-fria-en-invierno-y-otono",
+      "heading": "Y en invierno: ¿se queda helada la arena húmeda?",
+      "level": 2,
+      "paragraphs": [
+        "En otoño e invierno ocurre el efecto contrario: si la arena se ha empapado con la lluvia, tarda días en perder el frío y enfría las manos enseguida. Cubrir el arenero con lona impermeable desde octubre mantiene el sílice seco, lo que hace que se sienta mucho más templado al tacto que el barro o el suelo frío."
+      ]
+    },
+    {
+      "id": "ubicacion-ideal-jardin-verano",
+      "heading": "Dónde colocar el arenero para evitar sol de mediodía",
+      "level": 2,
+      "paragraphs": [
+        "Si todavía no has instalado la caja, busca un punto que reciba sol suave de mañana (para higienizar y secar la humedad nocturna) y quede bajo sombra natural de árbol o pérgola a partir de las 13:00. Si no hay árboles, los areneros con techo regulable o una vela de sombra triangular resuelven el problema por muy poco dinero."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Toldo Vela de Sombra Triangular o Cuadrada 3×3 m Transpirable UV95%",
+      "badge": "Solución térmica #1",
+      "bestFor": "Mantener frescos arenero, cocinita y niños durante todo el verano",
+      "category": "Vela de sombra jardín",
+      "dimensions": "3 × 3 m (o 2,5 × 2,5 m)",
+      "material": "Polietileno HDPE transpirable bloqueo UV 90–95 %",
+      "sandCapacity": "Cubre areneros y zona de juego completa",
+      "ageRange": "Todas las edades",
+      "priceRange": "18 € – 32 €",
+      "keySpecs": [
+        "Reduce la temperatura bajo la tela entre 10 y 15 grados",
+        "Tejido microperforado que deja escapar el aire caliente hacia arriba",
+        "Anillas de acero inoxidable en las esquinas",
+        "Bloquea hasta el 95 % de rayos UV nocivos"
+      ],
+      "pros": [
+        "Protege la piel de los niños además de enfriar la arena y la madera",
+        "Mucho más económica y amplia que una sombrilla convencional"
+      ],
+      "cons": [
+        "Requiere tres o cuatro puntos de anclaje firmes (pared, pérgola o poste)"
+      ],
+      "analysis": "Colocar una vela de sombra transpirable sobre el rincón del arenero es la medida más eficaz contra el calor de julio y agosto: evita que los granos alcancen temperaturas molestas y protege a los niños de quemaduras solares sin encerrar el aire caliente.",
+      "queryES": "vela sombra jardin transpirable 3x3 m anillas inox",
+      "queryUS": "sun shade sail canopy 10x10 breathable uv block"
+    },
+    {
+      "name": "Arena de Sílice Blanca Lavada Infantil (Saco 25 kg)",
+      "badge": "Refleja más el sol",
+      "bestFor": "Areneros expuestos al sol donde la arena oscura acumularía demasiado calor",
+      "category": "Arena blanca reflectante",
+      "dimensions": "Saco de 25 kg",
+      "material": "Sílice blanca lavada y tamizada",
+      "sandCapacity": "25 kg",
+      "ageRange": "Todas las edades",
+      "priceRange": "10 € – 15 € por saco",
+      "keySpecs": [
+        "Color claro natural que refleja mayor radiación solar",
+        "Lavada y secada al horno sin polvo ni arcillas",
+        "Grano suave redondeado para pies descalzos"
+      ],
+      "pros": [
+        "Se calienta notablemente menos que la arena amarilla o gris oscura",
+        "Estética limpia y luminosa en el jardín"
+      ],
+      "cons": [
+        "Al ser muy blanca puede deslumbrar un poco a pleno sol sin gafas ni sombra"
+      ],
+      "analysis": "Elegir sílice blanco en lugar de arenas oscuras reduce varios grados la temperatura superficial cuando el arenero recibe horas de sol directo.",
+      "queryES": "arena silice blanca lavada infantil 25 kg",
+      "queryUS": "white washed play sand 50 lb bag"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A partir de qué temperatura puede quemar la arena al sol?",
+      "answer": "A partir de unos 45–48 °C la piel sensible de bebés y niños pequeños empieza a notar molestia o quemazón tras pocos segundos de contacto directo."
+    },
+    {
+      "question": "¿Es malo regar la arena del arenero con manguera en verano?",
+      "answer": "No es malo si solo la humedeces ligeramente para refrescarla y moldear, siempre que luego pueda secarse al aire antes de taparla con plástico hermético."
+    },
+    {
+      "question": "¿Los areneros con techo de tela incluido protegen igual que una vela de sombra?",
+      "answer": "Protegen bien del sol vertical del mediodía, aunque si el techo es de poliéster fino conviene bajarlo del todo al terminar para que no se llene de hojas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejor-arena-para-arenero-infantil-sacos",
+    "mejor-arena-cinetica-kits-moldeables-ninos",
+    "arena-silice-lavada-infantil-25kg-en71",
+    "quikrete-premium-play-sand-50lb"
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "id": 213,
+  "slug": "mesas-agua-arena-sombrilla-tapa-terraza",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "mesas-sensoriales-agua-arena",
+  "title": "Mesas de agua y arena con sombrilla y tapa rígida",
+  "metaDescription": "Las mejores mesas exteriores con parasol integrado y tapa protectora para jugar en terrazas soleadas y mantener la arena limpia entre sesiones.",
+  "primaryKeyword": "mesas de agua y arena con sombrilla y tapa",
+  "secondaryKeywords": [
+    "mesa agua arena con parasol",
+    "mesa sensorial con tapa cerrada",
+    "mesa jardin sombrilla infantil"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): posicionar \"mesas de agua y arena con sombrilla y tapa\" con análisis profundo de productos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Step2 Cascading Cove",
+    "Step2 Spill & Splash Seaway",
+    "Smoby Mesa Agua y Arena",
+    "Keter Play Table"
+  ],
+  "sandboxSpecBadge": {
+    "material": "Plástico rotomoldeado / Polipropileno UV",
+    "dimensions": "69×69 a 110×64 cm",
+    "sandKg": "5 – 15 kg",
+    "ageRange": "18 meses – 6 años"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "7 min",
+  "wordCount": 965,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mesas de agua y arena con sombrilla y tapa rígida resuelven en un solo mueble la sombra en terrazas soleadas y el cierre higiénico de la arena. La Step2 Cascading Cove es la opción más completa al incluir tapa dura, tapón de desagüe y parasol de serie, mientras que la Keter Play Table y la Smoby 2 en 1 destacan por convertirse en mesas lisas de picnic o manualidades.",
+  "comparisonTable": {
+    "caption": "Comparativa de mesas de agua y arena con sombrilla y tapa en Amazon",
+    "headers": [
+      "Modelo",
+      "Medidas (cm)",
+      "Incluye sombrilla",
+      "Tapa rígida",
+      "Desagüe"
+    ],
+    "rows": [
+      [
+        "Step2 Cascading Cove",
+        "108 × 61 × 58",
+        "Sí (incluida)",
+        "Sí (con elásticos)",
+        "Tapón integrado"
+      ],
+      [
+        "Step2 Spill & Splash Seaway",
+        "110 × 64 × 57",
+        "Sí (incluida)",
+        "No (solo accesorios)",
+        "Tapón integrado"
+      ],
+      [
+        "Smoby Mesa Agua y Arena",
+        "69 × 69 × 46",
+        "Orificio (no incluida)",
+        "Sí (2 tapas planas)",
+        "Cubetas extraíbles"
+      ],
+      [
+        "Keter Play Table",
+        "79 × 56 × 50",
+        "No",
+        "Sí (tapa total plana)",
+        "Cubetas extraíbles"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Step2 Cascading Cove Mesa de Agua y Arena con Sombrilla",
+      "badge": "Más completa",
+      "bestFor": "Terrazas y jardines soleados que buscan sombrilla, tapa dura y alta durabilidad",
+      "category": "Mesa sensorial rotomoldeada",
+      "dimensions": "108 × 61 × 58 cm",
+      "material": "Polietileno rotomoldeado de doble pared anti-UV",
+      "sandCapacity": "4,5 – 9 kg de arena lavada",
+      "ageRange": "18 meses a 5 años",
+      "priceRange": "85 € – 120 €",
+      "keySpecs": [
+        "Sombrilla regulable de 106 cm incluida de serie",
+        "Tapa rígida de una pieza con correas elásticas de sujeción",
+        "Dos zonas separadas con puente de carretera moldeado encima",
+        "Tapón de vaciado estanco y 6 accesorios incluidos"
+      ],
+      "pros": [
+        "Incluye sombrilla y tapa protectora en el mismo paquete",
+        "Plástico rotomoldeado casi indestructible y muy estable",
+        "Las correas elásticas evitan que la tapa se vuele con el viento"
+      ],
+      "cons": [
+        "La tapa tiene relieve de carreteras, no sirve como mesa lisa para dibujar",
+        "Ocupa algo más de un metro de largo"
+      ],
+      "analysis": "La Step2 Cascading Cove es la reina indiscutible de esta categoría porque no obliga a comprar accesorios aparte. De serie trae tanto una sombrilla amplia que protege a dos niños jugando de pie como una tapa rígida que sella la zona de arena y agua frente a mascotas y hojas. Un detalle brillante es que la cara superior de la tapa está moldeada con carreteras y puentes para jugar con cochecitos encima incluso cuando está cerrada. Sus dos cubetas separadas evitan mezclar agua y arena sin querer, y el tapón inferior permite vaciar el agua sucia directamente en una maceta o desagüe.",
+      "queryES": "Step2 Cascading Cove mesa agua arena sombrilla",
+      "queryUS": "Step2 Cascading Cove Sand and Water Table with Umbrella"
+    },
+    {
+      "name": "Step2 Spill & Splash Seaway Water Table",
+      "badge": "Mejor para agua",
+      "bestFor": "Niños que disfrutan cascadas de dos niveles y juegos acuáticos",
+      "category": "Mesa de dos niveles con sombrilla",
+      "dimensions": "110 × 64 × 57 cm",
+      "material": "Polietileno rotomoldeado anti-UV",
+      "sandCapacity": "Uso principal con agua (admite arena en cubeta inferior)",
+      "ageRange": "18 meses a 6 años",
+      "priceRange": "75 € – 110 €",
+      "keySpecs": [
+        "Diseño de dos alturas con piscina superior tipo cascada",
+        "Sombrilla parasol de 106 cm incluida",
+        "Set de 10 accesorios con trampolín, barcos y cubos"
+      ],
+      "pros": [
+        "Doble nivel muy entretenido para experimentar con caídas de agua",
+        "Sombrilla incluida y estructura rotomoldeada muy firme"
+      ],
+      "cons": [
+        "No incluye tapa rígida para cerrar la arena por la noche",
+        "Menos enfocada a excavar arena que la Cascading Cove"
+      ],
+      "analysis": "Si tu hijo prefiere claramente el juego con agua, cascadas y barquitos frente a la arena pura, la Step2 Spill & Splash Seaway añade un segundo piso elevado que crea un efecto catarata muy divertido. Incluye sombrilla de serie y tapón de vaciado, aunque al carecer de tapa rígida tendrás que añadir una funda si decides llenar una de sus cubetas con arena.",
+      "queryES": "Step2 Spill Splash Seaway mesa agua sombrilla",
+      "queryUS": "Step2 Spill & Splash Seaway Water Table Umbrella"
+    },
+    {
+      "name": "Smoby Mesa Agua y Arena 2 en 1",
+      "badge": "Mejor mesa plana",
+      "bestFor": "Terrazas pequeñas donde se busca que sirva también como mesa de picnic",
+      "category": "Mesa compacta con tapa lisa",
+      "dimensions": "69 × 69 × 46 cm",
+      "material": "Plástico anti-UV de fabricación francesa",
+      "sandCapacity": "10 – 15 kg",
+      "ageRange": "18 meses a 5 años",
+      "priceRange": "50 € – 70 €",
+      "keySpecs": [
+        "Dos tapas rígidas lisas que convierten la mesa en escritorio exterior",
+        "Orificio central compatible con sombrillas infantiles estándar",
+        "Cubetas extraíbles fáciles de lavar"
+      ],
+      "pros": [
+        "Tamaño cuadrado compacto de 69×69 cm para cualquier balcón",
+        "Doble uso real como mesa de merienda o dibujo al cerrarse"
+      ],
+      "cons": [
+        "La sombrilla se compra por separado",
+        "Algo más baja y ligera que las mesas Step2"
+      ],
+      "analysis": "La mesa 2 en 1 de Smoby compensa no traer sombrilla de serie con dos ventajas enormes en pisos: ocupa solo 69 cm de ancho y sus dos tapas rígidas quedan totalmente planas al cerrarse, permitiendo usarla todo el año para pintar, hacer puzzles o merendar en la terraza.",
+      "queryES": "Smoby mesa agua y arena 2 en 1",
+      "queryUS": "Smoby Sand and Water Table 2 in 1"
+    },
+    {
+      "name": "Keter Play Table Mesa Sensorial con Tapa",
+      "badge": "Resina más económica",
+      "bestFor": "Presupuestos ajustados que buscan tapa total y estética neutra",
+      "category": "Mesa sensorial de resina",
+      "dimensions": "79 × 56 × 50 cm",
+      "material": "Polipropileno de resina resistente a intemperie",
+      "sandCapacity": "8 – 12 kg",
+      "ageRange": "18 meses a 5 años",
+      "priceRange": "40 € – 60 €",
+      "keySpecs": [
+        "Tapa única de resina que cubre toda la superficie en plano",
+        "Dos recipientes internos extraíbles",
+        "Colores discretos en tonos azul, blanco y verde suave"
+      ],
+      "pros": [
+        "Muy económica y con tapa plana aprovechable como mesa infantil",
+        "Resina Keter muy resistente al sol sin decolorarse rápido"
+      ],
+      "cons": [
+        "No incluye ni tiene soporte integrado para sombrilla",
+        "Sin accesorios de juego incluidos en la caja"
+      ],
+      "analysis": "Keter aplica su experiencia en mobiliario de jardín de resina a esta mesita compacta con dos cubetas extraíbles. No lleva sombrilla ni orificio central, por lo que funciona mejor bajo un toldo ya existente en la terraza, pero ofrece la tapa plana más práctica por debajo de 60 euros.",
+      "queryES": "Keter Play Table mesa infantil agua arena",
+      "queryUS": "Keter Kids Sand and Water Play Table"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-sombrilla-y-tapa-son-clave",
+      "heading": "Por qué la sombrilla y la tapa rígida marcan la diferencia en terraza",
+      "level": 2,
+      "paragraphs": [
+        "Una mesa sensorial coloca el agua y la arena a la altura de la cintura del niño, lo que la hace comodísima para balcones y terrazas. Sin embargo, al estar elevada queda mucho más expuesta al sol directo y al alcance de pájaros o polvo urbano que un arenero bajo.",
+        "Contar con un parasol regulable integrado protege la cabeza y hombros durante el juego sin ocupar espacio extra en el suelo con una base pesada. Por la noche, la tapa rígida evita que el viento arrastre hojas al agua o que los gatos usen la cubeta de arena.",
+        "Además, en terrazas comunitarias donde no está permitido clavar pérgolas, una mesa con sombrilla propia resuelve el problema de la sombra al instante."
+      ]
+    },
+    {
+      "id": "tapon-vaciado-vs-cubetas-extraibles",
+      "heading": "Tapón de desagüe o cubetas extraíbles: qué se limpia mejor",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el agua lleva dos días al sol o se mezcla con arena, hay que vaciarla y enjuagar la cubeta. En mesas grandes de una sola pieza como las Step2, el tapón de goma inferior es imprescindible porque levantar la mesa llena resulta imposible.",
+        "En mesas más compactas como la Smoby 2 en 1 o la Keter Play Table, las cubetas se extraen enteras con las dos manos: puedes llevarlas directamente al fregadero o al desagüe de la terraza para lavarlas a fondo en segundos."
+      ],
+      "callout": {
+        "label": "Seguridad con la sombrilla",
+        "text": "Si hace viento fuerte en un ático o terraza abierta, cierra o retira la sombrilla de la mesa aunque tenga bloqueo; al ser ligera, una racha intensa podría volcar la mesa vacía."
+      }
+    },
+    {
+      "id": "cuanta-arena-y-tipo-en-mesas",
+      "heading": "Cuánta arena usar en una mesa sensorial sin desperdiciar",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un arenero de suelo que pide entre 150 y 300 kg, una mesa de agua y arena necesita muy poca cantidad: entre 5 y 12 kg bastan para llenar la cubeta seca con una capa cómoda de unos 8 cm.",
+        "Con un solo saco de 25 kg de arena de sílice lavada tendrás para hacer dos o tres renovaciones completas. Si prefieres cero granos sueltos en el suelo de la terraza, puedes sustituirla temporalmente por arena cinética (manteniéndola siempre tapada frente a la lluvia)."
+      ]
+    },
+    {
+      "id": "conversion-en-mesa-de-actividades",
+      "heading": "Doble uso como mesa de dibujo o merienda al aire libre",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes poco espacio exterior, fíjate en si la tapa queda completamente lisa al cerrarse. Modelos como Smoby 2 en 1 o Keter Play Table permiten aprovechar el mismo mueble para pintar con ceras, jugar con plastilina o merendar en la terraza cuando no quieren mojarse.",
+        "En cambio, la tapa con carreteras en relieve de la Step2 Cascading Cove prioriza el juego simbólico con coches pero no sirve como superficie plana para dibujar en papel."
+      ],
+      "bullets": [
+        "Vacía siempre el agua al final del día para evitar mosquitos y algas.",
+        "Deja secar las cubetas antes de cerrar la tapa por períodos largos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar según tu terraza",
+    "paragraphs": [
+      "Si quieres la solución todo en uno más resistente del mercado con sombrilla incluida, tapa rígida con sujeción elástica y tapón de vaciado, elige la Step2 Cascading Cove sin dudarlo.",
+      "Si tu prioridad es ahorrar espacio en un balcón pequeño y aprovechar la mesa también para merendar o pintar con tapa lisa, la Smoby 2 en 1 (añadiendo una sombrilla de pinza) o la Keter Play Table bajo un toldo existente son compras muy inteligentes.",
+      "En todos los casos, bastan 5 a 10 kg de arena de sílice lavada para llenar la cubeta seca y disfrutar del juego sensorial sin cargar peso excesivo en la terraza."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La sombrilla de la Step2 Cascading Cove se puede quitar en días de viento?",
+      "answer": "Sí, se encaja y extrae en segundos sin herramientas para guardarla bajo techo cuando no se utiliza."
+    },
+    {
+      "question": "¿A partir de qué edad pueden usar estas mesas sin riesgo?",
+      "answer": "Desde los 18 meses, en cuanto el niño camina con estabilidad y se sostiene de pie cómodamente. Siempre bajo supervisión adulta cuando haya agua en la cubeta."
+    },
+    {
+      "question": "¿Puedo usar solo agua o solo arena en ambas cubetas?",
+      "answer": "Sí, puedes adaptar las dos zonas según la temporada: ambas con agua en pleno verano o ambas con arena seca en otoño."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-agua-arena-infantiles",
+    "mejores-mesas-sensoriales-montessori-madera",
+    "step2-cascading-cove-mesa-agua-arena",
+    "aquaplay-mountain-lake-1542-circuito-agua"
+  ]
+}

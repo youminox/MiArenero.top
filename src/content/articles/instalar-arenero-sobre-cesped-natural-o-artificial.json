@@ -1,0 +1,185 @@
+{
+  "id": 78,
+  "slug": "instalar-arenero-sobre-cesped-natural-o-artificial",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "areneros-madera-jardin",
+  "title": "Instalar un arenero sobre césped natural o artificial",
+  "metaDescription": "Ventajas, riesgos de pudrición y soluciones de drenaje y limpieza al colocar un arenero de madera o plástico sobre césped natural, artificial o losetas.",
+  "primaryKeyword": "instalar arenero sobre césped natural o artificial",
+  "secondaryKeywords": [
+    "arenero encima cesped artificial",
+    "poner arenero sobre cesped natural",
+    "proteger cesped alrededor arenero"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"instalar arenero sobre césped natural o artificial\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "6 min",
+  "wordCount": 825,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí se puede instalar un arenero tanto sobre césped natural como sobre césped artificial, pero cada superficie exige una preparación distinta. Sobre césped natural necesitas una malla geotextil permeable de 150 g/m² para que drene la lluvia y no salgan hierbas; sobre césped artificial conviene usar un arenero de base cerrada o doble barrera para que la arena no se meta entre las fibras sintéticas ni dañe la base.",
+  "sections": [
+    {
+      "id": "comparativa-superficies-instalacion",
+      "heading": "Qué ocurre bajo el arenero según el tipo de suelo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de decidir dónde ubicar el cajón de arena, conviene entender cómo reacciona el suelo que queda debajo. Un arenero lleno pesa entre 150 y 350 kg y bloquea por completo la luz solar.",
+        "En césped natural, la hierba que queda debajo morirá en un par de semanas; por eso es obligatorio aislar el fondo con geotextil antes de echar la arena. En césped artificial, el peso prolongado aplasta las fibras y los granos sueltos que caen fuera del borde resultan difíciles de aspirar si no tomas precauciones."
+      ],
+      "table": {
+        "caption": "Riesgos y soluciones según la superficie de apoyo",
+        "headers": [
+          "Superficie",
+          "Principal riesgo",
+          "Tipo de arenero ideal",
+          "Protección necesaria"
+        ],
+        "rows": [
+          [
+            "Césped natural",
+            "Malas hierbas, barro y pudrición madera",
+            "Madera sin fondo",
+            "Malla geotextil 150 g/m² + lasur inferior"
+          ],
+          [
+            "Césped artificial",
+            "Arena atrapada en fibras y aplastamiento",
+            "Plástico base cerrada o madera + lona",
+            "Alfombrilla perimetral o base estanca"
+          ],
+          [
+            "Baldosa / Terraza",
+            "Charcos por mal drenaje o arañazos",
+            "Plástico cerrado o madera elevada",
+            "Losetas de caucho drenantes debajo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "instalacion-sobre-cesped-natural",
+      "heading": "Cómo instalar un arenero sobre césped natural sin que se pudra",
+      "level": 2,
+      "paragraphs": [
+        "Elige una zona llana del jardín donde no se formen charcos cuando llueve fuerte. Evita las hondonadas junto a aspersores automáticos: si el riego moja las tablas de madera cada noche, incluso el pino tratado acabará deteriorándose antes de tiempo.",
+        "Corta el césped al mínimo, nivela la tierra con un rastrillo y aplica una mano extra de lasur protector al agua en el canto inferior de las tablas antes de atornillarlas. Después, extiende una malla geotextil de 150 g/m² grapada por la cara interior de la madera para que la lluvia filtre hacia el terreno sin mezclar la arena con el barro."
+      ],
+      "bullets": [
+        "Desactiva o reorienta los difusores de riego que apunten directo al arenero.",
+        "Deja al menos 60 cm libres alrededor para pasar el cortacésped cómodamente."
+      ]
+    },
+    {
+      "id": "instalacion-sobre-cesped-artificial",
+      "heading": "Consejos clave para colocarlo sobre césped artificial",
+      "level": 2,
+      "paragraphs": [
+        "Sobre césped artificial, la mejor decisión técnica es optar por un arenero de plástico con fondo cerrado (como el Little Tikes Turtle o el Step2 Naturally Playful). Al ser estanco por debajo, ni un gramo de arena escapará hacia las fibras del césped ni manchará la arena de sílice con el relleno de sílice verde del propio césped.",
+        "Si prefieres un arenero de madera sin fondo sobre césped artificial, coloca debajo una lámina geotextil gruesa subida y grapada por los bordes interiores, y añade alrededor una alfombrilla exterior de goma o césped de sacrificio de 50 cm para sacudir los pies al salir. Recuerda que al retirar el arenero tras unos años habrá que cepillar las fibras aplastadas para levantarlas de nuevo."
+      ],
+      "callout": {
+        "label": "Limpieza en césped artificial",
+        "text": "Si cae arena fuera del cajón sobre césped artificial, nunca uses un rastrillo metálico. Barra primero con un cepillo de cerdas duras a contrapelo y remata con un aspirador de jardín."
+      }
+    },
+    {
+      "id": "proteger-cesped-alrededor",
+      "heading": "Cómo proteger el perímetro del césped alrededor del cajón",
+      "level": 2,
+      "paragraphs": [
+        "El mayor desgaste del césped no ocurre debajo del arenero, sino en la franja de 40 cm que lo rodea: ahí es donde los niños se arrodillan, apoyan cubos y salen con las zapatillas llenas de arena.",
+        "Para evitar que esa zona se convierta en un barrizal en césped natural, puedes rodear el arenero con cuatro losetas de caucho reciclado, tarima de madera o grava fina compactada. Además de mantener limpio el acceso, facilita cortar los bordes con el cortacésped sin golpear la madera."
+      ]
+    },
+    {
+      "id": "mantenimiento-estacional-base",
+      "heading": "Revisión estacional y movimiento del arenero",
+      "level": 2,
+      "paragraphs": [
+        "En el caso de areneros ligeros de plástico sobre césped natural o artificial, conviene moverlos un metro hacia un lado cada dos o tres semanas durante el verano si no están muy cargados, o simplemente levantarlos al vaciar la arena al final de la temporada para dejar respirar el terreno.",
+        "En areneros grandes de madera de más de 150 kg, moverlos llenos es inviable; asegúrate desde el primer día de dejar la orientación solar y la protección inferior bien resueltas.",
+        "Si tras varios años decides retirar el arenero de césped natural, rastrilla la zona, añade una capa fina de tierra vegetal con recebo y resiembra en primavera; en menos de un mes el jardín volverá a quedar uniforme. En césped artificial bastará con aspirar restos sueltos y cepillar a contrapelo para devolver el volumen original a las fibras."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Malla Geotextil No Tejida 150 g/m² (2 × 5 m)",
+      "badge": "Para césped natural",
+      "bestFor": "Aislar la arena de la tierra dejando filtrar el agua de lluvia",
+      "category": "Base permeable",
+      "dimensions": "200 × 500 cm",
+      "material": "Polipropileno no tejido",
+      "sandCapacity": "Universal",
+      "ageRange": "Instalación",
+      "priceRange": "15 € – 24 €",
+      "keySpecs": [
+        "Gramaje 150 g/m² resistente a palas",
+        "No se deshilacha al grapar a la madera"
+      ],
+      "pros": [
+        "Evita malas hierbas y barro bajo la arena",
+        "Drenaje inmediato tras tormentas"
+      ],
+      "cons": [
+        "Requiere grapadora o piquetas para fijarla"
+      ],
+      "analysis": "Es el accesorio más rentable al poner un arenero de madera sobre césped natural: evita que el agua se estanque y frena cualquier raíz o lombriz que intente subir hacia la arena limpia.",
+      "queryES": "malla geotextil 150g 2x5m jardin",
+      "queryUS": "non woven landscape fabric 5oz sandbox"
+    },
+    {
+      "name": "Losetas de Caucho Drenantes 50 × 50 cm",
+      "badge": "Para terraza o perímetro",
+      "bestFor": "Elevar ligeramente el arenero sobre baldosa o proteger el acceso",
+      "category": "Pavimento de seguridad",
+      "dimensions": "50 × 50 × 2,5 cm",
+      "material": "Caucho reciclado permeable",
+      "sandCapacity": "Alta carga",
+      "ageRange": "Uso infantil exterior",
+      "priceRange": "18 € – 30 € (pack)",
+      "keySpecs": [
+        "Canales inferiores de evacuación de agua",
+        "Superficie antideslizante amortiguadora"
+      ],
+      "pros": [
+        "Evita que la madera toque agua estancada en terrazas",
+        "Protege rodillas alrededor del arenero"
+      ],
+      "cons": [
+        "Aumenta el presupuesto inicial si rodeas todo el perímetro"
+      ],
+      "analysis": "Colocar estas losetas bajo el perímetro o alrededor de la entrada del arenero evita charcos en terrazas y protege el césped más pisoteado.",
+      "queryES": "losetas caucho drenantes 50x50 jardin",
+      "queryUS": "interlocking rubber drainage tiles patio"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede poner un arenero de madera directo sobre el césped sin nada debajo?",
+      "answer": "No es recomendable. En pocas semanas las malas hierbas atravesarán la arena, las lombrices subirán tras la lluvia y la arena acabará mezclada con tierra oscura."
+    },
+    {
+      "question": "¿El peso del arenero estropea el césped artificial?",
+      "answer": "Aplasta las fibras mientras está encima por el peso de la arena, pero al retirarlo suele recuperarse cepillando el pelo a contrapelo con un cepillo duro."
+    },
+    {
+      "question": "¿Puedo regar el césped si tengo un arenero de madera encima?",
+      "answer": "Evita que los aspersores mojen directamente las tablas de madera cada noche. Ajusta el ángulo de riego para mantener la humedad fuera del perímetro del cajón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-areneros-infantiles-madera-jardin",
+    "mejores-areneros-madera-con-techo-tapa",
+    "outsunny-arenero-madera-techo-ajustable-118x118",
+    "kidkraft-arenero-barco-pirata-madera-00128"
+  ]
+}

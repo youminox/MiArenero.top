@@ -1,0 +1,199 @@
+{
+  "id": 38,
+  "slug": "como-preparar-suelo-bajo-arenero-sin-fondo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "areneros-madera-jardin",
+  "title": "Cómo preparar el suelo y drenaje bajo un arenero",
+  "metaDescription": "Paso a paso para nivelar el terreno, crear una cama de grava drenante e instalar malla geotextil permeable bajo un arenero de madera sin fondo.",
+  "primaryKeyword": "cómo preparar el suelo bajo un arenero sin fondo",
+  "secondaryKeywords": [
+    "base drenante arenero jardin",
+    "como instalar geotextil arenero",
+    "preparar tierra arenero madera"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"cómo preparar el suelo bajo un arenero sin fondo\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min",
+  "wordCount": 1276,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar el suelo bajo un arenero sin fondo debes nivelar el terreno, retirar césped y raíces unos 5 a 8 cm, añadir una capa fina de grava drenante si la tierra es arcillosa y cubrir toda la base con malla geotextil permeable de 100 a 150 g/m². Nunca uses plástico impermeable debajo o convertirás el arenero en una charca.",
+  "sections": [
+    {
+      "id": "por-que-no-poner-plastico-cerrado",
+      "heading": "Por qué los areneros de madera no llevan fondo cerrado (ni debes poner plástico)",
+      "level": 2,
+      "paragraphs": [
+        "Quien monta su primer arenero de madera suele sorprenderse al abrir la caja y ver solo cuatro paredes sin suelo rígido. No es un recorte de costes: es un diseño pensado para que el agua de lluvia o los cubos volcados filtren hacia la tierra de forma natural.",
+        "Si cometes el error de colocar un plástico de obra o una lona impermeable debajo de la arena, el agua quedará atrapada en el fondo tras el primer aguacero. Esa humedad estancada pudre las tablas inferiores de la madera, genera mal olor y favorece la aparición de hongos e insectos."
+      ],
+      "callout": {
+        "label": "Regla de oro del drenaje",
+        "text": "Todo lo que pongas debajo de la arena debe dejar pasar el agua con rapidez pero frenar las malas hierbas y evitar que la tierra de debajo se mezcle con la arena limpia. Ese equilibrio solo lo da la malla geotextil permeable."
+      }
+    },
+    {
+      "id": "comparativa-capas-base",
+      "heading": "Qué base conviene según el tipo de suelo de tu jardín",
+      "level": 2,
+      "paragraphs": [
+        "No todos los jardines necesitan excavar una zanja profunda ni comprar grava. La preparación correcta depende de cómo absorba el agua tu terreno y de si vas a instalar la caja sobre tierra, césped o pavimento rígido."
+      ],
+      "table": {
+        "caption": "Preparación recomendada de la base según la superficie del jardín",
+        "headers": [
+          "Tipo de suelo",
+          "Preparación previa",
+          "Capa drenante",
+          "Tela base obligatoria"
+        ],
+        "rows": [
+          [
+            "Tierra suelta / arenosa",
+            "Retirar hierbas y nivelar con rastrillo",
+            "Opcional (2 cm de arena gruesa)",
+            "Malla geotextil 100–120 g/m²"
+          ],
+          [
+            "Césped sobre suelo normal",
+            "Cortar tepes 5 cm y compactar",
+            "3–5 cm de gravilla limpia 8–16 mm",
+            "Malla geotextil 120–150 g/m²"
+          ],
+          [
+            "Suelo arcilloso / se encharca",
+            "Excavar 8–10 cm y nivelar",
+            "5–7 cm de grava drenante lavada",
+            "Doble capa o geotextil 150 g/m²"
+          ],
+          [
+            "Terraza de baldosa u hormigón",
+            "Barrer y comprobar ligera pendiente",
+            "No necesita grava",
+            "Geotextil grueso 150–200 g/m²"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-preparar-terreno",
+      "heading": "Paso a paso para preparar el suelo y fijar la malla geotextil",
+      "level": 2,
+      "paragraphs": [
+        "Dedicar una hora a preparar bien la base antes de abrir los sacos de arena alarga la vida del arenero varios años y te ahorra tener que vaciar 200 kilos de sílice en el futuro. Sigue este orden sencillo:"
+      ],
+      "bullets": [
+        "1. Marca el perímetro: presenta la estructura de madera montada en el sitio definitivo y marca su contorno exterior con una pala o cuerda, dejando 10 cm extra por cada lado.",
+        "2. Retira césped y piedras: cava entre 5 y 8 cm para eliminar raíces, piedras punzantes y césped vivo que podría pudrirse o rebrotar.",
+        "3. Nivela el fondo: pasa un rastrillo y comprueba con un nivel de burbuja que la base esté plana (fundamental en modelos con techo de manivela o tapa abatible).",
+        "4. Añade grava si tu suelo es arcilloso: extiende una cama de 4–5 cm de gravilla lavada y compáctala pisándola con una tabla.",
+        "5. Coloca la malla geotextil: estira una pieza continua con al menos 15–20 cm de margen sobrante por todo el borde. Pilla o grapa ese sobrante por la cara interior o debajo del marco de madera antes de verter la arena."
+      ]
+    },
+    {
+      "id": "errores-comunes-geotextil",
+      "heading": "Tres fallos habituales al instalar la tela base (y cómo evitarlos)",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es dejar la malla geotextil simplemente apoyada en el fondo sin sujetarla al marco de madera. En cuanto los niños cavan hasta abajo con una pala de plástico, enganchan la tela, la levantan y empiezan a mezclar la tierra oscura del jardín con la arena blanca.",
+        "El segundo fallo es usar malla antihierbas muy fina de jardinería (50–70 g/m²) que se deshilacha al primer rastrillazo; merece la pena invertir unos euros más en geotextil no tejido de 120 a 150 g/m². Y el tercero es apoyar la madera directamente sobre tierra húmeda sin una ligera cama de grava o cuñas plásticas, acelerando el deterioro de la tabla inferior."
+      ]
+    },
+    {
+      "id": "proteger-madera-en-contacto-con-suelo",
+      "heading": "Cómo proteger las tablas inferiores de la humedad del terreno",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la madera venga tratada en autoclave, el canto inferior que toca el suelo soporta la mayor carga de humedad durante el invierno. Además de la cama de grava drenante bajo el marco, aplicar una mano de protector lasur al agua certificado EN 71-3 en los cantos inferiores antes del montaje sella el poro de la madera.",
+        "Si vives en una zona muy lluviosa, puedes colocar tiras de goma reciclada o calzos planos de plástico bajo las cuatro esquinas del marco: elevan la madera apenas 5 milímetros sobre el césped húmedo y evitan la absorción por capilaridad."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Malla Geotextil Permeable No Tejida 150 g/m² (2 × 5 m)",
+      "badge": "Base imprescindible",
+      "bestFor": "Aislar la arena de la tierra y malas hierbas dejando drenar la lluvia",
+      "category": "Malla geotextil drenante",
+      "dimensions": "Rollo 200 × 500 cm (recortable a medida)",
+      "material": "Polipropileno no tejido permeable de 150 g/m²",
+      "sandCapacity": "Cubre areneros de hasta 180×180 cm en una sola pieza",
+      "ageRange": "Uso exterior permanente bajo arena o grava",
+      "priceRange": "15 € – 24 €",
+      "keySpecs": [
+        "Alta permeabilidad al agua sin retener charcos",
+        "Gramaje grueso de 150 g/m² resistente a palas infantiles",
+        "Bloquea lombrices, topos y rebrote de malas hierbas",
+        "Fácil de cortar con tijeras y grapar al marco interior"
+      ],
+      "pros": [
+        "No se deshilacha como las mallas tejidas finas",
+        "El rollo sobrante sirve para reparar o cubrir la base de otro proyecto",
+        "Evita desperdiciar sacos de arena mezclados con barro"
+      ],
+      "cons": [
+        "Conviene fijarla con grapas o bajo el propio marco para que no se mueva"
+      ],
+      "analysis": "Si tu arenero no incluye tela base —o trae una lámina muy fina— colocar un geotextil no tejido de 150 g/m² es la mejor inversión de menos de 25 euros que puedes hacer. Deja pasar el agua de lluvia al instante hacia la grava o tierra inferior, pero forma una barrera densa que impide que las raíces, las hormigas o el barro suban hasta la arena limpia.",
+      "queryES": "malla geotextil permeable 150g drenaje jardin",
+      "queryUS": "non woven geotextile landscape fabric drainage heavy duty"
+    },
+    {
+      "name": "Grapadora Manual de Tapicería + Grapas Galvanizadas 8 mm",
+      "badge": "Fijación limpia",
+      "bestFor": "Sujetar la malla geotextil al marco inferior de madera sin que se levante",
+      "category": "Herramienta de montaje",
+      "dimensions": "Grapas de acero galvanizado 6–10 mm",
+      "material": "Cuerpo metálico + grapas resistentes a la corrosión",
+      "sandCapacity": "Válida para cualquier arenero de madera",
+      "ageRange": "Uso adulto durante montaje",
+      "priceRange": "14 € – 22 €",
+      "keySpecs": [
+        "Fija la tela geotextil cada 10–15 cm por la cara inferior o interior",
+        "Grapas galvanizadas que resisten mejor la humedad",
+        "Evita que las palas levanten las esquinas de la malla"
+      ],
+      "pros": [
+        "Montaje firme en menos de 10 minutos",
+        "Útil para decenas de arreglos en casa y jardín"
+      ],
+      "cons": [
+        "Asegúrate de clavar las grapas al ras para que no sobresalgan puntas"
+      ],
+      "analysis": "Grapar la malla geotextil directamente al borde inferior de la madera antes de asentar el arenero sobre la grava garantiza que la tela quede tensa como un tambor. Así, por mucho que los niños excaven hasta el fondo buscando tesoros, nunca levantarán el forro ni mezclarán la arena con la tierra.",
+      "queryES": "grapadora manual tapiceria madera grapas galvanizadas",
+      "queryUS": "heavy duty manual staple gun galvanized staples"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner plástico negro o lona de rafia debajo del arenero?",
+      "answer": "No es recomendable. El plástico impermeable impide el drenaje y acumula agua estancada bajo la arena; además, la rafia tejida económica suele deshilacharse en tiras plásticas cuando los niños cavan."
+    },
+    {
+      "question": "¿Hace falta echar grava debajo si mi jardín drena bien?",
+      "answer": "Si el suelo es arenoso o nunca se encharca tras llover, basta con retirar el césped, nivelar y colocar una buena malla geotextil de 120–150 g/m². La capa de grava es necesaria sobre todo en terrenos arcillosos o muy compactos."
+    },
+    {
+      "question": "¿Cómo sujeto la malla geotextil para que no se mueva?",
+      "answer": "La forma más limpia es dejar 15 cm extra por cada lado, pasarlos por debajo de las tablas perimetrales y graparlos con grapas galvanizadas por la cara exterior o inferior antes de rellenar con arena."
+    },
+    {
+      "question": "¿Puedo poner el arenero sin fondo encima de baldosas o césped artificial?",
+      "answer": "Sí, pero coloca siempre una malla geotextil gruesa debajo para evitar que la arena se escape por la junta inferior y, en el caso de césped artificial, para que no se incruste en las fibras."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-areneros-infantiles-madera-jardin",
+    "mejores-areneros-madera-con-techo-tapa",
+    "outsunny-arenero-madera-techo-ajustable-118x118",
+    "kidkraft-arenero-barco-pirata-madera-00128"
+  ]
+}

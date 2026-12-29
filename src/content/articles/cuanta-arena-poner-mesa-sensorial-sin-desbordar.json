@@ -1,0 +1,170 @@
+{
+  "id": 122,
+  "slug": "cuanta-arena-poner-mesa-sensorial-sin-desbordar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mesas-sensoriales-agua-arena",
+  "title": "Cuánta arena poner en una mesa sensorial infantil",
+  "metaDescription": "Relación óptima entre volumen de cubeta, altura de llenado (5–8 cm) y peso máximo soportado por las patas de mesas de plástico y madera.",
+  "primaryKeyword": "cuánta arena poner en una mesa sensorial",
+  "secondaryKeywords": [
+    "kilos arena mesa step2",
+    "peso maximo mesa sensorial madera",
+    "llenado optimo bandeja arena"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"cuánta arena poner en una mesa sensorial\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "5 min",
+  "wordCount": 999,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una mesa sensorial estándar necesita entre 8 y 18 kg de arena de sílice seca (menos de un saco de 25 kg) para lograr la altura óptima de 5 a 8 cm. Llenar la cubeta más allá de la mitad provoca derrames constantes al remover con cucharas y puede superar el límite de peso de las patas en mesas de madera con gavetas plásticas.",
+  "sections": [
+    {
+      "id": "regla-tercio-altura-cubeta",
+      "heading": "La regla del tercio: por qué 5 a 8 cm de altura bastan",
+      "level": 2,
+      "paragraphs": [
+        "Al estrenar una mesa sensorial, el impulso habitual es vaciar el saco entero de 25 kg hasta dejar la cubeta llena casi al ras del borde. En apenas cinco minutos de juego, la mitad de esa arena acaba en el suelo del salón o de la terraza al pasar la pala o meter moldes.",
+        "La altura funcional real en mesas elevadas es de 5 a 8 cm (aproximadamente un tercio o la mitad de la profundidad de la bandeja). Es volumen suficiente para llenar vasos medidores, enterrar figuritas de animales o trazar surcos con el dedo, dejando un margen libre de 7 a 10 cm de pared que frena los derrames laterales."
+      ],
+      "bullets": [
+        "Con 5 cm de arena seca se trabaja cómodo en trasvases con embudos y cucharas.",
+        "Con 7–8 cm de arena ligeramente húmeda ya se pueden clavar palos o hacer castillos pequeños.",
+        "Nunca llenes la cubeta por encima del 60 % de su capacidad total."
+      ]
+    },
+    {
+      "id": "tabla-kilos-por-modelo-mesa",
+      "heading": "Cuántos kilos caben según el tipo de mesa sensorial",
+      "level": 2,
+      "paragraphs": [
+        "No todas las mesas soportan la misma carga. Las mesas de plástico rotomoldeado de una pieza resisten bien 20 kg en cada lado, mientras que las mesas de madera tipo Flisat apoyan sus cubetas de plástico sobre un reborde fino que puede ceder si se carga demasiado."
+      ],
+      "table": {
+        "caption": "Kilos recomendados y límite seguro según formato de mesa sensorial",
+        "headers": [
+          "Tipo de mesa sensorial",
+          "Dimensiones cubeta aprox.",
+          "Llenado óptimo (5–8 cm)",
+          "Peso máximo seguro"
+        ],
+        "rows": [
+          [
+            "Mesa madera con cubeta tipo Trofast (1 grande)",
+            "42 × 30 × 10 cm",
+            "5 – 7 kg",
+            "10 kg por cubeta"
+          ],
+          [
+            "Mesa madera con 2 cubetas medianas",
+            "20 × 30 × 10 cm (c/u)",
+            "3 – 4 kg por cubeta",
+            "6 kg por cubeta"
+          ],
+          [
+            "Mesa plástico doble cubeta (ej. Step2 Cascading)",
+            "55 × 40 × 15 cm (zona arena)",
+            "12 – 15 kg",
+            "22 kg en zona arena"
+          ],
+          [
+            "Mesa redonda de plástico (ej. Little Tikes)",
+            "Diámetro 70 × 15 cm",
+            "15 – 18 kg",
+            "25 kg totales"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "peligro-peso-patas-madera",
+      "heading": "Cuidado con el peso en mesas de madera con cubetas extraíbles",
+      "level": 2,
+      "paragraphs": [
+        "En las mesas sensoriales de madera de interior (estilo Montessori), la cubeta de polipropileno cuelga de una pestaña perimetral de apenas 8 mm apoyada en el marco de pino. Si metes 15 kg de arena mojada y además un niño de 14 kg se apoya con fuerza sobre el centro de la tapa o el fondo de la cubeta, la pestaña se dobla y la bandeja cae al suelo.",
+        "Si vas a usar arena húmeda o agua en una mesa de madera con cubetas extraíbles, mantén cada bandeja por debajo de los 5–6 kg y enseña al niño a no subirse encima de los contenedores."
+      ],
+      "callout": {
+        "label": "Ahorra y reserva medio saco",
+        "text": "Si compras un saco de 25 kg de arena de sílice, echa solo la mitad (12 kg) en la mesa y guarda el resto bien cerrado. Te servirá para reponer lo que se pierda durante todo el año."
+      }
+    },
+    {
+      "id": "arena-silice-vs-cinetica-en-mesa",
+      "heading": "Arena de sílice lavada frente a arena cinética en mesas",
+      "level": 2,
+      "paragraphs": [
+        "Para mesas en exterior (terraza o jardín), la arena de sílice lavada y tamizada de grano fino es la opción más económica y fácil de reponer. Puedes humedecerla con un pulverizador para variar la textura sin miedo.",
+        "En mesas colocadas dentro del salón o dormitorio, la arena cinética suele dar menos guerra porque sus granos se adhieren entre sí y no levantan polvo, aunque resulta mucho más cara: llenar una cubeta mediana de 5 cm exige entre 3 y 4 kg de arena cinética."
+      ],
+      "bullets": [
+        "No mezcles arena de sílice normal con arena cinética: la mezcla pierde su efecto moldeable mágico.",
+        "En mesas de agua y arena combinadas, deja un trapo de microfibra colgado de la pata para secar manos antes de pasar al salón."
+      ]
+    },
+    {
+      "id": "como-vaciar-y-limpiar-cubeta",
+      "heading": "Cómo vaciar y renovar la arena sin atascar el fregadero",
+      "level": 2,
+      "paragraphs": [
+        "Cuando toque limpiar las cubetas, saca la arena seca con un recogedor pequeño hacia un cubo hermético y pasa un paño húmedo por el plástico antes de aclararlo. Nunca vuelques los restos de arena bajo el grifo de la cocina o la bañera, porque el sílice se deposita en el sifón formando un tapón pétreo."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Arena de Sílice Blanca Lavada Extrafina (Saco 15 kg o 25 kg)",
+      "badge": "Relleno ideal",
+      "bestFor": "Llenar mesas sensoriales con grano suave libre de polvo y arcillas",
+      "category": "Arena infantil certificada",
+      "dimensions": "Saco de 15 kg (~10 L)",
+      "material": "Sílice lavada y secada al horno (0,1–0,5 mm)",
+      "sandCapacity": "15 kg (suficiente para 1–2 llenados de mesa)",
+      "ageRange": "Todas las edades",
+      "priceRange": "9 € – 15 €",
+      "keySpecs": [
+        "Grano fino suave ideal para trasvases y trazado con dedos",
+        "Sin polvo en suspensión al verter desde embudos",
+        "Apta para uso en interior y exterior",
+        "Se guarda el sobrante en el propio saco sellado"
+      ],
+      "pros": [
+        "Con un solo saco tienes relleno y repuesto para meses",
+        "No mancha la ropa ni las manos"
+      ],
+      "cons": [
+        "Si se moja mucho en interior hay que dejarla secar antes de tapar la mesa"
+      ],
+      "analysis": "Un saco de 15 kg de arena de sílice extrafina es la medida exacta para una mesa sensorial: llenas la cubeta a 6–7 cm sin sobrecargar las patas y te sobran varios kilos de reserva para futuras reposiciones.",
+      "queryES": "arena silice blanca lavada extrafina 15 kg",
+      "queryUS": "washed fine play sand 25 lb bag"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos litros son 10 kg de arena de sílice?",
+      "answer": "Diez kilos de arena de sílice seca ocupan aproximadamente 6,5 litros de volumen."
+    },
+    {
+      "question": "¿Puedo poner agua en el lado de la arena de una mesa Step2?",
+      "answer": "Sí, las cubetas de plástico soportan agua y arena juntas, pero conviene no superar los 15 kg combinados y vaciar el exceso de agua por el tapón de drenaje al terminar."
+    },
+    {
+      "question": "¿Qué hago si mi mesa de madera tiene grietas en la tapa tras mojarse?",
+      "answer": "Lija suavemente la zona seca y aplica una capa de barniz o aceite al agua apto para juguetes (norma EN 71-3) para sellar la madera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-agua-arena-infantiles",
+    "mejores-mesas-sensoriales-montessori-madera",
+    "step2-cascading-cove-mesa-agua-arena",
+    "aquaplay-mountain-lake-1542-circuito-agua"
+  ]
+}

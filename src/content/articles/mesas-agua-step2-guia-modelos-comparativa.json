@@ -1,0 +1,262 @@
+{
+  "id": 266,
+  "slug": "mesas-agua-step2-guia-modelos-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "mesas-sensoriales-agua-arena",
+  "title": "Mesas de agua Step2: comparativa de toda la gama",
+  "metaDescription": "Comparamos las mesas acuáticas y de arena Step2 disponibles en Amazon: Rain Showers Splash Pond, Cascading Cove, Dino Dig y Tropical Rainforest.",
+  "primaryKeyword": "mesas de agua Step2 comparativa de modelos",
+  "secondaryKeywords": [
+    "step2 mesas agua catalogo",
+    "mejor mesa step2",
+    "opiniones mesas step2"
+  ],
+  "searchIntentSummary": "Intención comercial (brand): posicionar \"mesas de agua Step2 comparativa de modelos\" con análisis profundo de productos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Step2 Rain Showers Splash Pond",
+    "Step2 Cascading Cove",
+    "Step2 Dino Dig",
+    "Step2 Tropical Rainforest"
+  ],
+  "sandboxSpecBadge": {
+    "material": "Resina rotomoldeada doble pared",
+    "dimensions": "80×60 a 108×61 cm",
+    "sandKg": "Solo agua / Mixtas 20 kg",
+    "ageRange": "18 meses – 6 años"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "6 min",
+  "wordCount": 1280,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Step2 fabrica las mesas de agua y arena más robustas del mercado gracias a su plástico rotomoldeado de doble pared hecho en EE. UU. Si buscas una mesa mixta de agua y arena con tapa y sombrilla, la Step2 Cascading Cove es la ganadora; si prefieres juego acuático puro con efecto lluvia para varios niños, la Rain Showers Splash Pond es el icono de la marca.",
+  "comparisonTable": {
+    "caption": "Comparativa de las 4 mesas de agua Step2 más populares en Amazon",
+    "headers": [
+      "Modelo Step2",
+      "Tipo de juego",
+      "Medidas (cm)",
+      "Tapa / Sombrilla",
+      "Capacidad niños"
+    ],
+    "rows": [
+      [
+        "Rain Showers Splash Pond",
+        "Solo agua (cascada lluvia)",
+        "99 × 61 × 81",
+        "Sin tapa / Sin sombrilla",
+        "2 – 4 niños"
+      ],
+      [
+        "Cascading Cove",
+        "Mixta: Agua + Arena",
+        "108 × 61 × 58",
+        "Sí (tapa + sombrilla)",
+        "2 – 3 niños"
+      ],
+      [
+        "Dino Dig Sand & Water",
+        "Mixta: Agua + Arena (Dinos)",
+        "84 × 74 × 76",
+        "Sin tapa / Sin sombrilla",
+        "2 – 3 niños"
+      ],
+      [
+        "Tropical Rainforest",
+        "Solo agua (selva 2 niveles)",
+        "99 × 61 × 81",
+        "Sin tapa / Sin sombrilla",
+        "2 – 4 niños"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Step2 Rain Showers Splash Pond Water Table",
+      "badge": "Best-seller acuático",
+      "bestFor": "Niños de 18 meses a 5 años fascinados por cascadas, molinillos y lluvia",
+      "category": "Mesa de agua pura",
+      "dimensions": "99 × 61 × 81 cm",
+      "material": "Plástico rotomoldeado EverTough",
+      "sandCapacity": "Solo agua (~19 litros)",
+      "ageRange": "18 meses a 5 años",
+      "priceRange": "85 € – 120 €",
+      "keySpecs": [
+        "Bandeja superior elevada que crea una cortina de lluvia real al verter agua",
+        "Molinillos giratorios, rampas laterales y trampolín para figuras",
+        "Incluye 13 accesorios (cubo, palas, barquitos y patitos)",
+        "Tapón inferior de drenaje estanco para vaciado rápido"
+      ],
+      "pros": [
+        "Mantiene entretenidos a 3 o 4 niños alrededor sin pelearse",
+        "Plástico de doble pared prácticamente indestructible al sol y golpes",
+        "Al no llevar arena, ensucia muchísimo menos el patio o terraza"
+      ],
+      "cons": [
+        "No incluye tapa protectora ni tiene depósito para arena",
+        "La torre superior ocupa altura para guardarla montada"
+      ],
+      "analysis": "La Rain Showers Splash Pond es la mesa de agua más vendida de Step2 en todo el mundo por una razón muy simple: el efecto cascada hipnotiza a los niños. Cuando vierten un cazo de agua en la bandeja superior, cae en forma de lluvia fina activando molinos de colores y toboganes antes de volver al estanque inferior. Al centrarse únicamente en el agua, es comodísima para terrazas urbanas donde no quieres arena por el suelo.",
+      "queryES": "Step2 Rain Showers Splash Pond mesa agua",
+      "queryUS": "Step2 Rain Showers Splash Pond Water Table"
+    },
+    {
+      "name": "Step2 Cascading Cove Sand & Water Table",
+      "badge": "Mejor 2 en 1",
+      "bestFor": "Familias que quieren arena y agua juntas con tapa rígida y sombrilla",
+      "category": "Mesa mixta agua y arena",
+      "dimensions": "108 × 61 × 58 cm",
+      "material": "Resina rotomoldeada de doble pared",
+      "sandCapacity": "20 – 25 kg de arena + 11 L de agua",
+      "ageRange": "2 a 6 años",
+      "priceRange": "95 € – 135 €",
+      "keySpecs": [
+        "Dos compartimentos divididos por un puente moldeado con carreteras",
+        "Tapa rígida de una pieza con correas elásticas que sella toda la mesa",
+        "Incluye sombrilla amplia regulable y accesorios de barcos y puentes",
+        "Tapón de drenaje en el lado acuático"
+      ],
+      "pros": [
+        "Incluye tapa y sombrilla de serie (ahorra compras extra)",
+        "El puente central permite jugar con coches además de barcos",
+        "Muy estable gracias a sus patas anchas"
+      ],
+      "cons": [
+        "Más pesada y voluminosa que las mesas compactas de Smoby o Keter"
+      ],
+      "analysis": "Si quieres el clásico juego combinado de agua y arena con la calidad rotomoldeada de Step2, la Cascading Cove es la opción más completa del catálogo. Su tapa moldeada con gomas laterales protege la arena de la lluvia y los gatos por la noche, mientras que la sombrilla incluida da sombra real en patios descubiertos.",
+      "queryES": "Step2 Cascading Cove mesa agua arena",
+      "queryUS": "Step2 Cascading Cove Sand and Water Table"
+    },
+    {
+      "name": "Step2 Dino Dig Sand & Water Table",
+      "badge": "Temática dinosaurios",
+      "bestFor": "Pequeños fans de los dinosaurios y excavaciones fósiles",
+      "category": "Mesa mixta temática",
+      "dimensions": "84 × 74 × 76 cm",
+      "material": "Plástico rotomoldeado resistente UV",
+      "sandCapacity": "15 – 20 kg de arena + agua",
+      "ageRange": "2 a 6 años",
+      "priceRange": "90 € – 125 €",
+      "keySpecs": [
+        "Volcán central cuya tapa sirve para verter agua por las laderas",
+        "Zona de excavación de arena para enterrar los dinosaurios incluidos",
+        "Incluye 7 piezas (dinosaurios, pala-rastrillo y vaso)"
+      ],
+      "pros": [
+        "Formato casi cuadrado muy aprovechable en esquinas",
+        "Gran atractivo visual para juego simbólico prehistórico"
+      ],
+      "cons": [
+        "No incluye tapa exterior para cubrir toda la mesa"
+      ],
+      "analysis": "La Step2 Dino Dig transforma la mesa sensorial en un parque jurásico en miniatura. Combina una laguna de agua rodeada de rampas con una zona seca de arena bajo el volcán donde los niños entierran y desentierran esqueletos y figuras de dinosaurios.",
+      "queryES": "Step2 Dino Dig mesa agua arena dinosaurios",
+      "queryUS": "Step2 Dino Dig Sand and Water Table"
+    },
+    {
+      "name": "Step2 Tropical Rainforest Water Table",
+      "badge": "Selva interactiva",
+      "bestFor": "Juegos veraniegos de agua con varios niveles y cascadas laterales",
+      "category": "Mesa de agua pura",
+      "dimensions": "99 × 61 × 81 cm",
+      "material": "Plástico rotomoldeado EverTough",
+      "sandCapacity": "Solo agua (~15–19 litros)",
+      "ageRange": "18 meses a 5 años",
+      "priceRange": "85 € – 120 €",
+      "keySpecs": [
+        "Copa de árbol superior con efecto lluvia tropical",
+        "Laberinto de canaletas y ruedas hidráulicas laterales",
+        "Incluye figuras de rana, tucán y pez con trampolín"
+      ],
+      "pros": [
+        "Estética selvática en verde y azul muy integrada en el jardín",
+        "Misma durabilidad y tapón de vaciado que la Splash Pond"
+      ],
+      "cons": [
+        "Tampoco incluye tapa protectora"
+      ],
+      "analysis": "La Tropical Rainforest comparte la plataforma base y la altura de la Rain Showers Splash Pond, pero cambia los colores primarios por una temática de selva tropical con hojas grandes, tucán y rana saltarina. Es la alternativa ideal si prefieres tonos verdes más naturales en el jardín.",
+      "queryES": "Step2 Tropical Rainforest mesa agua",
+      "queryUS": "Step2 Tropical Rainforest Water Table"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-step2-dura-mas",
+      "heading": "El secreto de Step2: plástico rotomoldeado de doble pared",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista, una mesa Step2 puede parecer cara comparada con modelos genéricos de 40 €. La diferencia está en el proceso de fabricación por rotomoldeo: en lugar de láminas finas de plástico inyectado que se rajan al primer golpe o se vuelven quebradizas tras un verano al sol, Step2 crea piezas huecas de pared doble extremadamente gruesas.",
+        "Esto permite que un niño se apoye con todo su peso en el borde sin que las patas cedan, y que la mesa pase cinco o seis años en el jardín resistiendo heladas y radiación UV sin perder integridad."
+      ],
+      "callout": {
+        "label": "Montaje con destornillador",
+        "text": "Al montar las patas y torres de Step2, los tornillos autorroscantes entran directamente en el plástico virgen sin agujero previo; usar un atornillador eléctrico con punta Phillips facilita mucho dejarlas firmes."
+      }
+    },
+    {
+      "id": "solo-agua-vs-mixta",
+      "heading": "Elegir mesa solo de agua o mesa mixta de agua y arena",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la gama Step2 hay una división clara: mesas puramente acuáticas (Rain Showers Splash Pond, Tropical Rainforest) y mesas mixtas (Cascading Cove, Dino Dig).",
+        "Las mesas solo de agua son mucho más limpias para terrazas, se vacían en dos minutos quitando el tapón y permiten juegos espectaculares de cascadas en altura. Las mesas mixtas ofrecen mayor variedad sensorial durante todo el año, pero requieren vigilar que no echen arena dentro de los molinillos o en el tapón de drenaje."
+      ],
+      "bullets": [
+        "¿Tienes ya un arenero grande en el jardín? Compra una Step2 solo de agua (Splash Pond).",
+        "¿Es tu único juguete sensorial en el patio? Elige la Step2 Cascading Cove con tapa y sombrilla."
+      ]
+    },
+    {
+      "id": "proteccion-sin-tapa",
+      "heading": "Cómo cubrir las mesas Step2 que no traen tapa de serie",
+      "level": 2,
+      "paragraphs": [
+        "Excepto la Cascading Cove, la mayoría de mesas acuáticas Step2 vienen abiertas. Si quieres dejarla montada con agua limpia de un día para otro, puedes cubrir la parte superior con una funda elástica impermeable de barbacoa o mobiliario exterior de unos 100×65 cm para que no caigan hojas ni mosquitos."
+      ]
+    },
+    {
+      "id": "edad-optima-y-estatura",
+      "heading": "Altura útil y hasta qué edad la aprovechan",
+      "level": 2,
+      "paragraphs": [
+        "Todas estas mesas sitúan la altura de la cubeta principal entre 50 y 58 cm desde el suelo, lo que resulta cómodo para niños desde que caminan con soltura (18 meses) hasta los 5 o 6 años."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué mesa Step2 comprar según tu caso",
+    "paragraphs": [
+      "Si buscas la mejor mesa de agua pura para refrescarse en verano con efecto lluvia y cero suciedad de arena, la Step2 Rain Showers Splash Pond (o su hermana verde Tropical Rainforest) es un éxito garantizado con hermanos y amigos.",
+      "Si prefieres una estación todo-en-uno con agua, arena, puentes para coches, tapa protectora y sombrilla incluida, la Step2 Cascading Cove es la inversión más completa de toda la marca."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede poner arena en la Rain Showers Splash Pond?",
+      "answer": "No es recomendable, porque la arena atasca las ranuras finas de la bandeja de lluvia superior y el tapón de drenaje; para usar arena es mejor elegir la Cascading Cove o la Dino Dig."
+    },
+    {
+      "question": "¿Pierde agua el tapón inferior de Step2?",
+      "answer": "El tapón de goma encaja a presión con estanqueidad. Si tras varios años notas un goteo leve, basta con limpiar bien la arena acumulada en la junta antes de cerrarlo."
+    },
+    {
+      "question": "¿Cuánto tarda en montarse una mesa Step2?",
+      "answer": "Entre 20 y 30 minutos con ayuda de un destornillador eléctrico para fijar las patas y los accesorios de la torre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-agua-arena-infantiles",
+    "mejores-mesas-sensoriales-montessori-madera",
+    "step2-cascading-cove-mesa-agua-arena",
+    "aquaplay-mountain-lake-1542-circuito-agua"
+  ]
+}

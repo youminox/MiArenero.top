@@ -1,0 +1,268 @@
+{
+  "id": 227,
+  "slug": "mesas-sensoriales-bebes-1-a-3-anos",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "mesas-sensoriales-agua-arena",
+  "title": "Mejores mesas sensoriales para bebés (1 a 3 años)",
+  "metaDescription": "Selección de mesas bajas, estables y con cantos redondeados pensadas para los primeros juegos de trasvase de agua, espuma y arena desde 12 meses.",
+  "primaryKeyword": "mesas sensoriales para bebés de 1 a 3 años",
+  "secondaryKeywords": [
+    "mesa agua bebe 1 ano",
+    "mesa sensorial 18 meses",
+    "mesa actividades baja montessori"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): posicionar \"mesas sensoriales para bebés de 1 a 3 años\" con análisis profundo de productos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Smoby Mesa Agua y Arena",
+    "Step2 Rain Showers Splash Pond",
+    "Costway Mesa Sensorial",
+    "Little Tikes Easy Store"
+  ],
+  "sandboxSpecBadge": {
+    "material": "Plástico anti-UV / Madera FSC",
+    "dimensions": "60×60 a 81×61 cm (altura 42–50 cm)",
+    "sandKg": "5 – 15 kg o agua",
+    "ageRange": "12 meses – 3 años"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "7 min",
+  "wordCount": 1141,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mejor mesa sensorial para bebés de 1 a 3 años es la Smoby Mesa de Agua y Arena por su altura baja accesible desde los 18 meses, sus dos cubetas extraíbles y su tapa protectora que la convierte en mesa de dibujo. Si buscas una opción de interior en madera estilo Montessori, la Costway Mesa Sensorial con taburetes es la más versátil, mientras que la Step2 Rain Showers lidera para jugar solo con agua en verano.",
+  "comparisonTable": {
+    "caption": "Comparativa de mesas sensoriales recomendadas para 1 a 3 años",
+    "headers": [
+      "Modelo",
+      "Medidas (cm)",
+      "Material",
+      "Uso principal",
+      "Edad / Altura cómoda"
+    ],
+    "rows": [
+      [
+        "Smoby Mesa Agua y Arena",
+        "69 × 69 × 46",
+        "Plástico anti-UV",
+        "Agua + arena + tapa dibujo",
+        "18+ meses (baja y estable)"
+      ],
+      [
+        "Step2 Rain Showers Splash Pond",
+        "81 × 61 × 99",
+        "Resina EverTough",
+        "Solo agua (efecto lluvia)",
+        "18+ meses (bandeja a 44 cm)"
+      ],
+      [
+        "Costway Mesa Sensorial Madera",
+        "76 × 53 × 50",
+        "Madera de pino / MDF",
+        "Interior (arena cinética, arroz)",
+        "12–36 meses (con taburetes)"
+      ],
+      [
+        "Little Tikes Easy Store",
+        "74 × 74 × 46",
+        "Plástico rotomoldeado",
+        "Arena / agua / sombrilla",
+        "18+ meses (patas plegables)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Smoby Mesa de Agua y Arena con Tapa",
+      "badge": "Más equilibrada 1–3 años",
+      "bestFor": "Terrazas, balcones y primeros juegos de trasvase desde 18 meses",
+      "category": "Mesa sensorial exterior",
+      "dimensions": "69 × 69 × 46 cm",
+      "material": "Polipropileno tratado anti-UV fabricado en Francia",
+      "sandCapacity": "2 cubetas de ~8 litros cada una",
+      "ageRange": "18 meses a 4 años",
+      "priceRange": "55 € – 75 €",
+      "keySpecs": [
+        "Altura muy baja de 46 cm ideal para bebés que empiezan a caminar",
+        "Dos depósitos independientes extraíbles para separar agua y arena",
+        "Incluye tapa rígida de dos piezas para proteger o dibujar encima",
+        "Orificio central compatible con sombrilla infantil estándar"
+      ],
+      "pros": [
+        "Tamaño cuadrado compacto de 69×69 cm apto para cualquier balcón",
+        "Las dos cubetas se sacan en un segundo para lavar en el fregadero",
+        "Cantos suaves sin rebabas y montaje en cinco minutos"
+      ],
+      "cons": [
+        "La tapa no es hermética bajo lluvias torrenciales continuas",
+        "No incluye sombrilla en el paquete básico"
+      ],
+      "analysis": "La mesa de Smoby está diseñada pensando exactamente en la estatura y motricidad de un niño de entre 18 meses y 3 años. Con apenas 46 cm de altura hasta el borde superior, un bebé que acaba de consolidar la marcha alcanza el fondo de las cubetas sin ponerse de puntillas ni perder el equilibrio. Su gran ventaja frente a mesas puramente acuáticas es que divide la superficie en dos bandejas independientes extraíbles: puedes llenar una con agua tibia o espuma y la otra con arena de sílice, pasta o bolas sensoriales. Al terminar, las tapas encajan encima dejando una mesa plana para pintar con ceras. Su plástico tratado anti-UV aguanta muy bien el sol en terrazas y ocupa poquísimo espacio.",
+      "queryES": "Smoby mesa agua y arena infantil",
+      "queryUS": "Smoby sand and water table"
+    },
+    {
+      "name": "Step2 Rain Showers Splash Pond Water Table",
+      "badge": "Estrella en verano",
+      "bestFor": "Juego acuático en jardín o patio desde los 18 meses",
+      "category": "Mesa de agua doble nivel",
+      "dimensions": "81 × 61 × 99 cm",
+      "material": "Resina rotomoldeada EverTough",
+      "sandCapacity": "18 litros de agua (solo agua)",
+      "ageRange": "18 meses a 5 años",
+      "priceRange": "85 € – 120 €",
+      "keySpecs": [
+        "Bandeja inferior a 44 cm de altura accesible para bebés",
+        "Torre superior que produce cortina de lluvia al echar agua",
+        "Incluye 13 accesorios grandes fáciles de agarrar (cubos, patito, rana)"
+      ],
+      "pros": [
+        "Efecto lluvia fascinante que estimula la atención visual y táctil",
+        "Resina ultrapesada que no vuelca aunque el bebé se apoye en el borde",
+        "Tapón de desagüe inferior estanco"
+      ],
+      "cons": [
+        "No es apta para arena ni barro (solo agua o juguetes flotantes)",
+        "La altura total con torre es de 99 cm aunque la cubeta sea baja"
+      ],
+      "analysis": "Si buscas una mesa para refrescar a un bebé de 18 a 36 meses en verano sin riesgos de piscina, la Step2 Rain Showers es la más sólida del mercado. Aunque su torre superior alcanza casi un metro, la cubeta principal donde meten las manos está a unos cómodos 44 cm del suelo. Lo que la hace especial en esta edad es que el bebé puede usar las piezas grandes de la parte baja (como el pato de goma o las rampas) mientras un hermano mayor o un adulto echa agua arriba para activar la lluvia y los molinillos. Su base ancha de resina EverTough no cede aunque el niño se apoye con todo su peso para levantarse.",
+      "queryES": "Step2 Rain Showers Splash Pond mesa agua",
+      "queryUS": "Step2 Rain Showers Splash Pond Water Table"
+    },
+    {
+      "name": "Costway Mesa Sensorial de Madera Infantil con Cubetas",
+      "badge": "Mejor Montessori interior",
+      "bestFor": "Dormitorios, salones y terrazas cubiertas con arena cinética o arroz",
+      "category": "Mesa sensorial de madera",
+      "dimensions": "76 × 53 × 50 cm",
+      "material": "Madera de pino maciza + 2 bandejas plásticas",
+      "sandCapacity": "2 cubetas plegables/extraíbles",
+      "ageRange": "12 meses a 4 años",
+      "priceRange": "75 € – 110 €",
+      "keySpecs": [
+        "Dos tapas reversibles (tablero blanco y pizarra de tizas)",
+        "Incluye dos cubetas interiores ocultas bajo la tapa",
+        "Rollo de papel integrado en el lateral en varias versiones",
+        "Esquinas redondeadas con barniz no tóxico"
+      ],
+      "pros": [
+        "Sirve todo el año dentro de casa con arena cinética, legumbres o agua",
+        "Estética cálida estilo Montessori que combina con el salón",
+        "Crece con el niño como mesa de dibujo y manualidades"
+      ],
+      "cons": [
+        "No debe dejarse a la lluvia en exterior sin cubrir",
+        "Las cubetas son menos profundas que una mesa de agua de jardín"
+      ],
+      "analysis": "Para bebés de 12 a 36 meses en pisos sin terraza o durante los meses de frío, una mesa sensorial de madera como la de Costway supera a cualquier modelo plástico de jardín. Bajo las dos tapas —que sirven como pizarra y mesa normal— esconde dos recipientes extraíbles perfectos para preparar bandejas sensoriales secas (arroz teñido, avena, pasta grande, pompones) o arena cinética a partir de los 3 años. Su altura de 50 cm permite usarla de pie desde los 15 meses o sentado en un taburete bajo desde los 18 meses, multiplicando su uso diario mucho más allá del verano.",
+      "queryES": "Costway mesa sensorial madera infantil cubetas",
+      "queryUS": "Costway kids sensory table wooden bins"
+    },
+    {
+      "name": "Little Tikes Easy Store Water & Sand Table",
+      "badge": "Más fácil de guardar",
+      "bestFor": "Patios donde se necesita plegar la mesa tras el verano",
+      "category": "Mesa arena y agua plegable",
+      "dimensions": "74 × 74 × 46 cm",
+      "material": "Plástico rotomoldeado",
+      "sandCapacity": "Hasta 22 kg de arena o agua",
+      "ageRange": "18 meses a 4 años",
+      "priceRange": "70 € – 95 €",
+      "keySpecs": [
+        "Patas desmontables/plegables para guardar en poco espacio",
+        "Cubeta dividida con puentes, compuertas y accesorios incluidos",
+        "Tapón de drenaje para vaciado rápido"
+      ],
+      "pros": [
+        "Altura baja de 46 cm muy estable para niños que empiezan a andar",
+        "Fácil de almacenar en plano bajo una cama o en el trastero"
+      ],
+      "cons": [
+        "No incluye tapa rígida superior en todas las ediciones"
+      ],
+      "analysis": "La Easy Store de Little Tikes combina la robustez del plástico rotomoldeado con un diseño de patas pensado para desmontarse sin herramientas al acabar el verano. Su altura contenida y la división interna en canales permiten que niños de 18 a 36 meses experimenten con barcos y arena húmeda de forma segura.",
+      "queryES": "Little Tikes Easy Store mesa agua arena",
+      "queryUS": "Little Tikes Easy Store water sand table"
+    }
+  ],
+  "sections": [
+    {
+      "id": "altura-y-estabilidad-1-a-3-anos",
+      "heading": "Altura ideal y estabilidad antivuelco para bebés que empiezan a andar",
+      "level": 2,
+      "paragraphs": [
+        "Entre los 12 y los 24 meses los bebés aún usan los muebles como apoyo para ponerse de pie o mantener el equilibrio. Una mesa demasiado alta (más de 55 cm) les obliga a colgarse del borde y puede volcarse hacia ellos si las patas son estrechas.",
+        "Busca siempre mesas con una altura de cubeta situada entre 42 y 48 cm y patas inclinadas hacia fuera formando una base más ancha que el tablero."
+      ]
+    },
+    {
+      "id": "materiales-seguros-sin-piezas-pequenas",
+      "heading": "Seguridad alimentaria: evitar piezas pequeñas y plásticos quebradizos",
+      "level": 2,
+      "paragraphs": [
+        "A los 15 o 18 meses todo pasa por la fase oral. Si llenas una mesa sensorial con arena de sílice antes de los 2 años, es imprescindible supervisar de cerca para que no la coman. Para juego autónomo más tranquilo entre 12 y 20 meses, empieza con agua tibia, vasos apilables de silicona, esponjas grandes o pelotas sensoriales que no quepan en la boca.",
+        "Retira temporalmente cualquier accesorio pequeño de los kits (como figuras diminutas o tapones sueltos) hasta que el niño supere la etapa de llevarse objetos a la boca."
+      ],
+      "callout": {
+        "label": "Seguridad con el agua",
+        "text": "Aunque una mesa de agua solo tenga 10 o 12 cm de profundidad, un bebé pequeño nunca debe quedarse sin supervisión adulta directa junto a recipientes con agua."
+      }
+    },
+    {
+      "id": "que-poner-en-bandeja-segun-meses",
+      "heading": "Ideas de relleno sensorial según la edad (12, 24 y 36 meses)",
+      "level": 2,
+      "paragraphs": [
+        "La ventaja de una mesa con cubetas extraíbles es que evoluciona cada seis meses cambiando únicamente el contenido:",
+        "De 12 a 18 meses: agua tibia con coladores grandes, cucharas de madera y esponjas de colores. De 18 a 24 meses: espuma de jabón apto para bebés o arena de sílice húmeda bajo vigilancia. De 24 a 36 meses: trasvases con embudos, molinos de agua, pasta seca teñida o arena cinética en interior."
+      ]
+    },
+    {
+      "id": "interior-vs-exterior",
+      "heading": "Plástico para terraza o madera Montessori para el salón",
+      "level": 2,
+      "paragraphs": [
+        "Si la mesa va a vivir en el jardín o en una terraza descubierta, elige polipropileno anti-UV (Smoby) o resina rotomoldeada (Step2, Little Tikes): no se hinchan con el agua y se limpian con manguera.",
+        "Si prefieres integrarla en el salón o habitación infantil para usar todo el año con materiales secos, una mesa de madera con cubetas ocultas como la Costway o la Flisat cumple además como escritorio de dibujo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con la primera mesa sensorial de tu bebé",
+    "paragraphs": [
+      "Para un uso mixto en terraza o balcón entre los 18 meses y los 3 años, la Smoby Mesa de Agua y Arena es la compra más práctica por su altura baja de 46 cm, sus dos cubetas independientes y la tapa superior incluida.",
+      "Si el objetivo principal es refrescarse en el jardín durante los meses de calor, la Step2 Rain Showers Splash Pond ofrece mucha más acción acuática y una estabilidad sobresaliente cuando el niño se apoya en el borde.",
+      "Por último, si vives en un piso sin exterior amplio y buscas un mueble evolutivo para todo el año, la Costway de madera con cubetas y pizarras se amortiza durante años como mesa sensorial y de manualidades."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿A partir de qué mes puede usar un bebé una mesa sensorial?",
+      "answer": "En cuanto se mantiene de pie con soltura apoyado en un mueble, normalmente entre los 12 y los 15 meses, siempre con cubetas bajas (42–46 cm) y bajo supervisión adulta."
+    },
+    {
+      "question": "¿Se puede usar arena cinética en bebés de 18 meses?",
+      "answer": "Los fabricantes recomiendan la arena cinética a partir de los 3 años porque no es comestible. Para menores de 2 años es más seguro usar agua, avena cocida, yogur o juguetes grandes de silicona."
+    },
+    {
+      "question": "¿Cuánta arena necesita una mesa sensorial pequeña de dos cubetas?",
+      "answer": "Con un único saco de 20 o 25 kg de arena de sílice lavada tendrás suficiente para llenar una cubeta y guardar arena de sobra para todo el año."
+    },
+    {
+      "question": "¿Cómo evito que mojen todo el suelo si la uso dentro de casa?",
+      "answer": "Coloca debajo una alfombrilla impermeable de trona o una toalla grande de playa y llena las cubetas con apenas 3 o 4 cm de agua."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-agua-arena-infantiles",
+    "mejores-mesas-sensoriales-montessori-madera",
+    "step2-cascading-cove-mesa-agua-arena",
+    "aquaplay-mountain-lake-1542-circuito-agua"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": 64,
+  "slug": "como-construir-arenero-madera-casero-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "areneros-madera-jardin",
+  "title": "Cómo construir un arenero de madera casero seguro",
+  "metaDescription": "Planos sencillos, lista de tablas cepilladas sin astillas, tornillería inoxidable oculta y escuadras para fabricar un arenero infantil duradero en un fin de semana.",
+  "primaryKeyword": "cómo hacer un arenero de madera casero",
+  "secondaryKeywords": [
+    "arenero madera diy paso a paso",
+    "planos arenero infantil casero",
+    "madera segura construir arenero"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"cómo hacer un arenero de madera casero\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "6 min",
+  "wordCount": 1242,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para construir un arenero de madera casero seguro de 120×120 cm necesitas cuatro tablas cepilladas de pino o cedro de 20–28 mm de grosor, tornillos de acero inoxidable A2 avellanados, cuatro postes esquineros interiores, malla geotextil permeable en la base y un protector lasur al agua certificado EN 71-3. Se monta en una tarde y resiste años a la intemperie.",
+  "sections": [
+    {
+      "id": "elegir-madera-segura",
+      "heading": "Qué madera comprar (y cuáles evitar) para uso infantil",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al fabricar un arenero DIY es reutilizar palets industriales o comprar vigas de obra sin cepillar. Muchos palets antiguos o maderas tratadas con productos industriales (como el antiguo CCA con arsénico y cromo) liberan sustancias que los niños absorben al tocar la madera húmeda o llevarse las manos a la boca.",
+        "Acude a un almacén de bricolaje o aserradero y pide madera cepillada a cuatro caras de pino nórdico, abeto o cedro con sello FSC. Si optas por pino tratado en autoclave de clase de uso 3 o 4, verifica en la ficha técnica que esté libre de cromo y arsénico (tratamiento ecológico con sales de cobre). El grosor mínimo recomendable para las paredes es de 22 a 28 mm."
+      ],
+      "bullets": [
+        "Evita maderas con nudos grandes sueltos o grietas profundas que puedan atrapar dedos.",
+        "Lija todas las caras y mata todos los cantos con lija de grano 120 antes de atornillar.",
+        "Descarta tableros aglomerados o MDF aunque sean hidrófugos: se hinchan en contacto con la arena húmeda."
+      ]
+    },
+    {
+      "id": "lista-materiales-120x120",
+      "heading": "Lista de cortes y materiales para un arenero de 120×120 cm",
+      "level": 2,
+      "paragraphs": [
+        "Este diseño sin fondo de 120×120 cm y 24 cm de altura incluye un borde superior ancho que sirve de asiento perimetral en los cuatro lados. Es muy estable, no requiere cortes en ángulo complicados y se rellena con unos 200 kg de arena."
+      ],
+      "table": {
+        "caption": "Despiece de madera y herrajes para un arenero casero de 120×120 cm",
+        "headers": [
+          "Elemento",
+          "Medidas (cm)",
+          "Cantidad",
+          "Función"
+        ],
+        "rows": [
+          [
+            "Tablas laterales (pared)",
+            "120 × 24 × 2,5",
+            "4 unidades",
+            "Forman el cajón cuadrado exterior"
+          ],
+          [
+            "Postes esquineros interiores",
+            "7 × 7 × 24",
+            "4 unidades",
+            "Refuerzan las 4 esquinas por dentro"
+          ],
+          [
+            "Tablas de asiento superior",
+            "120 × 14 × 2,2",
+            "4 unidades",
+            "Borde ancho para sentarse alrededor"
+          ],
+          [
+            "Tornillos inox A2 (5×60 mm)",
+            "Cabeza avellanada",
+            "40 unidades",
+            "Unión resistente a la humedad sin óxido"
+          ],
+          [
+            "Malla geotextil permeable",
+            "150 × 150",
+            "1 lámina",
+            "Drena lluvia y bloquea malas hierbas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparar-terreno-drenaje",
+      "heading": "Preparación del suelo, drenaje y malla geotextil",
+      "level": 2,
+      "paragraphs": [
+        "Elige una zona del jardín relativamente llana donde el agua de lluvia no forme charcos. Si vas a colocarlo sobre césped, corta la hierba bien al ras y retira piedras o raíces gruesas con un rastrillo para que el marco asiente de forma uniforme.",
+        "Extiende la malla geotextil sobre el suelo dejando que sobresalga unos 15 cm por cada lado. No utilices plásticos impermeables ni bolsas de basura negras en el fondo: si el agua no puede filtrarse hacia la tierra, el arenero se convertirá en una piscina de barro en la primera tormenta."
+      ],
+      "callout": {
+        "label": "Truco de montaje limpio",
+        "text": "Grapa el sobrante de la malla geotextil a la cara interior de las tablas inferiores del marco antes de echar la arena. Así evitarás que la tela se arrugue o asome por los bordes cuando los niños caven hondo."
+      }
+    },
+    {
+      "id": "montaje-paso-a-paso",
+      "heading": "Montaje paso a paso y seguridad en la tornillería",
+      "level": 2,
+      "paragraphs": [
+        "Con todas las piezas cortadas y lijadas, el ensamblaje lleva menos de dos horas. Realiza siempre agujeros guía con una broca de 3,5 mm antes de meter los tornillos para evitar que la madera se raje cerca de los extremos, y utiliza un avellanador para que todas las cabezas queden 1 mm hundidas por debajo de la superficie.",
+        "Primero une las cuatro tablas laterales formando un cuadrado y atorníllalas desde el exterior hacia los cuatro postes esquineros interiores (dos o tres tornillos por cara). Comprueba que las diagonales midan exactamente lo mismo para asegurar ángulos de 90 grados. Después, apoya las cuatro tablas horizontales de asiento sobre el borde superior y fíjalas verticalmente sobre las paredes y los postes."
+      ]
+    },
+    {
+      "id": "acabado-y-cubierta",
+      "heading": "Acabado protector EN 71-3 y tapa antigatos",
+      "level": 2,
+      "paragraphs": [
+        "Aplica dos manos de lasur al agua con certificación EN 71-3 (seguridad para juguetes infantiles), insistiendo en los cantos inferiores que tocarán la hierba húmeda. Deja secar 24 horas completas antes de verter la arena.",
+        "Por último, no dejes el arenero abierto. Puedes confeccionar una cubierta sencilla con lona de PVC impermeable y ojales elásticos, o añadir dos tapas de madera ligera con bisagras de acero inoxidable. Mantenerlo tapado por la noche es la única garantía de conservar la arena limpia y libre de mascotas."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Malla Geotextil Permeable Antihierbas 100 g/m² (2×10 m)",
+      "badge": "Esencial para la base",
+      "bestFor": "Evitar que la arena se mezcle con la tierra y permitir el drenaje",
+      "category": "Accesorio de instalación",
+      "dimensions": "Rollo 2 × 10 m (recortable a medida)",
+      "material": "Polipropileno tejido permeable",
+      "sandCapacity": "N/A",
+      "ageRange": "N/A",
+      "priceRange": "15 € – 24 €",
+      "keySpecs": [
+        "Deja pasar el agua de lluvia sin encharcar la arena",
+        "Bloquea raíces y malas hierbas desde el subsuelo",
+        "Resistente al desgarro frente a palas de plástico",
+        "Fácil de cortar con tijeras y fijar con grapadora"
+      ],
+      "pros": [
+        "Solución definitiva mucho más duradera que las telas finas de fábrica",
+        "El rollo sobrante sirve para jardineras o caminos de grava"
+      ],
+      "cons": [
+        "Tendrás que recortarla a la medida exacta de tu marco"
+      ],
+      "analysis": "La malla geotextil es el componente más olvidado en los areneros caseros y el que más problemas evita a medio plazo. Colocar una lámina de 100 g/m² bajo el marco de madera garantiza que los niños nunca saquen tierra oscura ni gusanos al cavar en las esquinas, mientras permite que cualquier chaparrón drene hacia el césped en cuestión de minutos.",
+      "queryES": "malla geotextil antihierbas jardin permeable",
+      "queryUS": "landscape fabric heavy duty weed barrier"
+    },
+    {
+      "name": "Lasur Protector Madera al Agua Certificado EN 71-3 (750 ml)",
+      "badge": "Acabado seguro",
+      "bestFor": "Proteger la madera exterior contra lluvia y sol sin tóxicos",
+      "category": "Tratamiento de madera",
+      "dimensions": "Bote de 750 ml (rinde ~8–10 m²)",
+      "material": "Lasur acrílico al agua a poro abierto",
+      "sandCapacity": "N/A",
+      "ageRange": "Apto para juguetes infantiles",
+      "priceRange": "16 € – 25 €",
+      "keySpecs": [
+        "Norma EN 71-3 libre de metales pesados y disolventes agresivos",
+        "Filtro UV que frena el agrisamiento y agrietado de la madera",
+        "No crea película que se descascarille con el tiempo",
+        "Secado rápido al tacto en 1–2 horas"
+      ],
+      "pros": [
+        "Seguro incluso si un bebé muerde o lame el borde del arenero",
+        "Fácil de reaplicar cada primavera sin necesidad de lijar a fondo"
+      ],
+      "cons": [
+        "Requiere aplicar dos manos respetando el tiempo de secado antes de estrenar"
+      ],
+      "analysis": "Un arenero casero sin protección en la madera exterior empieza a agrietarse tras el primer verano de sol directo. Frente a los barnices sintéticos tradicionales —que se cuartean y sueltan escamas—, un lasur al agua a poro abierto con certificación EN 71-3 penetra en la fibra del pino o el cedro, repele la humedad y resulta totalmente inocuo para los niños.",
+      "queryES": "lasur madera exterior al agua EN 71-3 juguetes",
+      "queryUS": "water based wood stain child safe EN71-3"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto cuesta construir un arenero de madera casero de 120×120 cm?",
+      "answer": "Comprando madera de pino cepillada, tornillería inoxidable, lasur EN 71-3 y malla geotextil, el gasto en materiales ronda los 65 a 95 €, a los que hay que sumar unos 70–90 € en 8 sacos de arena de sílice lavada."
+    },
+    {
+      "question": "¿Es mejor poner suelo de madera o dejarlo abierto sobre malla?",
+      "answer": "Dejarlo sin fondo sobre malla geotextil es mucho mejor sobre césped o tierra, porque evita pudriciones por agua estancada. Solo debes añadir suelo de madera con ranuras de drenaje si vas a instalarlo sobre cemento o terraza."
+    },
+    {
+      "question": "¿Qué tornillos debo usar para que no se oxiden con la arena húmeda?",
+      "answer": "Usa siempre tornillos de acero inoxidable A2 o A4 para exterior. Los tornillos cincados dorados normales terminan oxidándose con la humedad y manchan la madera alrededor de la cabeza."
+    },
+    {
+      "question": "¿Cómo hacer una tapa barata para un arenero casero?",
+      "answer": "La opción más económica y ligera es una lona impermeable a medida con cordón elástico perimetral o ganchos en las esquinas, colocando un cubo boca abajo en el centro de la arena antes de taparlo para que el agua de lluvia resbale hacia fuera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-areneros-infantiles-madera-jardin",
+    "mejores-areneros-madera-con-techo-tapa",
+    "outsunny-arenero-madera-techo-ajustable-118x118",
+    "kidkraft-arenero-barco-pirata-madera-00128"
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "id": 250,
+  "slug": "areneros-madera-pequenos-patio-terraza",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "areneros-madera-jardin",
+  "title": "Areneros de madera pequeños (90×90 y 100×100 cm)",
+  "metaDescription": "Selección de areneros compactos de madera para patios urbanos y terrazas medianas: poco peso en kg/m², fácil llenado con 4–6 sacos y tapa ajustada.",
+  "primaryKeyword": "areneros de madera pequeños para patio o terraza",
+  "secondaryKeywords": [
+    "arenero madera 90x90",
+    "arenero pequeno patio madera",
+    "arenero madera compacto"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): posicionar \"areneros de madera pequeños para patio o terraza\" con análisis profundo de productos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Plum Traditional Sandpit 90x90",
+    "Plum Store-It 102x96",
+    "EXIT Aksent 94x77",
+    "Outsunny Compacto 106x106"
+  ],
+  "sandboxSpecBadge": {
+    "material": "Madera FSC tratada (abeto / cedro)",
+    "dimensions": "90×90 a 106×106 cm",
+    "sandKg": "100 – 150 kg (4 a 6 sacos de 25 kg)",
+    "ageRange": "1,5 – 6 años"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "7 min",
+  "wordCount": 1182,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un arenero de madera pequeño (90×90 a 106×106 cm) es la solución perfecta para patios urbanos y terrazas medianas porque ocupa menos de 1,1 m², se llena con solo 4 a 6 sacos de arena (100–150 kg) y mantiene un peso contenido. Modelos como el Plum Traditional 90×90, el EXIT Aksent 94×77 o el Outsunny 106×106 ofrecen madera natural sin invadir el espacio.",
+  "comparisonTable": {
+    "caption": "Mejores areneros de madera pequeños (hasta 106 cm) para patio y terraza",
+    "headers": [
+      "Modelo",
+      "Medidas (cm)",
+      "Arena necesaria",
+      "Tapa o cubierta",
+      "Carga aprox. en terraza"
+    ],
+    "rows": [
+      [
+        "Plum Traditional 90×90",
+        "90 × 90 × 12",
+        "75 – 100 kg (3–4 sacos)",
+        "Sí (funda protectora)",
+        "~125 kg/m²"
+      ],
+      [
+        "EXIT Aksent 94×77",
+        "94 × 77 × 19",
+        "100 – 125 kg (4–5 sacos)",
+        "No (funda aparte)",
+        "~175 kg/m²"
+      ],
+      [
+        "Plum Store-It 102×96",
+        "102 × 96 × 20",
+        "100 – 125 kg (4–5 sacos)",
+        "Sí (tapa de madera)",
+        "~150 kg/m²"
+      ],
+      [
+        "Outsunny Compacto 106×106",
+        "106 × 106 × 20",
+        "125 – 150 kg (5–6 sacos)",
+        "Sí (bancos abatibles)",
+        "~150 kg/m²"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Plum Traditional Wooden Sandpit 90×90 cm (Madera FSC con Funda)",
+      "badge": "El más compacto",
+      "bestFor": "Terrazas muy pequeñas y bebés de 18 meses a 4 años con presupuesto ajustado",
+      "category": "Arenero cuadrado 90×90 cm",
+      "dimensions": "90 × 90 × 12 cm",
+      "material": "Madera de abeto certificada FSC",
+      "sandCapacity": "75 – 100 kg (3–4 sacos de 25 kg)",
+      "ageRange": "1,5 a 4 años",
+      "priceRange": "45 € – 65 €",
+      "keySpecs": [
+        "Tamaño mínimo de 90×90 cm que cabe en casi cualquier patio",
+        "Incluye malla base anti-hierbas y funda protectora superior",
+        "Borde plano estrecho con esquinas redondeadas",
+        "Se llena por completo con solo 3 o 4 sacos de arena"
+      ],
+      "pros": [
+        "Muy barato tanto el arenero como el gasto en arena",
+        "Poco peso total sobre forjados de terraza (unos 110 kg lleno)"
+      ],
+      "cons": [
+        "Altura baja de 12 cm: capa fina pensada para niños pequeños, no para túneles profundos"
+      ],
+      "analysis": "El Plum Traditional 90×90 es el equivalente en madera a una concha de plástico: ocupa un rincón mínimo, cuesta poco más de 50 euros y se llena con cuatro sacos de 25 kg. Es la puerta de entrada ideal para niños de 18 meses a 4 años en pisos con patio.",
+      "queryES": "Plum arenero madera 90x90 cm cubierta",
+      "queryUS": "Plum wooden sandpit 90x90 cover"
+    },
+    {
+      "name": "EXIT Aksent Arenero de Madera de Cedro 94×77 cm",
+      "badge": "Mejor madera (cedro)",
+      "bestFor": "Terrazas de diseño que buscan madera de cedro gris sin astillas",
+      "category": "Arenero compacto de cedro",
+      "dimensions": "94 × 77 × 19 cm",
+      "material": "Madera de cedro FSC 100%",
+      "sandCapacity": "100 – 125 kg (4–5 sacos)",
+      "ageRange": "2 a 5 años",
+      "priceRange": "65 € – 85 €",
+      "keySpecs": [
+        "Cedro natural resistente a la humedad sin químicos agresivos",
+        "Acabado nórdico gris antracita y madera vista",
+        "Altura de 19 cm para una capa de arena más generosa",
+        "Incluye tela geotextil base"
+      ],
+      "pros": [
+        "Tacto muy suave libre de astillas y resina",
+        "Formato rectangular estrecho (77 cm) ideal para balcones largos"
+      ],
+      "cons": [
+        "No incluye tapa de serie (conviene añadir lona ajustada)"
+      ],
+      "analysis": "Su ancho de solo 77 cm permite pegarlo a una barandilla o muro en balcones alargados donde un cuadrado de 100×100 cm cortaría el paso. La calidad del cedro FSC de EXIT supera claramente al abeto económico.",
+      "queryES": "EXIT Aksent arenero madera 94x77",
+      "queryUS": "EXIT Aksent small cedar sandbox 94x77"
+    },
+    {
+      "name": "Plum Store-It Wooden Sandpit 102×96 cm (Con Tapa de Madera y Caja Juguetes)",
+      "badge": "Más ordenado",
+      "bestFor": "Patios urbanos donde quieres guardar los cubos y palas fuera de la vista",
+      "category": "Arenero compacto con almacenaje",
+      "dimensions": "102 × 96 × 20 cm",
+      "material": "Madera FSC tratada",
+      "sandCapacity": "100 – 125 kg",
+      "ageRange": "2 a 6 años",
+      "priceRange": "85 € – 115 €",
+      "keySpecs": [
+        "Tapa rígida de madera en dos piezas",
+        "Compartimento lateral integrado para guardar cubos y moldes",
+        "Incluye tela base geotextil"
+      ],
+      "pros": [
+        "Mantiene la terraza recogida sin juguetes sueltos a la vista",
+        "La tapa de madera protege de gatos y lluvia mejor que una lona fina"
+      ],
+      "cons": [
+        "El cajón lateral reduce un poco el espacio interior de arena"
+      ],
+      "analysis": "En terrazas pequeñas el desorden visual pesa mucho. El Plum Store-It resuelve dos problemas de golpe: tapa rígida limpia y un arcón integrado donde caben palas y camiones al cerrar.",
+      "queryES": "Plum Store It arenero madera tapa almacenaje",
+      "queryUS": "Plum Store It wooden sandpit storage cover"
+    },
+    {
+      "name": "Outsunny Arenero Compacto de Madera 106×106 cm con Bancos Abatibles",
+      "badge": "Mejor con bancos-tapa",
+      "bestFor": "Familias que quieren bancos cómodos para sentarse que se cierran como tapa",
+      "category": "Arenero 106×106 con bancos",
+      "dimensions": "106 × 106 × 20 cm",
+      "material": "Madera de abeto tratada",
+      "sandCapacity": "125 – 150 kg (5–6 sacos)",
+      "ageRange": "2 a 6 años",
+      "priceRange": "75 € – 105 €",
+      "keySpecs": [
+        "Dos bancos con respaldo que se pliegan cubriendo la arena",
+        "Tamaño contenido de poco más de un metro",
+        "Base sin fondo con tela geotextil incluida"
+      ],
+      "pros": [
+        "No necesitas buscar dónde guardar una tapa suelta ni fundas",
+        "Muy cómodo para que el niño se siente con la espalda apoyada"
+      ],
+      "cons": [
+        "Conviene repasar tornillos de bisagras una vez al año"
+      ],
+      "analysis": "Si quieres la comodidad de los bancos abatibles clásicos pero el formato estándar de 120×120 cm no te cabe en la terraza, esta versión compacta de 106 cm es la medida justa.",
+      "queryES": "Outsunny arenero madera bancos abatibles 106x106",
+      "queryUS": "Outsunny small wooden sandbox foldable benches cover"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peso-en-terrazas-y-balcones",
+      "heading": "Seguridad estructural: cuánto pesa un arenero pequeño en una terraza",
+      "level": 2,
+      "paragraphs": [
+        "Antes de montar un arenero de madera en una terraza o ático sobre vivienda, conviene calcular la carga por metro cuadrado. Un arenero grande de 150×150 cm lleno de arena húmeda supera los 500 kg, una cifra que exige prudencia en voladizos.",
+        "En cambio, un modelo pequeño de 90×90 o 100×100 cm relleno con 100–125 kg de arena (más 15 kg de madera) reparte alrededor de 130–160 kg/m², un peso muy contenido equivalente al de dos adultos de pie juntos y totalmente seguro en terrazas estándar."
+      ]
+    },
+    {
+      "id": "proteger-suelo-baldosa-o-tarima",
+      "heading": "Cómo colocar un arenero sin fondo sobre baldosas o tarima",
+      "level": 2,
+      "paragraphs": [
+        "Los areneros de madera traen tela geotextil pensada para césped, pero en terraza de baldosa o tarima exterior hay que tomar dos precauciones extra para no manchar las juntas ni rayar el suelo.",
+        "Coloca debajo de la tela una plancha fina de césped artificial drenante o alfombrilla de goma perforada: amortigua el apoyo de la madera, deja pasar el agua si llueve y evita que el sílice escape por debajo de las tablas."
+      ],
+      "bullets": [
+        "Pega el arenero a una esquina o pared segura (lejos de barandillas bajas escalables).",
+        "Usa 4 o 5 sacos de 25 kg para no sobrecargar ni derramar arena por encima del borde.",
+        "Barre la arena que caiga fuera cada tarde para evitar resbalones sobre baldosa lisa."
+      ],
+      "callout": {
+        "label": "Regla de oro en balcones",
+        "text": "Nunca coloques un arenero o banco de madera pegado a una barandilla de terraza por la que un niño pequeño pueda trepar al subirse al borde."
+      }
+    },
+    {
+      "id": "tapa-rigida-vs-funda-en-patios",
+      "heading": "¿Tapa rígida de madera o funda ligera en espacios pequeños?",
+      "level": 2,
+      "paragraphs": [
+        "En un patio pequeño, una tapa rígida de madera (como la del Plum Store-It o los bancos abatibles de Outsunny) convierte el arenero cerrado en una plataforma limpia donde apoyar macetas o dejar el triciclo cuando no juegan, optimizando cada metro cuadrado."
+      ]
+    },
+    {
+      "id": "mantenimiento-madera-compacta",
+      "heading": "Mantenimiento rápido de un arenero de 1 metro",
+      "level": 2,
+      "paragraphs": [
+        "Al ser estructuras pequeñas, aplicar una mano de protector al agua antes del invierno lleva apenas quince minutos con brocha ancha y mantiene la madera sin grietas ni hongos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: qué arenero pequeño de madera elegir",
+    "paragraphs": [
+      "Si buscas el mínimo gasto y espacio para un bebé de 18 meses a 3 años, el Plum Traditional 90×90 cm cumple de sobra con cuatro sacos de arena.",
+      "Si quieres madera de cedro superior para un balcón estrecho, elige el EXIT Aksent 94×77 cm; y si prefieres bancos y tapa integrada sin fundas sueltas, el Outsunny 106×106 cm o el Plum Store-It son las opciones más prácticas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos niños caben en un arenero de 90×90 o 100×100 cm?",
+      "answer": "Están pensados cómodamente para 1 o 2 niños pequeños (de 1,5 a 5 años). Para 3 niños a la vez conviene pasar a 120×120 cm o más."
+    },
+    {
+      "question": "¿Cuántos sacos de arena necesito exactamente?",
+      "answer": "Entre 4 y 5 sacos de 25 kg (100 a 125 kg) para lograr una capa cómoda de 12–14 cm en modelos de 90 a 105 cm."
+    },
+    {
+      "question": "¿Se puede usar en un balcón con desagüe?",
+      "answer": "Sí, pero coloca un filtro o malla fina sobre el sumidero cercano del balcón para que los granos de sílice arrastrados por la lluvia no atasquen la bajante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-areneros-infantiles-madera-jardin",
+    "mejores-areneros-madera-con-techo-tapa",
+    "outsunny-arenero-madera-techo-ajustable-118x118",
+    "kidkraft-arenero-barco-pirata-madera-00128"
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": 152,
+  "slug": "que-hacer-si-bebe-traga-arena-o-entra-en-ojos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arena-infantil-silice-cinetica",
+  "title": "Primeros auxilios: arena en los ojos o si traga arena",
+  "metaDescription": "Guía de actuación tranquila en casa con suero fisiológico sin frotar los párpados y señales médicas claras para saber cuándo acudir al pediatra.",
+  "primaryKeyword": "qué hacer si a un niño le entra arena en los ojos",
+  "secondaryKeywords": [
+    "lavar ojo arena suero fisiologico",
+    "mi hijo comio arena arenero",
+    "primeros auxilios parque infantil"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"qué hacer si a un niño le entra arena en los ojos\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "7 min",
+  "wordCount": 1238,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si a un niño le entra arena en los ojos, impide que se frote los párpados para no rayar la córnea y realiza un lavado abundante desde el lagrimal hacia fuera usando suero fisiológico en monodosis o agua limpia. Si un bebé traga un poco de arena de sílice limpia, limpia su boca con una gasa húmeda, ofrécele agua y vigila solo si la arena estaba sucia o presenta malestar.",
+  "sections": [
+    {
+      "id": "arena-en-los-ojos-paso-a-paso",
+      "heading": "Qué hacer paso a paso si le entra arena en los ojos",
+      "level": 2,
+      "paragraphs": [
+        "El primer instinto de cualquier niño cuando siente arena en el ojo es apretar los párpados y frotarse con los puños llenos de arena. Ese gesto es justo lo que hay que evitar con calma pero con firmeza, ya que los granos de sílice atrapados bajo el párpado pueden producir una abrasión corneal dolorosa al rozar.",
+        "Sujeta suavemente sus manos, inclina su cabeza hacia el lado del ojo afectado (para que el líquido no arrastre arena hacia el ojo sano) y aplica chorros suaves y continuos de suero fisiológico estéril desde el ángulo interno (junto a la nariz) hacia el rabillo exterior del ojo. El parpadeo natural bajo el chorro de suero suele expulsar los granos en menos de un minuto."
+      ],
+      "bullets": [
+        "Nunca uses bastoncillos de algodón, pañuelos secos ni pinzas para intentar sacar un grano del ojo.",
+        "Lávate las manos antes de abrir suavemente los párpados si necesitas ayudarle a parpadear.",
+        "Si no tienes suero fisiológico a mano, utiliza agua embotellada o agua limpia del grifo en un vaso ancho."
+      ]
+    },
+    {
+      "id": "cuando-acudir-al-pediatra-u-oftalmologo",
+      "heading": "Señales claras para acudir a urgencias tras lavar el ojo",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de ocasiones, tras un buen lavado con suero fisiológico el lagrimeo cede en diez o quince minutos y el niño vuelve a jugar tranquilo. Sin embargo, si algún grano ha quedado clavado bajo el párpado superior o ha provocado un pequeño arañazo superficial, es necesario que lo revise un médico.",
+        "Observa el comportamiento del niño durante la hora siguiente al lavado y acude a valoración pediátrica u oftalmológica si notas cualquiera de las señales de alerta de la tabla."
+      ],
+      "table": {
+        "caption": "Guía rápida de actuación y señales de alerta médica",
+        "headers": [
+          "Situación",
+          "Actuación en casa",
+          "Cuándo ir al médico"
+        ],
+        "rows": [
+          [
+            "Arena en los ojos",
+            "No frotar + lavar con suero fisiológico desde el lagrimal",
+            "Si tras 30 min sigue con ojo rojo, fotofobia, dolor o sensación de cuerpo extraño"
+          ],
+          [
+            "Traga arena limpia de sílice (poca cantidad)",
+            "Limpiar boca con gasa húmeda + dar sorbos de agua",
+            "Si aparece tos persistente, vómitos, fiebre o dolor abdominal"
+          ],
+          [
+            "Traga arena de parque público sin tapa",
+            "Limpiar boca + observar heces y estado general 48 h",
+            "Consultar al pediatra si pudo haber heces de animales o síntomas digestivos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "si-bebe-traga-arena",
+      "heading": "Mi bebé ha tragado arena del arenero: qué pasa realmente",
+      "level": 2,
+      "paragraphs": [
+        "Es casi inevitable que un bebé de entre 12 y 20 meses pruebe un puñado de arena en sus primeras tardes en el arenero. Si el arenero es doméstico, está relleno con arena de sílice lavada y permanece tapado por las noches para que no entren gatos, tragar una pequeña cantidad no supone una intoxicación: la arena no se absorbe y se elimina de forma natural en las heces en 24 o 48 horas.",
+        "Pasa una gasa húmeda o tu dedo limpio envuelto en un paño por el interior de sus mejillas y lengua para retirar los granos sueltos, y ofrécele agua o leche para facilitar el tránsito. El verdadero riesgo higiénico no viene del mineral, sino de arenas de parques abiertos donde pueden haber orinado o defecado animales (riesgo de parásitos como Toxocara) o de arenas con aditivos químicos."
+      ],
+      "callout": {
+        "label": "Aviso médico orientativo",
+        "text": "Este contenido es informativo y no sustituye el criterio de tu pediatra. Si el niño presenta dificultad para respirar tras atragantarse, vómitos repetidos o dolor ocular que le impide abrir el ojo, acude a urgencias."
+      }
+    },
+    {
+      "id": "prevencion-en-el-arenero-de-casa",
+      "heading": "Cómo prevenir estos sustos en tu arenero doméstico",
+      "level": 2,
+      "paragraphs": [
+        "La prevención empieza al elegir el relleno: utiliza siempre arena de sílice lavada y tamizada (0,2–0,8 mm) libre de polvo en suspensión, porque el polvo fino es el que más vuela hacia los ojos cuando hace viento o cuando los niños sacuden las palas.",
+        "Humedecer ligeramente la superficie de la arena con una regadera antes de jugar reduce casi a cero las nubes de arena voladora, y mantener una funda impermeable puesta cada noche garantiza que la arena esté libre de contaminación animal si el bebé se lleva las manos a la boca."
+      ]
+    },
+    {
+      "id": "botiquin-basico-jardin",
+      "heading": "Qué llevar en el botiquín de bolsillo junto al jardín",
+      "level": 2,
+      "paragraphs": [
+        "Tener cuatro o cinco ampollas monodosis de suero fisiológico estéril de 5 ml o un frasco pulverizador de suero en la mochila de parque o en la cocina de casa evita tener que buscar improvisadamente con qué lavar un ojo mientras el niño llora.",
+        "Las monodosis mantienen el líquido estéril, caben en cualquier bolsillo y permiten dirigir un chorro fino y controlado sin presión excesiva."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Suero Fisiológico Estéril en Monodosis 5 ml (Caja 30–60 uds)",
+      "badge": "Básico de botiquín",
+      "bestFor": "Lavar ojos con arena al instante tanto en el jardín como en el parque",
+      "category": "Primeros auxilios infantiles",
+      "dimensions": "Ampollas monodosis de 5 ml",
+      "material": "Solución salina isotónica estéril al 0,9 %",
+      "sandCapacity": "Uso directo ocular y nasal",
+      "ageRange": "Desde recién nacidos",
+      "priceRange": "5 € – 10 €",
+      "keySpecs": [
+        "Estéril y sin conservantes, apto para lavado ocular infantil",
+        "Formato monodosis higiénico para llevar en bolsa de carro o terraza",
+        "Boquilla redondeada segura"
+      ],
+      "pros": [
+        "Permite lavar el ojo en el acto antes de que el niño se frote",
+        "Económico y con caducidad larga"
+      ],
+      "cons": [
+        "Para un lavado abundante pueden hacer falta 2 o 3 ampollas seguidas"
+      ],
+      "analysis": "Tener monodosis de suero fisiológico a mano junto a la puerta del jardín es la medida más práctica ante cualquier salpicadura de arena en los ojos: permite actuar en diez segundos sin irritar la córnea.",
+      "queryES": "suero fisiologico monodosis 5 ml lavado ocular",
+      "queryUS": "sterile saline eye wash single use vials"
+    },
+    {
+      "name": "Arena de Sílice Lavada Infantil Libre de Polvo (Saco 25 kg)",
+      "badge": "Prevención en origen",
+      "bestFor": "Reducir al mínimo el polvo fino que irrita ojos y vías respiratorias",
+      "category": "Arena infantil certificada",
+      "dimensions": "Saco de 25 kg",
+      "material": "Sílice lavada y tamizada 0,2–0,8 mm sin aditivos",
+      "sandCapacity": "25 kg por saco",
+      "ageRange": "Todas las edades",
+      "priceRange": "9 € – 15 €",
+      "keySpecs": [
+        "Sin polvo fino en suspensión ni arcillas",
+        "Grano natural lavado libre de químicos repelentes",
+        "Cumple norma europea de seguridad de juguetes"
+      ],
+      "pros": [
+        "No levanta nube al cavar ni al volcar cubos",
+        "Más segura si un bebé se lleva las manos a la boca"
+      ],
+      "cons": [
+        "Sigue requiriendo funda nocturna para mantener la higiene"
+      ],
+      "analysis": "Elegir arena lavada sin polvo y sin aditivos repelentes químicos reduce tanto la entrada de partículas finas en los ojos como cualquier preocupación si un bebé la prueba accidentalmente.",
+      "queryES": "arena silice lavada infantil sin polvo 25 kg",
+      "queryUS": "dust free washed play sand 50 lb"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar colirio de farmacia para sacar arena del ojo de un niño?",
+      "answer": "No uses colirios medicados ni gotas descongestivas sin indicación médica. Para arrastrar partículas de arena basta con suero fisiológico estéril abundante."
+    },
+    {
+      "question": "¿Qué hago si le entra arena cinética en los ojos?",
+      "answer": "Actúa exactamente igual: evita que se frote y lava el ojo con abundante suero fisiológico durante un par de minutos. Si persiste la molestia, consulta al pediatra."
+    },
+    {
+      "question": "¿Cuánto tarda un niño en expulsar la arena si la ha tragado?",
+      "answer": "Si ha ingerido una cantidad pequeña de arena limpia, suele expulsarse de forma normal en las heces entre 24 y 48 horas después."
+    },
+    {
+      "question": "¿Es peligroso que la arena de juego lleve aditivos amargos antigatos?",
+      "answer": "En bebés menores de 2 años es preferible evitar arenas con aditivos químicos y optar por arena de sílice pura protegida con una buena tapa física."
+    }
+  ],
+  "relatedSlugs": [
+    "mejor-arena-para-arenero-infantil-sacos",
+    "mejor-arena-cinetica-kits-moldeables-ninos",
+    "arena-silice-lavada-infantil-25kg-en71",
+    "quikrete-premium-play-sand-50lb"
+  ]
+}

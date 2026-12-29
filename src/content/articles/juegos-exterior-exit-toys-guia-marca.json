@@ -1,0 +1,235 @@
+{
+  "id": 214,
+  "slug": "juegos-exterior-exit-toys-guia-marca",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "cocinitas-barro-zonas-juego",
+  "title": "EXIT Toys: guía de areneros, mesas y cocinitas",
+  "metaDescription": "Analizamos la gama de madera de cedro FSC de EXIT Toys en Amazon: areneros Aksent cuadrados y hexagonales, mesas de picnic y cocinitas Yummy.",
+  "primaryKeyword": "EXIT Toys juegos de exterior madera comparativa",
+  "secondaryKeywords": [
+    "exit toys madera cedro opiniones",
+    "catalogo exit toys jardin",
+    "exit aksent vs yummy"
+  ],
+  "searchIntentSummary": "Intención comercial (brand): posicionar \"EXIT Toys juegos de exterior madera comparativa\" con análisis profundo de productos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "EXIT Aksent Hexagonal",
+    "EXIT Aksent Mesa Picnic",
+    "EXIT Yummy 200 Outdoor Kitchen"
+  ],
+  "sandboxSpecBadge": {
+    "material": "Madera de cedro 100 % FSC",
+    "dimensions": "94×94 a 200×170 cm",
+    "sandKg": "40 – 500 kg según modelo",
+    "ageRange": "3 – 9 años"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "7 min",
+  "wordCount": 932,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La marca holandesa EXIT Toys es la referencia en mobiliario infantil de jardín si buscas estética nórdica en gris antracita y madera de cedro certificada FSC sin tratamientos químicos agresivos. Su catálogo brilla en tres piezas clave disponibles en Amazon: el arenero Aksent Hexagonal con tres bancos, la mesa de picnic Aksent con cubetas ocultas y la cocinita Yummy 200 con grifo funcional.",
+  "comparisonTable": {
+    "caption": "Comparativa de los modelos estrella de madera EXIT Toys en Amazon",
+    "headers": [
+      "Modelo EXIT Toys",
+      "Categoría",
+      "Medidas (cm)",
+      "Madera",
+      "Punto fuerte"
+    ],
+    "rows": [
+      [
+        "EXIT Aksent Hexagonal",
+        "Arenero grande",
+        "200 × 170 × 27",
+        "Cedro FSC",
+        "3 bancos fijos + conectores metálicos"
+      ],
+      [
+        "EXIT Aksent Mesa Picnic",
+        "Mesa picnic + arena/agua",
+        "94 × 94 × 50",
+        "Cedro FSC",
+        "2 cubetas verdes extraíbles bajo tapa"
+      ],
+      [
+        "EXIT Yummy 200",
+        "Cocinita de barro",
+        "102 × 54 × 98",
+        "Cedro FSC",
+        "Grifo real para manguera + horno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "EXIT Aksent Arenero Hexagonal de Madera",
+      "badge": "Para jardines amplios",
+      "bestFor": "Familias que buscan un arenero grande de diseño moderno para 3 o 4 niños",
+      "category": "Arenero hexagonal XL",
+      "dimensions": "200 × 170 × 27 cm",
+      "material": "Madera de cedro FSC con acabado gris y natural",
+      "sandCapacity": "400 – 500 kg (16 a 20 sacos de 25 kg)",
+      "ageRange": "3 a 9 años",
+      "priceRange": "135 € – 175 €",
+      "keySpecs": [
+        "Tres bancos de asiento integrados en vértices alternos",
+        "Escuadras metálicas en las uniones para evitar holguras",
+        "Cedro FSC naturalmente resistente a humedad sin astillarse",
+        "Compatible con lona protectora oficial EXIT"
+      ],
+      "pros": [
+        "Estética minimalista muy cuidada que encaja con mobiliario adulto",
+        "Gran capacidad interior para jugar varios hermanos a la vez",
+        "Madera limpia sin olor fuerte a conservantes químicos"
+      ],
+      "cons": [
+        "Necesita muchos sacos de arena para llenarse (mínimo 400 kg)",
+        "La cubierta protectora suele venderse aparte"
+      ],
+      "analysis": "El Aksent Hexagonal demuestra la filosofía de EXIT Toys: sustituir los colores primarios chillones por cedro FSC en tonos gris y madera natural, reforzando cada esquina con placas metálicas que evitan que el marco se abra con los años. Sus tres bancos dejan espacio libre en el centro para excavar y permiten que hasta cuatro niños compartan juego sin molestarse. Conviene añadir desde el primer día una malla geotextil de 150 g/m² en la base y una funda a medida para cerrarlo por la noche.",
+      "queryES": "EXIT Aksent arenero madera hexagonal",
+      "queryUS": "EXIT Aksent wooden sandbox hexagonal"
+    },
+    {
+      "name": "EXIT Aksent Mesa de Picnic con Arena y Agua (94×94 cm)",
+      "badge": "Más polivalente",
+      "bestFor": "Patios y terrazas medianas que quieren mesa infantil y zona sensorial en uno",
+      "category": "Mesa picnic 2 en 1",
+      "dimensions": "94 × 94 × 50 cm",
+      "material": "Madera de cedro FSC + cubetas de plástico extraíbles",
+      "sandCapacity": "25 – 40 kg (en las cubetas)",
+      "ageRange": "2 a 6 años",
+      "priceRange": "125 € – 160 €",
+      "keySpecs": [
+        "Dos bancos fijos con tablero superior desmontable en dos piezas",
+        "Dos cubetas verdes extraíbles ocultas bajo el tablero",
+        "Incluye sombrilla en algunas versiones o soporte central compatible"
+      ],
+      "pros": [
+        "Cerrada funciona como mesa de merienda o dibujo para cuatro niños",
+        "Las cubetas salen para vaciar el agua y limpiar en segundos",
+        "Gasta poquísima arena frente a un arenero de suelo"
+      ],
+      "cons": [
+        "No sirve para sentarse dentro de la arena (juego manual desde los bancos)",
+        "Altura fija pensada hasta los 6 años"
+      ],
+      "analysis": "La mesa Aksent es probablemente el producto más práctico de EXIT Toys para familias con terrazas o patios donde no cabe un arenero gigante. Al levantar el tablero central de madera aparecen dos cubetas verdes profundas donde puedes poner arena lavada y agua o montar minimundos sensoriales. Cuando termina el juego, vuelves a colocar la tapa y tienes una mesa de picnic sólida y elegante lista para merendar.",
+      "queryES": "EXIT Aksent mesa picnic arena agua",
+      "queryUS": "EXIT Aksent sand and water picnic table"
+    },
+    {
+      "name": "EXIT Yummy 200 Cocinita de Exterior de Madera (Mud Kitchen)",
+      "badge": "Mejor cocinita",
+      "bestFor": "Juego simbólico de barro, agua y cocina al aire libre de 2 a 6 años",
+      "category": "Cocinita de exterior",
+      "dimensions": "102 × 54 × 98 cm",
+      "material": "Cedro FSC + fregadero plástico + grifo funcional",
+      "sandCapacity": "Juego mixto con tierra, arena y agua",
+      "ageRange": "2 a 6 años",
+      "priceRange": "130 € – 170 €",
+      "keySpecs": [
+        "Grifo funcional conectable a manguera de jardín para agua corriente",
+        "Fregadero extraíble fácil de vaciar y limpiar",
+        "Placa con mandos giratorios, horno con puerta y estantes",
+        "Set básico de cacerolas y utensilios de cocina incluidos"
+      ],
+      "pros": [
+        "El grifo con agua real multiplica la diversión frente a cocinitas pasivas",
+        "Altura ergonómica y estantes amplios para organizar moldes y botes",
+        "Cedro FSC resistente a salpicaduras continuas"
+      ],
+      "cons": [
+        "Requiere montaje de unos 60–90 minutos",
+        "Conviene regular bien la llave de paso de la manguera para no desbordar"
+      ],
+      "analysis": "La gama Yummy de EXIT Toys lleva las cocinitas de barro a otro nivel gracias a su grifo funcional con toma trasera para manguera doméstica. Los niños pueden abrir el grifo de verdad, llenar las cacerolas en el fregadero extraíble y mezclar arena o tierra con hojas para preparar recetas al aire libre. El modelo Yummy 200 añade puerta de horno y espacio de almacenaje lateral en el mismo acabado gris y natural de la serie Aksent, combinando perfectamente si ya tienes otros muebles de la marca.",
+      "queryES": "EXIT Yummy 200 cocinita madera exterior",
+      "queryUS": "EXIT Yummy 200 wooden outdoor mud kitchen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cedro-fsc-sin-autoclave",
+      "heading": "Madera de cedro FSC frente al pino autoclave tradicional",
+      "level": 2,
+      "paragraphs": [
+        "EXIT Toys fabrica todas sus líneas Aksent y Yummy en madera de cedro (Cunninghamia) con certificación FSC 100 %. A diferencia del pino tratado con sales en autoclave —que suele tener un tono verdoso inicial y tacto más rugoso—, el cedro contiene aceites naturales que repelen insectos y humedad sin necesidad de impregnaciones químicas intensas.",
+        "Visualmente ofrece una superficie mucho más lisa, con un acabado al agua en gris antracita que combina con jardines modernos y minimiza la aparición de astillas en manos pequeñas.",
+        "Otro punto a favor es que las piezas vienen ya teñidas y listas para atornillar, evitando que tengas que barnizar todo el mueble antes de estrenarlo."
+      ]
+    },
+    {
+      "id": "como-combinar-zona-juegos-exit",
+      "heading": "Cómo diseñar una zona de juegos coherente con piezas EXIT",
+      "level": 2,
+      "paragraphs": [
+        "Una gran ventaja de esta marca es la uniformidad estética: todas sus referencias comparten la misma paleta de gris y madera cálida. Puedes empezar con la mesa de picnic Aksent a los 2 años y añadir más adelante la cocinita Yummy 200 o un arenero cuadrado sin que el jardín parezca un bazar multicolor.",
+        "Coloca la cocinita junto a una pared o valla con acceso cercano a un grifo de jardín para aprovechar el racor de manguera, y reserva una zona plana para el arenero o la mesa."
+      ],
+      "callout": {
+        "label": "Ahorro de agua",
+        "text": "En la cocinita Yummy 200, coloca un cubo debajo del desagüe o vacía el fregadero sobre el césped para reutilizar el agua limpia con tierra."
+      }
+    },
+    {
+      "id": "mantenimiento-cedro-gris",
+      "heading": "Mantenimiento anual para conservar el tono gris y natural",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el cedro resiste muy bien la intemperie, el sol directo va aclarando progresivamente el barniz al agua gris tras dos o tres veranos. Para mantenerlo impecable, limpia la madera con un paño húmedo a principio de primavera y aplica cada 18–24 meses una mano ligera de lasur protector al agua certificado EN 71-3.",
+        "En los areneros sin funda incluida, recuerda tapar siempre la arena por la noche y revisar las escuadras metálicas una vez al año."
+      ],
+      "bullets": [
+        "Evita apoyar la cocinita directamente sobre tierra húmeda constante; unas losetas finas debajo alargan la vida de las patas.",
+        "Desconecta la manguera de la Yummy 200 en invierno para evitar daños por heladas en el grifo plástico."
+      ]
+    },
+    {
+      "id": "disponibilidad-y-repuestos",
+      "heading": "Garantía, montaje y repuestos en Europa",
+      "level": 2,
+      "paragraphs": [
+        "Al ser una marca europea muy consolidada en Amazon España, Francia y Alemania, EXIT Toys ofrece manuales claros con piezas numeradas y repuestos oficiales disponibles en su web (desde cubetas verdes sueltas hasta tornillería o lonas protectoras).",
+        "El montaje de sus muebles suele llevar entre 45 y 90 minutos y resulta más limpio que el de kits sin preperforar gracias a la precisión de los taladros de fábrica."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué producto EXIT Toys elegir según tu familia",
+    "paragraphs": [
+      "Si tienes terraza o patio mediano y buscas el mueble más versátil, la Mesa de Picnic Aksent con cubetas ocultas resuelve juego sensorial, ahorro de arena y mesa infantil en menos de un metro cuadrado.",
+      "Si prefieres juego simbólico prolongado de cocina y barro para niños de 2 a 6 años, la cocinita Yummy 200 con grifo real es una de las mejor valoradas del mercado. Y si dispones de un jardín grande para varios hermanos mayores, el arenero Aksent Hexagonal ofrece amplitud y diseño difícilmente superables.",
+      "En cualquiera de los tres casos te llevas madera de cedro FSC bien rematada, herrajes sólidos y acceso sencillo a repuestos oficiales si necesitas cambiar una cubeta o funda con los años."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La madera de EXIT Toys viene ya tratada para exterior?",
+      "answer": "Sí, es madera de cedro FSC pretratada con tinte al agua seguro para niños (EN 71) y lista para soportar lluvia y sol desde el primer día."
+    },
+    {
+      "question": "¿El arenero EXIT Aksent Hexagonal incluye lona protectora?",
+      "answer": "En la mayoría de listados de Amazon se vende solo la estructura de madera; conviene comprobar la descripción y añadir la cubierta oficial o una funda hexagonal aparte."
+    },
+    {
+      "question": "¿Se puede usar la cocinita EXIT Yummy sin conectar la manguera?",
+      "answer": "Sí, el fregadero es extraíble y puedes llenarlo manualmente con una jarra o regadera si no tienes toma de agua cerca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cocinitas-exterior-barro-mud-kitchen",
+    "mejores-mesas-picnic-infantiles-arenero-oculto",
+    "plum-discovery-mud-pie-kitchen-cocinita-barro",
+    "tp-toys-deluxe-wooden-mud-kitchen"
+  ]
+}

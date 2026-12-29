@@ -1,0 +1,201 @@
+{
+  "id": 68,
+  "slug": "granulometria-ideal-arena-arenero-castillos-sin-polvo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arena-infantil-silice-cinetica",
+  "title": "Granulometría ideal (mm) para moldear sin polvo",
+  "metaDescription": "Qué tamaño de grano (0,2–0,8 mm) ofrece el mejor equilibrio entre tacto suave, capacidad de compactación húmeda y ausencia de nube de polvo fino.",
+  "primaryKeyword": "granulometría ideal de la arena para arenero",
+  "secondaryKeywords": [
+    "tamano grano arena infantil",
+    "arena fina vs gruesa castillos",
+    "arena sin polvo arenero"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"granulometría ideal de la arena para arenero\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "7 min",
+  "wordCount": 1202,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La granulometría ideal de la arena para un arenero infantil está entre 0,2 y 0,8 milímetros (arena de sílice lavada y tamizada). Por debajo de 0,15 mm genera nubes de polvo fino respirable y se pega demasiado a la piel; por encima de 1,2 mm drena tan rápido que los castillos se desmoronan al desmoldar.",
+  "sections": [
+    {
+      "id": "que-es-la-granulometria-y-por-que-importa",
+      "heading": "Qué significa 0,2–0,8 mm en el saco y por qué cambia el juego",
+      "level": 2,
+      "paragraphs": [
+        "Cuando miras la ficha técnica de un saco de arena de sílice verás una horquilla expresada en milímetros (por ejemplo, 0,2–0,6 mm o 0,3–0,8 mm). Esa cifra indica el tamaño mínimo y máximo de los granos tras pasar por los tamices industriales de la cantera.",
+        "No es un detalle menor para expertos: el tamaño del grano determina tres cosas que notarás desde el primer día en el jardín: si el niño inhala polvo al cavar, si la arena se queda pegada como harina en la ropa mojada y si los moldes de castillo aguantan en pie al levantar el cubo."
+      ],
+      "bullets": [
+        "Grano inferior a 0,15 mm (limos y polvo): levanta nube blanca al volcar el saco y mancha la ropa.",
+        "Grano de 0,2 a 0,8 mm (ideal infantil): suave al tacto, sin polvo en suspensión y moldeable con poca agua.",
+        "Grano superior a 1,2 mm (gravilla fina): drena enseguida, no compacta para castillos y raspa las rodillas."
+      ]
+    },
+    {
+      "id": "comparativa-tamanos-de-grano",
+      "heading": "Comparativa de comportamientos según el tamaño del grano",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la horquilla recomendada existen pequeños matices. Una arena de 0,2–0,5 mm resulta sedosa y muy agradable para bebés que exploran con las manos, mientras que una de 0,4–0,8 mm aguanta mejor el viento en zonas abiertas y se limpia con una simple sacudida de la piel."
+      ],
+      "table": {
+        "caption": "Comportamiento práctico de la arena según su granulometría",
+        "headers": [
+          "Rango (mm)",
+          "Uso habitual",
+          "Polvo al cavar",
+          "Moldeo de castillos",
+          "Valoración arenero"
+        ],
+        "rows": [
+          [
+            "< 0,15 mm",
+            "Relleno / mortero fino",
+            "Alto (nube visible)",
+            "Se apelotona en barro",
+            "Evitar"
+          ],
+          [
+            "0,2 – 0,5 mm",
+            "Arena infantil fina",
+            "Muy bajo (si está lavada)",
+            "Excelente detalle",
+            "Ideal bebés (1–3 años)"
+          ],
+          [
+            "0,3 – 0,8 mm",
+            "Arena de juego estándar",
+            "Nulo",
+            "Óptimo y firme",
+            "La más equilibrada"
+          ],
+          [
+            "1,0 – 2,0 mm",
+            "Depuradoras / gravilla",
+            "Nulo",
+            "Se desmorona al instante",
+            "No sirve para moldear"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "grano-redondeado-vs-triturado",
+      "heading": "Por qué importa tanto la forma del grano: redondeado vs. triturado",
+      "level": 2,
+      "paragraphs": [
+        "Dos arenas con la misma medida de 0,4 mm pueden comportarse de manera opuesta según su origen. La arena de machaqueo o triturada procede de roca molida mecánicamente y tiene aristas microscópicas angulosas que resultan ásperas al frotar entre los dedos.",
+        "En cambio, la arena de sílice natural lavada posee granos subredondeados pulidos por el agua. Aunque ambos tamaños entran en la misma malla de tamiz, el grano redondeado no irrita las manos delicadas y permite que las partículas se acomoden uniformemente al humedecerlas."
+      ],
+      "callout": {
+        "label": "Prueba rápida en casa",
+        "text": "Si quieres comprobar si una arena tiene exceso de polvo fino, echa un puñado en un vaso con agua limpia y remueve: si el agua queda turbia como leche durante más de dos minutos, contiene demasiada arcilla o polvo sin lavar."
+      }
+    },
+    {
+      "id": "lavado-y-secado-al-horno",
+      "heading": "Qué garantiza el lavado y secado al horno en los sacos infantiles",
+      "level": 2,
+      "paragraphs": [
+        "El proceso de lavado industrial elimina las fracciones menores de 0,1 mm (arcillas, limos y polvo de cuarzo fino respirable), además de restos orgánicos y semillas de malas hierbas. Posteriormente, el secado térmico al horno a alta temperatura higieniza el material antes de ensacarlo.",
+        "Por eso un saco específico para arenero infantil pesa lo mismo que uno de almacén de construcción, pero cuesta algo más: pagas precisamente por ese doble tamizado y lavado que deja un producto limpio, blanco o dorado claro, listo para que juegue un niño sin mancharse."
+      ]
+    },
+    {
+      "id": "como-conseguir-castillos-firmes",
+      "heading": "El punto exacto de humedad para construir sin encharcar",
+      "level": 2,
+      "paragraphs": [
+        "Incluso la mejor arena de 0,3–0,8 mm necesita un pequeño porcentaje de agua para que los puentes líquidos entre granos mantengan en pie una torre o un túnel. Si echas demasiada agua, la arena se satura y se desparrama; si está seca del todo, fluye como un reloj de arena.",
+        "La proporción ideal ronda entre un 8 % y un 12 % de humedad: basta con rociar ligeramente la superficie con una regadera infantil y remover con la pala hasta que la arena adquiera un tono ligeramente más oscuro y conserve la huella de la mano al apretar un puñado."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Arena de Sílice Lavada Infantil 0,2–0,8 mm (Sacos 25 kg)",
+      "badge": "Granulometría perfecta",
+      "bestFor": "Llenar cualquier arenero doméstico con grano limpio, suave y moldeable",
+      "category": "Arena de sílice certificada",
+      "dimensions": "Saco de 25 kg (~16,5 litros)",
+      "material": "Sílice lavada, tamizada y secada al horno (EN 71)",
+      "sandCapacity": "25 kg por saco",
+      "ageRange": "Todas las edades",
+      "priceRange": "9 € – 15 € por saco",
+      "keySpecs": [
+        "Granulometría controlada entre 0,2 y 0,8 mm sin polvo fino",
+        "Grano natural lavado libre de arcillas y restos calcáreos",
+        "Compacta perfectamente con un toque de agua para moldes"
+      ],
+      "pros": [
+        "No levanta nube de polvo al volcar los sacos",
+        "Se sacude fácilmente de la ropa y el pelo"
+      ],
+      "cons": [
+        "Conviene comprar en packs de 4 a 10 sacos para optimizar el envío"
+      ],
+      "analysis": "Si buscas acertar a la primera sin hacer pruebas con sacos de obra, busca directamente arena etiquetada como juego infantil con granulometría de 0,2 a 0,8 mm. Su doble lavado garantiza que los niños no respiren polvo en suspensión ni terminen con manchas rojizas en las rodillas.",
+      "queryES": "arena silice lavada infantil 0.2 0.8 mm 25 kg",
+      "queryUS": "washed play sand fine silica 50 lb bag"
+    },
+    {
+      "name": "Quikrete Premium Play Sand (50 lb / 22,7 kg)",
+      "badge": "Referencia en USA/América",
+      "bestFor": "Quienes compran en Amazon US/Latam y buscan arena tamizada estándar",
+      "category": "Arena infantil lavada",
+      "dimensions": "Saco de 22,7 kg (50 lb)",
+      "material": "Arena natural lavada, tamizada y secada",
+      "sandCapacity": "22,7 kg por saco",
+      "ageRange": "Todas las edades",
+      "priceRange": "15 $ – 25 $ (según envío)",
+      "keySpecs": [
+        "Grano fino uniforme libre de piedras y escombros",
+        "Lavada para reducir polvo superficial y manchas",
+        "Ideal para cajas de arena y mesas sensoriales"
+      ],
+      "pros": [
+        "Muy fácil de encontrar y reponer en Norteamérica y Latam",
+        "Textura agradable apta para moldes de castillo"
+      ],
+      "cons": [
+        "En algunos lotes conviene airearla un poco al abrir el saco"
+      ],
+      "analysis": "En el mercado americano, la Quikrete Premium Play Sand es el estándar más extendido para areneros particulares porque ofrece un tamizado consistente y un grano suave pensado específicamente para juego infantil y no para mezcla de cemento.",
+      "queryES": "arena juego infantil lavada tamizada 25 kg",
+      "queryUS": "Quikrete Premium Play Sand 50 lb"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve la arena de filtro de piscina (0,4–0,8 mm) para un arenero infantil?",
+      "answer": "Sí, la arena de sílice pura de 0,4–0,8 mm para filtros suele estar muy limpia y libre de polvo, aunque conviene comprobar en la etiqueta que sea sílice natural sin aditivos químicos y que no sea vidrio triturado."
+    },
+    {
+      "question": "¿Por qué mi arena nueva no hace castillos y se deshace?",
+      "answer": "Porque viene secada al horno con un 0 % de humedad. Solo tienes que añadir un poco de agua con una regadera y mezclar bien para que los granos cojan cohesión."
+    },
+    {
+      "question": "¿Es peligrosa la arena de sílice para los niños?",
+      "answer": "El riesgo respiratorio se asocia al polvo de sílice cristalina ultrafino en entornos industriales de corte de piedra. La arena de juego infantil lavada y tamizada (0,2–0,8 mm) elimina esa fracción de polvo fino."
+    },
+    {
+      "question": "¿Qué diferencia hay entre arena blanca y arena dorada de juego?",
+      "answer": "Principalmente el color natural del mineral de origen. La blanca refleja algo más el calor en verano y luce muy limpia, mientras que la dorada disimula mejor las hojas o restos del jardín."
+    }
+  ],
+  "relatedSlugs": [
+    "mejor-arena-para-arenero-infantil-sacos",
+    "mejor-arena-cinetica-kits-moldeables-ninos",
+    "arena-silice-lavada-infantil-25kg-en71",
+    "quikrete-premium-play-sand-50lb"
+  ]
+}

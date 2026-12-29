@@ -1,0 +1,263 @@
+{
+  "id": 157,
+  "slug": "keter-sand-and-water-play-table",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mesas-sensoriales-agua-arena",
+  "title": "Keter Sand & Water Play Table: análisis y pros",
+  "metaDescription": "Análisis de la mesa de actividades Keter de resina ultrarresistente con dos depósitos de 15 L, tapas planas y 7 accesorios de playa para terrazas.",
+  "primaryKeyword": "Keter Sand & Water Play Table",
+  "secondaryKeywords": [
+    "mesa arena agua keter opiniones",
+    "keter mesa infantil jardin",
+    "mesa resina keter ninos"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): posicionar \"Keter Sand & Water Play Table\" con análisis profundo de productos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Keter Kids Sand & Water Play Table",
+    "Smoby Mesa Agua y Arena 840105",
+    "Step2 Cascading Cove"
+  ],
+  "sandboxSpecBadge": {
+    "material": "Resina polipropileno anti-UV Keter",
+    "dimensions": "79 × 56 × 50 cm",
+    "sandKg": "2 depósitos de 15 L (hasta ~20 kg arena)",
+    "ageRange": "18 meses – 6 años"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "9 min",
+  "wordCount": 1539,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Keter Sand & Water Play Table es una de las mesas sensoriales más prácticas para balcones y terrazas gracias a sus dos depósitos independientes de 15 litros, sus dos tapas rígidas que la convierten en mesa plana de dibujo y su resina polipropileno anti-UV muy fácil de limpiar. Frente a Step2, es más compacta y económica, aunque no incluye sombrilla ni cascadas.",
+  "comparisonTable": {
+    "caption": "Keter Sand & Water Play Table frente a sus alternativas directas en Amazon",
+    "headers": [
+      "Modelo",
+      "Medidas (cm)",
+      "Depósitos",
+      "Tapas rígidas",
+      "Accesorios"
+    ],
+    "rows": [
+      [
+        "Keter Sand & Water Play Table",
+        "79 × 56 × 50",
+        "2 × 15 litros",
+        "Sí (2 tapas planas)",
+        "7 piezas (vasos, moldes, embudos)"
+      ],
+      [
+        "Smoby Mesa Agua y Arena 840105",
+        "69 × 69 × 46",
+        "2 cubetas extraíbles",
+        "Sí (2 tapas)",
+        "Pala, rastrillo, barquito, moldes"
+      ],
+      [
+        "Step2 Cascading Cove",
+        "108 × 61 × 58",
+        "11 L agua + 4,5 kg arena",
+        "Sí (1 tapa + sombrilla)",
+        "Puentes, barcos y sombrilla"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Keter Kids Sand & Water Play Table (Mesa de Actividades Arena y Agua)",
+      "badge": "Modelo analizado",
+      "bestFor": "Terrazas urbanas y jardines pequeños que buscan una mesa 2 en 1 fácil de limpiar",
+      "category": "Mesa sensorial de resina",
+      "dimensions": "79 × 56 × 50 cm (peso ~4,5 kg)",
+      "material": "Resina polipropileno de alta resistencia estabilizada contra UV",
+      "sandCapacity": "Dos cubetas de 15 litros cada una (~15–20 kg de arena en un lado)",
+      "ageRange": "18 meses a 6 años",
+      "priceRange": "55 € – 78 €",
+      "keySpecs": [
+        "Dos compartimentos profundos separados con tapas planas individuales",
+        "Al cerrar las tapas queda una superficie lisa para pintar o merendar",
+        "Incluye 7 accesorios de juego (vasos apilables, moldes, embudos y palita)",
+        "Resina Keter resistente a heladas, lluvia y sol sin decolorarse"
+      ],
+      "pros": [
+        "Tamaño muy manejable para balcones estrechos y fácil de meter dentro en invierno",
+        "Las tapas cierran al ras protegiendo el interior de hojas, gatos y lluvia",
+        "Se limpia en segundos con agua y bayeta gracias a sus esquinas redondeadas"
+      ],
+      "cons": [
+        "No incorpora tapón de desagüe inferior; se vacía sacando o volcando la cubeta",
+        "Altura de 50 cm algo justa para niños muy altos a partir de los 6 años"
+      ],
+      "analysis": "Keter traslada su experiencia en mobiliario de jardín de resina a una mesa infantil sobria, muy sólida y sin piezas electrónicas ni mecanismos frágiles. Su mayor acierto es la doble funcionalidad real: cuando retiras las dos tapas superiores tienes dos cubetas generosas de 15 litros para separar agua y arena; cuando terminas de jugar, encajas las tapas planas y la mesa se transforma en un pupitre exterior estable donde pintar con tizas o tomar la merienda. Es un producto honesto que aguanta años a la intemperie sin perder color.",
+      "queryES": "Keter mesa arena y agua infantil",
+      "queryUS": "Keter Kids Sand and Water Play Table"
+    },
+    {
+      "name": "Smoby Mesa de Agua y Arena 2 en 1 (Ref. 840105)",
+      "badge": "Competidora europea directa",
+      "bestFor": "Quienes prefieren cubetas interiores extraíbles para vaciar en el fregadero",
+      "category": "Mesa sensorial cuadrada",
+      "dimensions": "69 × 69 × 46 cm",
+      "material": "Plástico polipropileno anti-UV fabricado en Francia",
+      "sandCapacity": "2 cubetas extraíbles independientes",
+      "ageRange": "18 meses a 5 años",
+      "priceRange": "58 € – 80 €",
+      "keySpecs": [
+        "Formato cuadrado de 69×69 cm muy compacto",
+        "Las dos bandejas interiores salen por separado para limpiarlas",
+        "Incluye tapas protectoras y set de playa básico"
+      ],
+      "pros": [
+        "Vaciar las cubetas en el baño o jardín es comodísimo al ser extraíbles",
+        "Compatible con sombrilla Smoby en el orificio central"
+      ],
+      "cons": [
+        "Altura ligeramente más baja (46 cm) que la Keter (50 cm)"
+      ],
+      "analysis": "La Smoby 840105 es la rival más cercana de la Keter en Amazon España. Gana en la comodidad de extraer las bandejas interiores para vaciar el agua sin mover la mesa, mientras que la Keter ofrece algo más de altura (50 cm), cubetas más profundas de 15 L y una estética de resina menos chillona.",
+      "queryES": "Smoby mesa agua y arena 840105",
+      "queryUS": "Smoby Sand and Water Table kids"
+    },
+    {
+      "name": "Step2 Cascading Cove Sand & Water Table",
+      "badge": "Con sombrilla y cascada",
+      "bestFor": "Jardines soleados donde se busca juego de barcos y sombra incluida",
+      "category": "Mesa sensorial con sombrilla",
+      "dimensions": "108 × 61 × 58 cm",
+      "material": "Polietileno rotomoldeado doble pared",
+      "sandCapacity": "11 L agua + 4,5 kg arena",
+      "ageRange": "18 meses a 5 años",
+      "priceRange": "95 € – 130 €",
+      "keySpecs": [
+        "Incluye sombrilla central desmontable y tapón de vaciado",
+        "Puentes moldeados para jugar con barquitos y coches",
+        "Tapa rígida protectora con gomas de sujeción"
+      ],
+      "pros": [
+        "Mayor altura (58 cm) y tapón de drenaje muy práctico",
+        "Más temática de circuitos y cascadas que la Keter"
+      ],
+      "cons": [
+        "Cuesta casi el doble y ocupa más ancho en balcones pequeños",
+        "Su tapa no es tan plana para usarla como mesa de dibujo"
+      ],
+      "analysis": "Si comparas la Keter con la Step2 Cascading Cove, la elección es clara: elige Step2 si tienes jardín soleado y quieres tapón de drenaje, sombrilla y juego de barcos; elige la Keter si priorizas ahorrar espacio en terraza, gastar menos dinero y contar con una mesa plana de dibujo cuando está cerrada.",
+      "queryES": "Step2 Cascading Cove mesa agua arena",
+      "queryUS": "Step2 Cascading Cove Sand and Water Table"
+    }
+  ],
+  "sections": [
+    {
+      "id": "capacidad-depositos-y-tapas",
+      "heading": "Dos depósitos de 15 litros y tapas planas: cómo se usan en el día a día",
+      "level": 2,
+      "paragraphs": [
+        "Con 79 cm de largo y 56 cm de ancho, la Keter Sand & Water Play Table aprovecha prácticamente toda su planta superior mediante dos cubetas rectangulares profundas de 15 litros cada una. Eso permite que dos niños jueguen uno frente a otro o lado a lado sin pelearse por el espacio.",
+        "Cada depósito tiene su propia tapa rígida encajable. Puedes destapar solo un lado para jugar con arena cinética o agua tibia mientras el otro permanece cerrado como bandeja de apoyo para los vasos, o cerrar ambas tapas para transformar el conjunto en una mesa infantil estable."
+      ],
+      "bullets": [
+        "Capacidad real de arena en un depósito: unos 15 a 20 kg (menos de un saco estándar de 25 kg).",
+        "Peso ligera (4,5 kg vacía): un adulto la mueve de la terraza al salón con una sola mano.",
+        "Patas anchas con buena base de apoyo que no se hunden en césped seco."
+      ]
+    },
+    {
+      "id": "resina-keter-vs-plastico-fino",
+      "heading": "Resistencia de la resina Keter frente al sol, lluvia y heladas",
+      "level": 2,
+      "paragraphs": [
+        "Quien conoce los arcones y casetas de jardín Keter sabe que su polipropileno inyectado aguanta años a la intemperie sin volverse quebradizo. En esta mesa infantil utilizan esa misma resina estabilizada frente a rayos UV en tonos azul, verde y crema suaves.",
+        "No tiene tornillos metálicos expuestos que puedan oxidarse ni pegatinas de papel que se despeguen al primer manguerazo. Toda la estructura se encaja a presión durante el montaje en apenas diez minutos."
+      ],
+      "table": {
+        "caption": "Ficha técnica de la Keter Sand & Water Play Table",
+        "headers": [
+          "Especificación",
+          "Detalle"
+        ],
+        "rows": [
+          [
+            "Dimensiones totales",
+            "79 × 56 × 50 cm"
+          ],
+          [
+            "Capacidad",
+            "2 depósitos de 15 L cada uno"
+          ],
+          [
+            "Material",
+            "Resina polipropileno anti-UV"
+          ],
+          [
+            "Accesorios incluidos",
+            "7 piezas (vasos, moldes y embudos)"
+          ],
+          [
+            "Tapón de drenaje",
+            "No (se vacía volcando o con sifón)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "vaciado-y-limpieza-sin-tapon",
+      "heading": "El punto débil a tener en cuenta: cómo vaciar el agua sin tapón",
+      "level": 2,
+      "paragraphs": [
+        "El único detalle mejorable de la Keter frente a rivales más caras como Step2 es que no trae un tapón de desagüe en el fondo de la cubeta de agua. En un jardín con césped no supone ningún problema porque basta con inclinar la mesa ligera (pesa solo 4,5 kg) para vaciarla.",
+        "En cambio, si tienes el otro depósito lleno con 15 kg de arena y estás en un balcón pequeño sin desagüe, inclinar toda la mesa resulta incómodo. En ese entorno, lo más limpio es sacar el agua con una jarra o con una bomba manual de sifón hacia un cubo."
+      ],
+      "callout": {
+        "label": "Uso todo el año",
+        "text": "Gracias a sus tapas planas y dimensiones compactas, en otoño e invierno puedes vaciarla, limpiarla con vinagre y meterla dentro de casa como mesa de plastilina, piezas de construcción o juego sensorial seco."
+      }
+    },
+    {
+      "id": "para-que-edades-resulta-comoda",
+      "heading": "Ergonomía y edades reales de aprovechamiento",
+      "level": 2,
+      "paragraphs": [
+        "Con 50 cm de altura total, la mesa queda justo a la cintura de un niño de 2 a 4 años, permitiéndole jugar cómodamente de pie sin encorvarse ni necesitar taburete. Los bebés de 15 a 18 meses que ya caminan estables también llegan bien al borde apoyando las manos.",
+        "A partir de los 5 o 6 años, los niños suelen preferir usarla sentados en sillas infantiles bajas con las tapas puestas para dibujar o jugar con arena cinética, ya que de pie les queda algo baja para excavar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Te conviene la Keter Sand & Water Play Table?",
+    "paragraphs": [
+      "Si buscas una mesa sensorial de precio contenido (alrededor de 60–70 euros), fácil de guardar o meter en casa en invierno y que además haga las veces de mesita plana de actividades, la Keter Sand & Water Play Table es una de las opciones más inteligentes del mercado.",
+      "Solo te recomendaría pagar más por la Step2 Cascading Cove si necesitas sombrilla integrada, mayor altura (58 cm) y tapón de drenaje para vaciar el agua cada tarde en el jardín."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos kilos de arena caben en la Keter Sand & Water Play Table?",
+      "answer": "Cada depósito tiene 15 litros de capacidad. Si llenas uno de ellos con arena de sílice hasta tres cuartos de altura, necesitarás alrededor de 15 a 18 kg (menos de un saco de 25 kg)."
+    },
+    {
+      "question": "¿Las tapas aguantan lluvia sin que entre agua dentro?",
+      "answer": "Las tapas encajan bien sobre el borde para frenar lluvia ligera, polvo y hojas, aunque en tormentas fuertes conviene colocarla bajo techo o añadir una funda ajustada."
+    },
+    {
+      "question": "¿Es difícil montarla?",
+      "answer": "No, las patas y refuerzos encajan a presión en unos 10 minutos sin necesidad de herramientas complejas."
+    },
+    {
+      "question": "¿Se puede usar en interior como mesa normal?",
+      "answer": "Sí, al colocar sus dos tapas planas queda una superficie estable perfecta para pintar, hacer puzles o jugar con plastilina en la habitación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-agua-arena-infantiles",
+    "mejores-mesas-sensoriales-montessori-madera",
+    "step2-cascading-cove-mesa-agua-arena",
+    "aquaplay-mountain-lake-1542-circuito-agua"
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": 220,
+  "slug": "espuma-sensorial-segura-bebes-mesa-actividades",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mesas-sensoriales-agua-arena",
+  "title": "Cómo hacer espuma sensorial segura (aquafaba y jabón)",
+  "metaDescription": "Recetas rápidas de espuma de colores apta para la etapa oral (con agua de garbanzos/aquafaba) y espuma de baño suave para tardes de calor en la terraza.",
+  "primaryKeyword": "cómo hacer espuma sensorial segura para bebés",
+  "secondaryKeywords": [
+    "espuma comestible juegos bebes",
+    "aquafaba sensorial montessori",
+    "lavado juguetes espuma ninos"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"cómo hacer espuma sensorial segura para bebés\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "6 min",
+  "wordCount": 718,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para bebés en etapa oral (8 a 24 meses) que se llevan las manos a la boca, la espuma sensorial más segura se prepara batiendo el líquido de un bote de garbanzos cocidos (aquafaba) con una pizca de crémor tártaro y colorante alimentario hasta punto de nieve. Para niños mayores de 2 años, puedes crear espuma abundante en la mesa sensorial batiendo agua tibia con jabón infantil sin sulfatos.",
+  "sections": [
+    {
+      "id": "receta-aquafaba-comestible-bebes",
+      "heading": "Receta de espuma comestible con aquafaba para bebés (etapa oral)",
+      "level": 2,
+      "paragraphs": [
+        "El aquafaba es simplemente el agua de cocción de un tarro de garbanzos sin sal añadida (o bajos en sodio). Al batirlo con varillas eléctricas durante tres o cuatro minutos, sus proteínas vegetales atrapan aire y forman una espuma blanca densa, idéntica al merengue, pero 100 % comestible y sin huevo crudo.",
+        "Añade un cuarto de cucharadita de crémor tártaro (o unas gotas de zumo de limón) para estabilizarla y dos gotas de colorante alimentario líquido antes de volcarla en la cubeta de la mesa sensorial o en una bandeja baja."
+      ],
+      "table": {
+        "caption": "Comparativa de espumas sensoriales según la edad del niño",
+        "headers": [
+          "Tipo de espuma",
+          "Ingredientes base",
+          "Apta si se chupa",
+          "Duración en mesa"
+        ],
+        "rows": [
+          [
+            "Aquafaba (agua de garbanzos)",
+            "Aquafaba + limón/crémor + colorante",
+            "Sí (100 % comestible)",
+            "30 – 45 minutos"
+          ],
+          [
+            "Espuma de jabón suave",
+            "Agua tibia + gel bebé sin sulfatos",
+            "No (desde 2+ años)",
+            "45 – 60 minutos"
+          ],
+          [
+            "Espuma de afeitar clásica",
+            "Aerosol cosmético",
+            "No (irrita ojos y piel)",
+            "No recomendada en bebés"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "receta-espuma-jabon-ninos-mayores",
+      "heading": "Espuma de jabón abundante para tardes de calor (2 a 6 años)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el niño ya ha superado la fase de llevarse todo a la boca, la espuma de jabón dura más tiempo y permite montar estaciones de lavado de juguetes muy divertidas en el patio.",
+        "Mezcla en un bol grande medio vaso de agua tibia con dos cucharadas de champú o gel de baño infantil que no pique en los ojos y bate con batidora de mano hasta obtener una montaña firme. Vuelca la espuma en una cubeta de la mesa sensorial y deja agua limpia en la otra para aclarar.",
+        "Si añades un chorrito mínimo de glicerina vegetal (disponible en farmacias), las burbujas ganan elasticidad y la espuma se mantiene esponjosa durante casi una hora completa incluso al aire libre."
+      ]
+    },
+    {
+      "id": "por-que-evitar-espuma-de-afeitar",
+      "heading": "Por qué evitar la espuma de afeitar en bebés y pieles atópicas",
+      "level": 2,
+      "paragraphs": [
+        "En redes sociales abundan ideas de juegos sensoriales con espuma de afeitar de adulto, pero es una mala opción para menores de 3 años o niños con dermatitis atópica. Contiene perfumes sintéticos, propulsores y tensioactivos fuertes que resecan la piel e irritan los ojos si el niño se frota la cara.",
+        "Tanto el aquafaba como un gel syndet pediátrico ofrecen exactamente la misma textura esponjosa sin riesgos dermatológicos ni olores químicos intensos."
+      ],
+      "callout": {
+        "label": "Alergias alimentarias",
+        "text": "Si el bebé tiene alergia diagnosticada a las legumbres, evita el aquafaba de garbanzos y consulta alternativas sin alérgenos antes de probar recetas comestibles."
+      }
+    },
+    {
+      "id": "actividades-con-espuma-en-mesa",
+      "heading": "Cinco juegos fáciles con espuma en la mesa sensorial",
+      "level": 2,
+      "paragraphs": [
+        "La espuma cambia el comportamiento habitual de los objetos: esconde figuras debajo, permite dibujar trazos con los dedos y hace que los juguetes floten o resbalen de forma distinta que en el agua.",
+        "Prepara dos espumas de colores distintos (por ejemplo azul y amarillo) para que descubran al mezclarlas con cucharas de madera cómo aparece el verde."
+      ],
+      "bullets": [
+        "Rescate de animales: esconde dinosaurios o animales marinos bajo una montaña de espuma para buscarlos con pinzas.",
+        "Estación de lavado: mancha coches de juguete en arena húmeda y lávalos en la mesa de espuma.",
+        "Heladería sensorial: ofrece cucuruchos de plástico, cucharas de helado y colorante comestible."
+      ]
+    },
+    {
+      "id": "limpieza-rapida-en-terraza",
+      "heading": "Cómo limpiar la mesa y el patio al terminar",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la harina o el slime, la espuma sensorial se elimina en segundos. En la terraza o el jardín basta con darle un manguerazo suave a la mesa sensorial y a las figuras usadas.",
+        "Si juegas con aquafaba, aclara bien la cubeta y las herramientas el mismo día para que no queden restos orgánicos al sol que puedan fermentar al día siguiente.",
+        "Seca después las cubetas boca abajo sobre una toalla o césped limpio para que queden listas para la siguiente sesión de agua, arena o espuma."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Bandeja / Mesa Sensorial con Cubetas Extraíbles (Tipo Flisat o Smoby)",
+      "badge": "Limpieza en 1 minuto",
+      "bestFor": "Vaciar y aclarar la espuma directamente en el fregadero o con manguera",
+      "category": "Mesa sensorial",
+      "dimensions": "83 × 58 × 48 cm",
+      "material": "Madera / cubetas PP",
+      "sandCapacity": "2 cubetas",
+      "ageRange": "18 meses a 6 años",
+      "priceRange": "55 € – 85 €",
+      "keySpecs": [
+        "Cubetas independientes fáciles de desmontar",
+        "Altura ideal para bebés de pie"
+      ],
+      "pros": [
+        "Separa espuma en una cubeta y agua de aclarado en otra",
+        "Se lava bajo el grifo sin mover toda la mesa"
+      ],
+      "cons": [
+        "En modelos de madera hay que secar salpicaduras tras jugar"
+      ],
+      "analysis": "Contar con dos cubetas independientes agiliza muchísimo las sesiones de espuma sensorial, permitiendo tener espuma en un lado y agua limpia en el otro.",
+      "queryES": "mesa sensorial infantil dos cubetas madera",
+      "queryUS": "kids sensory table with removable bins"
+    },
+    {
+      "name": "Pack Colorantes Alimentarios Líquidos Seguros (6 colores)",
+      "badge": "Apto etapa oral",
+      "bestFor": "Teñir aquafaba o agua de juego sin toxicidad",
+      "category": "Accesorios sensoriales",
+      "dimensions": "Botes de 10–30 ml",
+      "material": "Colorante alimentario",
+      "sandCapacity": "N/A",
+      "ageRange": "Todas las edades",
+      "priceRange": "8 € – 14 €",
+      "keySpecs": [
+        "Grado alimentario seguro si el bebé chupa sus manos",
+        "Colores primarios fáciles de mezclar"
+      ],
+      "pros": [
+        "Bastan 2 gotas para teñir toda una cubeta de espuma",
+        "Se lava fácilmente de la piel con agua"
+      ],
+      "cons": [
+        "Puede teñir ligeramente ropa muy clara si cae concentrado"
+      ],
+      "analysis": "Los colorantes alimentarios líquidos son el complemento más seguro y económico para dar vida visual a la espuma de aquafaba.",
+      "queryES": "colorantes alimentarios liquidos seguros reposteria",
+      "queryUS": "food grade liquid food coloring kids sensory"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto aguanta la espuma de aquafaba sin bajarse?",
+      "answer": "Al sol directo empieza a perder volumen a los 25–30 minutos; a la sombra y con una pizca de crémor tártaro o limón aguanta firme hasta 45 minutos."
+    },
+    {
+      "question": "¿Mancha la ropa el colorante alimentario en la espuma?",
+      "answer": "En poca cantidad (2–3 gotas por bol) suele salir en el lavado normal, pero conviene jugar en pañal, bañador o con un babero impermeable de manga larga."
+    },
+    {
+      "question": "¿Se puede guardar la espuma sobrante de un día para otro?",
+      "answer": "No es recomendable. La de aquafaba es un producto alimenticio perecedero y la de jabón pierde el aire y vuelve a quedar líquida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-agua-arena-infantiles",
+    "mejores-mesas-sensoriales-montessori-madera",
+    "step2-cascading-cove-mesa-agua-arena",
+    "aquaplay-mountain-lake-1542-circuito-agua"
+  ]
+}

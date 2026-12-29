@@ -1,0 +1,165 @@
+{
+  "id": 125,
+  "slug": "que-hacer-excrementos-gato-pajaro-arenero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cubiertas-fundas-proteccion-arenero",
+  "title": "Excrementos de gato o pájaro en el arenero: qué hacer",
+  "metaDescription": "Cómo evaluar si basta retirar una zona amplia con pala y guantes (ave puntual) o si conviene sustituir toda la arena y lavar el marco por completo.",
+  "primaryKeyword": "qué hacer si un gato defeca en el arenero infantil",
+  "secondaryKeywords": [
+    "contaminacion arenero gato",
+    "desinfectar marco arenero",
+    "cuanto retirar arena sucia"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"qué hacer si un gato defeca en el arenero infantil\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "6 min",
+  "wordCount": 901,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si un pájaro ensucia la superficie de forma puntual, retira con guantes y pala un radio de 20 cm alrededor y deja airear la arena al sol. Si un gato ha defecado o enterrado restos en el arenero, es recomendable vaciar y desechar toda la arena afectada, lavar el marco con agua y lejía diluida o jabón desinfectante y reponer sílice limpia.",
+  "sections": [
+    {
+      "id": "diferencia-riesgo-gato-vs-ave",
+      "heading": "Por qué no es lo mismo un excremento de pájaro que uno de gato",
+      "level": 2,
+      "paragraphs": [
+        "Encontrarse un resto animal en el arenero genera alarma inmediata, pero el nivel de riesgo sanitario es muy distinto según el visitante. Un gorrión o una paloma dejan un excremento superficial localizado que no entierra patógenos en profundidad.",
+        "Los gatos, en cambio, escarban para enterrar heces y orina en las capas medias y profundas de la sílice. Sus excrementos pueden contener parásitos resistentes como Toxoplasma gondii y huevos de Toxocara cati, capaces de sobrevivir meses en arena húmeda y resistir desinfectantes domésticos suaves."
+      ],
+      "bullets": [
+        "Ave puntual en superficie: contaminación local visible y fácil de aislar.",
+        "Gato (heces u orina enterrada): contaminación invisible dispersa por todo el volumen al cavar.",
+        "Riesgo extra en niños pequeños de 1 a 3 años que se llevan las manos sucias a la boca."
+      ]
+    },
+    {
+      "id": "tabla-protocolo-actuacion",
+      "heading": "Protocolo de actuación según el tipo de contaminación",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tirar media tonelada de arena o, por el contrario, quedarte corto con una simple recogida superficial, consulta esta guía práctica de decisión."
+      ],
+      "table": {
+        "caption": "Guía de respuesta rápida ante excrementos en el arenero",
+        "headers": [
+          "Situación detectada",
+          "Acción recomendada",
+          "Limpieza del marco / tapa"
+        ],
+        "rows": [
+          [
+            "Excremento seco de ave en superficie",
+            "Retirar un radio de 20 cm y 8 cm de fondo con pala",
+            "Limpiar borde si está manchado"
+          ],
+          [
+            "1 deposición reciente de gato sin remover",
+            "Retirar cubo entero alrededor (40×40 cm) o vaciar todo si hay bebés",
+            "Lavar marco y juguetes con agua y jabón"
+          ],
+          [
+            "Olor a orina de gato o varias deposiciones",
+            "Vaciar y sustituir el 100 % de la arena",
+            "Desinfectar marco, malla base y juguetes"
+          ],
+          [
+            "Arenero abandonado abierto meses",
+            "Renovación total de arena y malla geotextil",
+            "Lijado/limpieza profunda y cubierta nueva"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-vaciar-y-desinfectar-marco",
+      "heading": "Pasos para vaciar, desinfectar el marco y renovar sin riesgos",
+      "level": 2,
+      "paragraphs": [
+        "Si decides sustituir toda la arena tras la visita de un gato callejero, ponte guantes desechables y mascarilla para no inhalar polvo seco al palear. Mete la arena contaminada en bolsas resistentes de escombro y llévala al punto limpio o contenedor autorizado según tu municipio.",
+        "Una vez vacía la caja, retira la malla geotextil antigua si está rasgada o impregnada de orina. Lava las paredes de plástico o madera y todos los cubos y palas con agua caliente y detergente, aplicando después una solución desinfectante aclarada con abundante agua limpia."
+      ],
+      "callout": {
+        "label": "Por qué no sirve rociar lejía sobre la arena",
+        "text": "Echar lejía o vinagre encima de la arena sucia no esteriliza los quistes de parásitos en profundidad y deja residuos químicos irritantes para la piel y los ojos de los niños."
+      }
+    },
+    {
+      "id": "prevencion-definitiva-funda-tapa",
+      "heading": "Cómo evitar que vuelvan a entrar gatos y pájaros",
+      "level": 2,
+      "paragraphs": [
+        "Los repelentes naturales como cáscaras de naranja o pimienta pierden efecto en dos días con el rocío de la mañana. La única barrera 100 % fiable es física: cerrar el arenero cada tarde sin excepción.",
+        "En modelos de madera sin tapa abatible, instala una funda impermeable Oxford 600D con cordón elástico perimetral y hebillas de clic en las patas para que los gatos no puedan colarse por debajo ni rasgar telas finas al intentar escarbar."
+      ],
+      "bullets": [
+        "Evita mallas de sombreo sueltas: si ceden por el centro, los gatos duermen encima o hacen agujeros.",
+        "Coloca un soporte central (como un cubo invertido) bajo la funda para crear caída y evitar charcos."
+      ]
+    },
+    {
+      "id": "higiene-despues-de-jugar",
+      "heading": "Hábitos básicos de higiene infantil al salir del arenero",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un arenero bien cubierto, acostumbra a los niños a lavarse las manos con agua y jabón nada más terminar de jugar y antes de comer cualquier merienda. Mantener las uñas cortas y evitar comer dentro de la caja reduce prácticamente a cero cualquier riesgo sanitario."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Funda Impermeable para Arenero Oxford 600D con Cordón y Hebillas (120×120 / 150×150 cm)",
+      "badge": "Barrera antigatos",
+      "bestFor": "Sellar por completo areneros de madera cuadrados frente a gatos, aves y lluvia",
+      "category": "Fundas protectoras",
+      "dimensions": "125 × 125 × 20 cm (varias tallas)",
+      "material": "Tejido Oxford 600D con revestimiento PU anti-UV",
+      "sandCapacity": "N/A",
+      "ageRange": "Todas las edades",
+      "priceRange": "18 € – 28 €",
+      "keySpecs": [
+        "Tejido grueso resistente a uñas de gato y viento fuerte",
+        "Cordón elástico perimetral con cierre de bloqueo",
+        "Costuras selladas impermeables frente a lluvia",
+        "Asas laterales para poner y quitar en 20 segundos"
+      ],
+      "pros": [
+        "Impide físicamente el acceso nocturno de gatos y pájaros",
+        "No se rasga como las lonas azules finas de rafia"
+      ],
+      "cons": [
+        "En días de lluvia intensa conviene poner un objeto en el centro para evitar bolsas de agua"
+      ],
+      "analysis": "La única forma de no volver a vaciar un arenero por culpa de gatos vecinos es cerrar el perímetro cada noche. Una funda Oxford 600D ajustada con cordón y hebillas aguanta años a la intemperie y evita que los animales detecten la arena.",
+      "queryES": "funda impermeable arenero oxford 600d 120x120",
+      "queryUS": "heavy duty sandbox cover waterproof 600d"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El sol fuerte mata los parásitos de gato en la arena?",
+      "answer": "La radiación UV ayuda a reducir bacterias superficiales, pero los ooquistes de Toxoplasma enterrados en arena húmeda pueden sobrevivir semanas o meses incluso en verano."
+    },
+    {
+      "question": "¿Cada cuánto tiempo conviene cambiar toda la arena por higiene?",
+      "answer": "Si el arenero se tapa siempre tras jugar, basta con renovar por completo cada 18–24 meses, reponiendo un saco cada primavera."
+    },
+    {
+      "question": "¿Los areneros con techo regulable evitan la entrada de gatos?",
+      "answer": "Sí, siempre que bajes el techo hasta apoyar completamente sobre el borde de la caja al terminar de jugar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-cubiertas-impermeables-arenero",
+    "mejores-mallas-geotextiles-base-arenero",
+    "funda-impermeable-arenero-oxford-600d-120x120",
+    "funda-impermeable-arenero-150x150-heavy-duty"
+  ]
+}

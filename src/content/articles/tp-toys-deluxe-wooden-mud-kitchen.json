@@ -1,0 +1,276 @@
+{
+  "id": 26,
+  "slug": "tp-toys-deluxe-wooden-mud-kitchen",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cocinitas-barro-zonas-juego",
+  "title": "TP Toys Deluxe Mud Kitchen con grifo: análisis",
+  "metaDescription": "Análisis de la cocinita de barro de madera tratada TP Toys Deluxe con depósito rellenable de agua funcional, horno con puerta y pizarra de recetas.",
+  "primaryKeyword": "TP Toys Deluxe Wooden Mud Kitchen",
+  "secondaryKeywords": [
+    "tp toys mud kitchen opiniones",
+    "cocinita barro grifo agua real",
+    "tp toys madera exterior"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): posicionar \"TP Toys Deluxe Wooden Mud Kitchen\" con análisis profundo de productos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "TP Toys Deluxe Wooden Mud Kitchen",
+    "Plum Discovery Mud Pie Kitchen",
+    "Outsunny Cocinita Barro Grifo"
+  ],
+  "sandboxSpecBadge": {
+    "material": "Madera FSC tratada a presión",
+    "dimensions": "95 × 40 × 89 cm",
+    "sandKg": "Depósito de agua + barro",
+    "ageRange": "3 – 7 años"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min",
+  "wordCount": 1284,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La TP Toys Deluxe Wooden Mud Kitchen es la cocinita de barro más equilibrada de Amazon para quienes buscan agua corriente real sin depender de una manguera fija. Su depósito superior rellenable alimenta un grifo funcional sobre el fregadero extraíble, y se completa con un horno inferior con puerta abatible, cuatro fogones pintados, pizarra de recetas y cazuelas de acero inoxidable. Construida en madera FSC tratada a presión, aguanta la intemperie mucho mejor que las cocinitas económicas de abeto, aunque su anchura de 95 cm resulta más justa para dos niños grandes que los 120 cm de la Plum Discovery.",
+  "comparisonTable": {
+    "caption": "TP Toys Deluxe Wooden Mud Kitchen frente a sus principales rivales en Amazon",
+    "headers": [
+      "Modelo",
+      "Medidas (cm)",
+      "Sistema de agua",
+      "Horno con puerta",
+      "Madera"
+    ],
+    "rows": [
+      [
+        "TP Toys Deluxe Mud Kitchen",
+        "95 × 40 × 89",
+        "Depósito rellenable + grifo",
+        "Sí (con bandeja)",
+        "FSC tratada a presión"
+      ],
+      [
+        "Plum Discovery Mud Pie",
+        "120 × 45 × 114",
+        "Fregadero extraíble (sin grifo)",
+        "No (estante abierto)",
+        "FSC tratada a presión"
+      ],
+      [
+        "Outsunny Cocinita Grifo",
+        "80 × 45 × 88",
+        "Depósito superior + grifo",
+        "No (estante abierto)",
+        "Abeto barnizado"
+      ],
+      [
+        "KidKraft Backyard Mud Kitchen",
+        "98 × 46 × 94",
+        "Fregadero extraíble (sin grifo)",
+        "No (estante abierto)",
+        "Cedro (Cunninghamia)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP Toys Deluxe Wooden Mud Kitchen (con Depósito y Grifo)",
+      "badge": "Modelo analizado",
+      "bestFor": "Niños de 3 a 7 años que adoran abrir el grifo real y hornear pasteles de barro en puerta cerrada",
+      "category": "Cocinita de barro con grifo autónomo",
+      "dimensions": "95 × 40 × 89 cm",
+      "material": "Madera certificada FSC tratada a presión",
+      "sandCapacity": "Fregadero extraíble + depósito superior de agua",
+      "ageRange": "3 a 7 años",
+      "priceRange": "135 € – 175 €",
+      "keySpecs": [
+        "Depósito superior rellenable con grifo de giro funcional sin manguera",
+        "Horno inferior con puerta abatible, ventana y bandeja extraíble",
+        "Cuatro fogones pintados con mandos giratorios y pizarra para menús",
+        "Incluye juego de ollas, sartén y batidor de acero inoxidable"
+      ],
+      "pros": [
+        "Grifo funcional con agua controlada (no inunda el jardín como una manguera)",
+        "Horno con puerta que añade juego simbólico frente a modelos abiertos",
+        "Madera tratada a presión robusta y apta para quedar fuera todo el año"
+      ],
+      "cons": [
+        "Con 95 cm de ancho es ideal para un niño; dos niños van algo justos",
+        "El depósito superior requiere rellenado periódico por un adulto o con regadera"
+      ],
+      "analysis": "La TP Toys Deluxe acierta de lleno en los dos detalles que más ilusionan a los niños en una cocina exterior: agua que sale de verdad por el grifo y un horno con puerta donde meter las tartas de barro. Al funcionar mediante un depósito superior rellenable por gravedad, los padres controlan exactamente cuánta agua se gasta en cada sesión y evitan el charco constante de una manguera abierta. Su estructura de madera FSC tratada a presión ofrece buena rigidez, las esquinas vienen biseladas y la pizarra superior permite apuntar el menú del día. Es una cocina compacta pero completísima que amortiza muy bien su precio medio.",
+      "queryES": "TP Toys Deluxe Wooden Mud Kitchen cocinita barro",
+      "queryUS": "TP Toys Deluxe Wooden Mud Kitchen"
+    },
+    {
+      "name": "Plum Discovery Mud Pie Kitchen",
+      "badge": "Rival más amplia",
+      "bestFor": "Dos hermanos que necesitan 120 cm de encimera y disfrutan pintando y plantando",
+      "category": "Cocinita de barro creativa FSC",
+      "dimensions": "120 × 45 × 114 cm",
+      "material": "Madera FSC tratada a presión",
+      "sandCapacity": "Fregadero extraíble + cuencos",
+      "ageRange": "3 a 8 años",
+      "priceRange": "155 € – 210 €",
+      "keySpecs": [
+        "Encimera amplia de 120 cm con fregadero plástico extraíble",
+        "Pantalla transparente superior para pintar con barro o témpera",
+        "Macetero elevado y campanas de viento de bambú",
+        "Utensilios y cuencos de acero inoxidable incluidos"
+      ],
+      "pros": [
+        "25 cm más ancha que la TP Toys para jugar dos niños cómodamente",
+        "Estación de pintura y jardinería integrada",
+        "Misma calidad de madera tratada para intemperie"
+      ],
+      "cons": [
+        "Carece de grifo con depósito de agua y de puerta de horno",
+        "Precio entre 20 y 40 € superior"
+      ],
+      "analysis": "La Plum Discovery es la competidora natural de la TP Toys Deluxe dentro de las marcas británicas de madera tratada FSC. Mientras TP Toys se centra en la experiencia clásica de cocina completa (grifo funcional + horno con puerta), Plum apuesta por el espacio de encimera y las actividades artísticas con su pantalla acrílica lavable y su macetero. Si tienes dos niños de edades cercanas y jardín amplio, los 120 cm de Plum se agradecen; si el protagonista juega solo o le fascina el grifo y el horno, TP Toys es más divertida.",
+      "queryES": "Plum Discovery Mud Pie Kitchen cocinita",
+      "queryUS": "Plum Discovery Mud Pie Kitchen"
+    },
+    {
+      "name": "Outsunny Cocinita de Barro con Depósito y Grifo",
+      "badge": "Alternativa económica",
+      "bestFor": "Presupuestos ajustados que también quieren depósito con grifo funcional",
+      "category": "Cocinita de barro económica",
+      "dimensions": "80 × 45 × 88 cm",
+      "material": "Madera de abeto con barniz al agua",
+      "sandCapacity": "Fregadero plástico + depósito superior",
+      "ageRange": "3 a 6 años",
+      "priceRange": "80 € – 110 €",
+      "keySpecs": [
+        "Depósito superior rellenable con grifo funcional",
+        "Dos fogones pintados y mandos giratorios",
+        "Estante inferior abierto para guardar cubos",
+        "Accesorios básicos de cocina incluidos"
+      ],
+      "pros": [
+        "Incluye sistema de depósito y grifo por unos 50–65 € menos",
+        "Tamaño contenido de 80 cm ideal para terrazas pequeñas",
+        "Montaje sencillo en menos de una hora"
+      ],
+      "cons": [
+        "No tiene horno con puerta ni pizarra superior",
+        "Madera de abeto menos resistente a la lluvia continua que la FSC tratada de TP Toys"
+      ],
+      "analysis": "La Outsunny replica el concepto de depósito de agua con grifo de la TP Toys Deluxe pero reduciendo dimensiones y costes. En lugar de madera tratada a presión y horno cerrado, utiliza abeto barnizado al agua y un estante inferior abierto, lo que la sitúa por debajo de los 100 € en muchas ofertas. Para patios cubiertos o uso de temporada estival cumple perfectamente, aunque a medio plazo los tableros de TP Toys soportan mejor la humedad del suelo y el trote intenso.",
+      "queryES": "Outsunny cocinita barro grifo madera",
+      "queryUS": "Outsunny wooden mud kitchen with faucet"
+    },
+    {
+      "name": "KidKraft Backyard Mud Kitchen",
+      "badge": "Alternativa en cedro",
+      "bestFor": "Quienes prefieren madera de cedro con estética cálida y ganchos amplios",
+      "category": "Cocinita de barro de cedro",
+      "dimensions": "98 × 46 × 94 cm",
+      "material": "Madera de cedro (Cunninghamia)",
+      "sandCapacity": "Fregadero extraíble + dos cubos de siembra",
+      "ageRange": "3 a 7 años",
+      "priceRange": "150 € – 195 €",
+      "keySpecs": [
+        "Madera de cedro con barniz protector suave al tacto",
+        "Fregadero amplio extraíble con grifo decorativo",
+        "Pizarra superior y dos macetitas de plástico laterales",
+        "Estante superior e inferior con gran capacidad"
+      ],
+      "pros": [
+        "Acabado de cedro muy cuidado y sin astillas",
+        "Buena profundidad de encimera (46 cm) para cacharros grandes",
+        "Instrucciones de montaje muy claras paso a paso"
+      ],
+      "cons": [
+        "El grifo es decorativo, sin depósito funcional de agua",
+        "Precio habitualmente algo más alto que la TP Toys Deluxe"
+      ],
+      "analysis": "La KidKraft Backyard Mud Kitchen compite en tamaño y precio con la TP Toys Deluxe, aportando la calidez estética del cedro. Sus acabados son impecables y trae una pizarra muy práctica junto a dos macetitas laterales, pero su grifo no dispensa agua real ni cuenta con horno cerrado. Si priorizas la estética del cedro en un porche, KidKraft es preciosa; si quieres funcionalidad real de agua y horno, gana TP Toys.",
+      "queryES": "KidKraft cocinita barro jardin madera",
+      "queryUS": "KidKraft Backyard Mud Kitchen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "deposito-grifo-funcional",
+      "heading": "Cómo funciona el depósito de agua con grifo de la TP Toys Deluxe",
+      "level": 2,
+      "paragraphs": [
+        "El gran argumento de venta de la TP Toys Deluxe frente a otras cocinitas de madera es su depósito superior rellenable. Se trata de un bidón plástico rígido alojado sobre el estante alto, conectado directamente a un grifo con llave de paso que cae sobre el fregadero extraíble.",
+        "Este sistema resuelve dos problemas clásicos: evita tener que tirar una manguera por todo el jardín (con el riesgo de que los niños la dejen abierta e inunden el césped) y ofrece la satisfacción real de abrir el grifo y ver salir el chorro para lavar hojas, piedras o hacer masa de barro."
+      ],
+      "callout": {
+        "label": "Mantenimiento del depósito de agua",
+        "text": "Vacía el agua sobrante del depósito al final de cada tarde si hace mucho calor y acláralo de vez en cuando con un poco de agua y vinagre blanco para evitar que se forme verdín interior."
+      }
+    },
+    {
+      "id": "horno-fogones-y-pizarra",
+      "heading": "Horno con puerta, 4 fogones y juego simbólico completo",
+      "level": 2,
+      "paragraphs": [
+        "Debajo de la zona de fogones, TP Toys ha integrado un compartimento cerrado que simula un horno real con puerta abatible, tirador y una ventana transparente para vigilar cómo se cuecen los pasteles de barro. Este detalle diferencia claramente al modelo Deluxe de las cocinitas básicas con estante abierto.",
+        "En la encimera incluye cuatro fogones pintados con mandos giratorios de madera que invitan a regular el fuego, mientras que en el panel superior luce una pizarra negra para escribir precios, ingredientes o el menú del restaurante con tizas normales."
+      ]
+    },
+    {
+      "id": "madera-fsc-y-dimensiones",
+      "heading": "Madera tratada a presión, medidas reales y edad ideal",
+      "level": 2,
+      "paragraphs": [
+        "La estructura está fabricada en madera certificada FSC tratada a presión contra la humedad y los hongos, preparada para permanecer en el jardín durante todo el año. Las medidas exteriores son 95 cm de ancho, 40 cm de fondo y 89 cm de altura total, con la encimera situada a unos 53 cm del suelo.",
+        "Es una altura ergonómica para niños de entre 3 y 7 años. Con 95 cm de anchura, un niño juega a sus anchas con todo el menaje desplegado; dos niños pequeños de 3 a 4 años también pueden compartirla, aunque si son mayores de 5 años estarán algo pegados entre el fregadero y los fogones."
+      ],
+      "bullets": [
+        "Incluye juego de ollas, sartén y batidor de acero inoxidable resistente a golpes y barro.",
+        "El fregadero de plástico se extrae en un segundo para tirar el agua sucia y limpiarlo.",
+        "Aporta una capa anual de protector al agua EN 71-3 si está expuesta a lluvia directa."
+      ]
+    },
+    {
+      "id": "montaje-y-consejos-uso",
+      "heading": "Montaje y trucos para alargar su vida útil",
+      "level": 2,
+      "paragraphs": [
+        "El montaje de la TP Toys Deluxe lleva alrededor de 60 a 90 minutos. Los tableros vienen bien mecanizados y el manual ilustrado guía paso a paso el ensamblaje del marco, la puerta del horno y el soporte del depósito. Un atornillador eléctrico agiliza mucho la tarea.",
+        "Como consejo práctico, colócala sobre una base drenante o losetas planas para que las patas no absorban agua estancada del riego del césped. Si la pones sobre tierra o grava, unos pequeños tacos de goma o baldosas bajo las cuatro esquinas evitarán humedad capilar en la madera."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: cuándo comprar la TP Toys Deluxe Wooden Mud Kitchen",
+    "paragraphs": [
+      "La TP Toys Deluxe Wooden Mud Kitchen es la opción más redonda en relación calidad-precio si buscas una cocinita de madera tratada para exterior que incluya agua corriente controlada y horno con puerta. Resulta mucho más sólida y completa que las alternativas económicas de abeto, y ocupa menos espacio que los modelos gigantes de 120 cm.",
+      "Solo te conviene elegir otro modelo si tienes dos niños mayores que necesitan más anchura de encimera junto a una estación de pintura (Plum Discovery Mud Pie Kitchen) o si tu presupuesto máximo ronda los 90 € (Outsunny con depósito y grifo).",
+      "Si la añades al carrito, recuerda comprar una caja de tizas gruesas de colores para estrenar la pizarra superior y unas palitas de jardín para recolectar tierra y hojas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El grifo de la TP Toys Deluxe necesita conectarse a una manguera?",
+      "answer": "No. Funciona de forma autónoma mediante un depósito superior rellenable que dispensa el agua por gravedad al girar el grifo. Así controlas el consumo de agua y puedes colocar la cocinita en cualquier rincón del jardín."
+    },
+    {
+      "question": "¿La madera viene tratada para dejarla al aire libre en invierno?",
+      "answer": "Sí, es madera FSC tratada a presión contra la podredumbre por humedad. Para mantenerla bonita durante muchos años, basta con aplicar un protector al agua para madera exterior una vez al año y elevar ligeramente las patas si está sobre césped muy húmedo."
+    },
+    {
+      "question": "¿Incluye ollas y utensilios?",
+      "answer": "Sí, viene equipada con un juego de iniciación en acero inoxidable (cazuela, sartén y utensilio mezclador) además del fregadero extraíble y la bandeja del horno."
+    },
+    {
+      "question": "¿A partir de qué edad es recomendable?",
+      "answer": "Está recomendada a partir de los 3 años hasta los 7 años aproximadamente, aunque niños de 2 años y medio bajo supervisión ya alcanzan cómodamente la encimera de 53 cm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cocinitas-exterior-barro-mud-kitchen",
+    "mejores-mesas-picnic-infantiles-arenero-oculto",
+    "plum-discovery-mud-pie-kitchen-cocinita-barro",
+    "outsunny-cocinita-barro-deposito-grifo-madera"
+  ]
+}

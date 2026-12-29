@@ -1,0 +1,196 @@
+{
+  "id": 151,
+  "slug": "suelo-amortiguador-zona-juegos-altura-caida-hic",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cocinitas-barro-zonas-juego",
+  "title": "Suelos amortiguadores en casa: grosores y seguridad",
+  "metaDescription": "Cuándo basta el césped o una alfombra exterior y cuándo instalar losetas de caucho de 25–40 mm si combinas el arenero con tobogán o torre de juegos.",
+  "primaryKeyword": "suelo amortiguador parque infantil casa HIC",
+  "secondaryKeywords": [
+    "grosor losetas caucho ninos",
+    "amortiguacion parque jardin",
+    "seguridad suelo infantil"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"suelo amortiguador parque infantil casa HIC\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "7 min",
+  "wordCount": 1198,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu zona de juegos incluye solo un arenero o una cocinita al nivel del suelo, basta con césped natural o una alfombra exterior drenante. En cambio, si combinas el arenero con un tobogán, columpio o torre elevada, necesitas un suelo amortiguador certificado según altura crítica de caída (HIC): losetas de caucho de 25–40 mm sobre suelo duro o 20–30 cm de arena suelta.",
+  "sections": [
+    {
+      "id": "que-es-hic-y-cuando-hace-falta",
+      "heading": "Qué es la altura crítica de caída (HIC) y cuándo necesitas caucho de verdad",
+      "level": 2,
+      "paragraphs": [
+        "En seguridad infantil europea (norma EN 1177), el índice HIC mide la capacidad de un pavimento para absorber el impacto de la cabeza de un niño en una caída y evitar lesiones graves. No se elige el grosor del suelo a ojo, sino en función de la altura máxima desde la que el niño puede caer en el juego.",
+        "Para juegos a ras de suelo como un arenero bajo, una mesa sensorial o una cocinita de barro, la altura de caída es inferior a 60 cm y no hace falta invertir en pavimento técnico. El problema aparece cuando integras el arenero debajo de una torre de madera con tobogán o columpio sobre una terraza de hormigón o baldosas."
+      ],
+      "bullets": [
+        "Altura de caída < 60 cm (arenero, cocinita): césped, tierra compacta o alfombra exterior.",
+        "Altura de caída 1,0 – 1,5 m (tobogán mediano, balancín): loseta de caucho de 30–40 mm sobre solera rígida.",
+        "Altura de caída > 1,5 m (torre alta, columpio): caucho de 45–50 mm o cama profunda de arena/corteza de 30 cm."
+      ]
+    },
+    {
+      "id": "tabla-grosores-caucho-y-materiales",
+      "heading": "Tabla de grosores recomendados según superficie y altura del juego",
+      "level": 2,
+      "paragraphs": [
+        "Las losetas de caucho reciclado SBR tienen en su parte inferior una estructura alveolar o de tacos diseñada específicamente para deformarse al recibir un impacto. Elegir una loseta demasiado fina (como las de gimnasio de 10 o 15 mm) sobre hormigón apenas amortigua una caída desde un tobogán."
+      ],
+      "table": {
+        "caption": "Guía orientativa de espesores según altura crítica de caída (HIC)",
+        "headers": [
+          "Material del suelo",
+          "Espesor mínimo",
+          "Altura caída cubierta aprox.",
+          "Base recomendada"
+        ],
+        "rows": [
+          [
+            "Loseta goma EVA puzzle",
+            "10 – 14 mm",
+            "Solo confort térmico (< 0,6 m)",
+            "Terraza, interior o porche"
+          ],
+          [
+            "Loseta caucho SBR estándar",
+            "25 mm",
+            "Hasta 0,9 – 1,0 m",
+            "Hormigón o baldosa nivelada"
+          ],
+          [
+            "Loseta caucho SBR gruesa",
+            "40 mm",
+            "Hasta 1,3 – 1,5 m",
+            "Hormigón, baldosa o grava compacta"
+          ],
+          [
+            "Arena lavada / corteza suelta",
+            "250 – 300 mm",
+            "Hasta 2,0 – 3,0 m",
+            "Geotextil + drenaje en jardín"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "losetas-caucho-vs-cesped-artificial",
+      "heading": "Losetas de caucho vs. césped artificial con base amortiguadora",
+      "level": 2,
+      "paragraphs": [
+        "Muchos padres prefieren el aspecto verde del césped artificial frente al caucho rojo o negro típico de parque público. Si lo colocas directamente sobre baldosas de terraza, el césped por sí solo amortigua muy poco porque apenas tiene 20 o 30 mm de pelo blando.",
+        "Para lograr seguridad real con estética verde, se instala debajo una base técnica de espuma drenante (shock pad) de 20 a 30 mm antes de extender el rollo de césped. Es una solución más cara, pero mucho más fresca al sol que el caucho oscuro y facilísima de limpiar."
+      ],
+      "callout": {
+        "label": "Cuidado con el calor en verano",
+        "text": "Las losetas de caucho negro o rojo oscuro alcanzan temperaturas muy altas a pleno sol en julio y agosto, pudiendo quemar los pies descalzos. Si la zona no tiene sombra, elige tonos claros, césped con shock pad o usa calzado."
+      }
+    },
+    {
+      "id": "instalacion-sobre-tierra-o-terraza",
+      "heading": "Cómo instalar losetas de caucho sin que se levanten los bordes",
+      "level": 2,
+      "paragraphs": [
+        "Sobre una terraza de hormigón o gres plano, las losetas de caucho de 50×50 cm con tetones laterales encajan entre sí con bastante peso propio, aunque conviene cerrar el perímetro con perfiles en rampa biselados para que los niños no tropiecen al correr hacia el arenero.",
+        "Nunca coloques losetas de caucho directamente sobre tierra blanda o césped sin compactar: al llover, el terreno cede de forma irregular y las juntas se hunden creando escalones peligrosos. Si van en jardín, prepara primero una cama nivelada de grava fina compactada cubierta con malla geotextil."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-arena-entre-juntas",
+      "heading": "Limpieza de juntas y convivencia con la arena del arenero",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el suelo amortiguador rodea un arenero, la arena suelta acaba colándose por las ranuras entre losetas. Barrer en seco con un cepillo de cerdas duras y pasar la manguera una vez al mes mantiene los canales inferiores de drenaje despejados.",
+        "Si utilizas losetas porosas de caucho SBR, verifica también que no queden charcos estancados debajo en terrazas con poca pendiente; su base acanalada está pensada precisamente para conducir el agua hacia el desagüe."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Losetas de Caucho Amortiguadoras para Parque Infantil 50×50 cm (25–40 mm)",
+      "badge": "Certificación HIC real",
+      "bestFor": "Proteger caídas bajo toboganes, torres de madera o columpios sobre suelo duro",
+      "category": "Pavimento de seguridad exterior",
+      "dimensions": "50 × 50 cm (grosor 25 mm o 40 mm)",
+      "material": "Gránulo de caucho reciclado SBR permeable",
+      "sandCapacity": "Drenaje inferior acanalado antideslizante",
+      "ageRange": "Todas las edades",
+      "priceRange": "12 € – 20 € por loseta (4 uds/m²)",
+      "keySpecs": [
+        "Certificadas según norma EN 1177 de absorción de impactos",
+        "Base acanalada para evacuar agua de lluvia sin encharcar",
+        "Antideslizantes incluso mojadas"
+      ],
+      "pros": [
+        "Protección real frente a golpes en patios de hormigón o baldosa",
+        "Instalación modular que puedes ampliar o desmontar"
+      ],
+      "cons": [
+        "Pesan entre 4 y 7 kg cada loseta; en zonas grandes encarecen el envío"
+      ],
+      "analysis": "Si has montado una torre con arenero abajo y tobogán sobre terraza o patio pavimentado, las losetas de caucho SBR de 25 a 40 mm son la única garantía real de amortiguación certificada frente a caídas.",
+      "queryES": "losetas caucho parque infantil 50x50 40mm",
+      "queryUS": "rubber playground tiles outdoor 1.5 inch safety"
+    },
+    {
+      "name": "Alfombra Exterior / Losetas Drenantes EVA para Zona de Juegos",
+      "badge": "Confort en terraza",
+      "bestFor": "Aislar rodillas del suelo duro alrededor de cocinitas, mesas y conchas",
+      "category": "Suelo blando de confort",
+      "dimensions": "Pack 4–9 losetas (60×60 cm)",
+      "material": "Espuma EVA de alta densidad o PVC drenante",
+      "sandCapacity": "Superficie lavable con manguera",
+      "ageRange": "6 meses a 5 años",
+      "priceRange": "22 € – 38 €",
+      "keySpecs": [
+        "Aísla del frío y del calor de las baldosas de terraza",
+        "Ligeras y fáciles de recoger en segundos",
+        "Superficie antideslizante suave para bebés que gatean"
+      ],
+      "pros": [
+        "Muy económica para delimitar el rincón de juego sin obras",
+        "Comodísima para bebés que pasan tiempo sentados o de rodillas"
+      ],
+      "cons": [
+        "No sustituye al caucho grueso si hay toboganes altos"
+      ],
+      "analysis": "Cuando no hay juegos en altura y solo quieres que un bebé no se pele las rodillas sobre el gres del patio mientras juega en su cocinita o concha, unas losetas drenantes ligeras resuelven el problema por poco dinero.",
+      "queryES": "losetas suelo goma eva exterior jardin ninos",
+      "queryUS": "outdoor interlocking foam play mat patio"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito suelo de caucho si solo voy a poner un arenero de madera?",
+      "answer": "No. Un arenero tiene apenas 20–25 cm de altura de borde y la propia arena amortigua cualquier tropiezo interior. Basta con césped o una alfombra exterior si está en terraza."
+    },
+    {
+      "question": "¿Qué grosor de loseta necesito debajo de un tobogán de 1,20 metros?",
+      "answer": "Para una altura de caída de 1,20 m sobre suelo duro, elige losetas de caucho certificadas EN 1177 de al menos 35 a 40 mm de espesor en la zona de aterrizaje."
+    },
+    {
+      "question": "¿Las losetas de caucho dejan pasar el agua de lluvia?",
+      "answer": "Sí, están fabricadas con gránulo poroso prensado y canales inferiores de desagüe para que el agua filtre y corra hacia los sumideros sin formar charcos."
+    },
+    {
+      "question": "¿Sirve el césped artificial solo para amortiguar caídas desde columpios?",
+      "answer": "Si va pegado directamente sobre hormigón, no amortigua lo suficiente. Para ofrecer protección HIC debe llevar debajo una base elástica (shock pad) de 20 a 35 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cocinitas-exterior-barro-mud-kitchen",
+    "mejores-mesas-picnic-infantiles-arenero-oculto",
+    "plum-discovery-mud-pie-kitchen-cocinita-barro",
+    "tp-toys-deluxe-wooden-mud-kitchen"
+  ]
+}

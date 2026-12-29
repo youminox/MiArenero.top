@@ -1,0 +1,215 @@
+{
+  "id": 223,
+  "slug": "checklist-revision-primavera-arenero-jardin",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cubiertas-fundas-proteccion-arenero",
+  "title": "Checklist de primavera para poner a punto el arenero",
+  "metaDescription": "Lista paso a paso en 8 puntos: inspección de tornillería y astillas, lavado de cubierta, cribado profundo, reposición de sacos y revisión de toldo UV.",
+  "primaryKeyword": "puesta a punto primavera arenero infantil",
+  "secondaryKeywords": [
+    "mantenimiento primavera parque casa",
+    "preparar arenero verano",
+    "revisar madera tornillos arenero"
+  ],
+  "searchIntentSummary": "Intención informativa (Google Trends): resolver \"puesta a punto primavera arenero infantil\" con respuesta directa, tabla técnica, guía paso a paso y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "6 min",
+  "wordCount": 839,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para poner a punto el arenero en primavera, retira y lava la funda, criba la arena para eliminar hojas e insectos, revisa que no haya tornillos salientes ni astillas en la madera y aplica una mano de lasur al agua EN 71-3 si está reseca. Por último, repón uno o dos sacos de sílice lavada y comprueba el toldo UV.",
+  "sections": [
+    {
+      "id": "por-que-hacer-revision-anual",
+      "heading": "Por qué una hora de revisión en marzo ahorra sustos todo el verano",
+      "level": 2,
+      "paragraphs": [
+        "Tras cinco meses de heladas, lluvias y cambios bruscos de temperatura, la madera se contrae, algunos tornillos ceden medio milímetro y las lonas textiles acumulan polen o humedad. Sentar a un niño pequeño directamente sin revisar la estructura puede acabar en un rasguño con un tornillo flojo o una astilla en el borde.",
+        "Dedicar sesenta minutos un sábado soleado de marzo o abril deja la zona de juegos segura, higiénica y lista para aguantar hasta octubre sin sorpresas."
+      ]
+    },
+    {
+      "id": "tabla-checklist-8-puntos",
+      "heading": "Checklist completo en 8 puntos de seguridad e higiene",
+      "level": 2,
+      "paragraphs": [
+        "Sigue este orden lógico para no manchar dos veces lo que ya has limpiado. Primero revisa estructura y cubierta, y deja el cribado y la reposición de arena para el final:"
+      ],
+      "table": {
+        "caption": "Lista de revisión de primavera para areneros de jardín",
+        "headers": [
+          "Paso",
+          "Elemento a revisar",
+          "Qué buscar",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "1",
+            "Funda impermeable",
+            "Desgarros, moho, cordón roto",
+            "Lavar con manguera y jabón neutro"
+          ],
+          [
+            "2",
+            "Tornillería y bisagras",
+            "Cabezas salientes u óxido",
+            "Apretar y avellanar al ras"
+          ],
+          [
+            "3",
+            "Cantos de madera",
+            "Astillas o grietas abiertas",
+            "Lijado suave (grano 120)"
+          ],
+          [
+            "4",
+            "Protección madera",
+            "Color agrisado o madera porosa",
+            "Aplicar lasur al agua EN 71-3"
+          ],
+          [
+            "5",
+            "Base geotextil",
+            "Roturas o raíces entrando",
+            "Parchear con retal de malla"
+          ],
+          [
+            "6",
+            "Arena existente",
+            "Hojas, insectos o apelmazado",
+            "Rastrillar, cribar y airear al sol"
+          ],
+          [
+            "7",
+            "Nivel de arena",
+            "Menos de 10 cm de profundidad",
+            "Reponer 1 o 2 sacos de 25 kg"
+          ],
+          [
+            "8",
+            "Toldo / Manivela",
+            "Costuras sueltas o freno flojo",
+            "Engrasar guía y tensar lona"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "inspeccion-madera-y-tornillos",
+      "heading": "Revisión de madera, astillas, bisagras y tornillería",
+      "level": 2,
+      "paragraphs": [
+        "Pasa la mano con un guante fino por todo el perímetro superior donde los niños apoyan las palmas y las rodillas. Si notas fibras levantadas en tablas de abeto o pino, da dos pasadas con lija de grano medio (120) hasta dejar el canto suave.",
+        "Comprueba también las bisagras de los bancos abatibles y los tornillos de las esquinas: los ciclos de humedad y sequedad aflojan las roscas. Sustituye cualquier tornillo oxidado por uno de acero inoxidable de la misma longitud y asegúrate de que las cabezas quedan ligeramente hundidas en la madera."
+      ]
+    },
+    {
+      "id": "cribado-arena-y-reposicion",
+      "heading": "Cribado profundo, desinfección solar y reposición de sacos",
+      "level": 2,
+      "paragraphs": [
+        "Una vez reparada la caja, pasa un rastrillo fino por toda la arena para sacar hojas secas, semillas o restos de juguetes enterrados. Si quieres una limpieza más fina, usa un tamiz de jardinería o un colador grande metálico por zonas.",
+        "Deja el arenero destapado durante todo un fin de semana soleado mientras volteas la arena dos o tres veces: la radiación ultravioleta del sol higieniza de manera natural y evapora la humedad invernal. Si el nivel ha bajado por debajo de los 10 cm, añade uno o dos sacos nuevos de arena de sílice lavada de 25 kg."
+      ],
+      "callout": {
+        "label": "Seguridad en el barnizado",
+        "text": "Si aplicas lasur o aceite protector a la madera, comprueba en el bote que cumpla la norma EN 71-3 (seguridad de los juguetes) y espera 24–48 horas de secado completo antes de dejar jugar a los niños."
+      }
+    },
+    {
+      "id": "revision-toldo-y-juguetes",
+      "heading": "Puesta a punto del toldo UV, la funda y los juguetes",
+      "level": 2,
+      "paragraphs": [
+        "Antes de volver a montar el toldo textil, revisa que la tela no tenga desgarros en las esquinas donde tensan los postes. Si tu arenero lleva manivela (como el Gaspo Mickey), limpia el polvo de las guías y aplica una gota de lubricante seco de silicona para que suba y baje sin esfuerzo. Comprueba también que las cuerdas o velcros de fijación lateral mantienen su elasticidad para soportar brisas de verano.",
+        "Aprovecha también para revisar el cajón de los juguetes: tira cualquier cubo de plástico agrietado por el frío que pueda tener bordes cortantes y lava el resto en un barreño con agua tibia y jabón. Si tienes cubos de silicona o Green Toys, puedes meterlos en la bandeja superior del lavavajillas para dejarlos desinfectados antes del primer día de juego."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Lasur Protector Madera Exterior al Agua EN 71-3 (Transparente)",
+      "badge": "Seguro para niños",
+      "bestFor": "Renovar areneros y cocinitas de abeto o pino cada primavera",
+      "category": "Mantenimiento de madera",
+      "dimensions": "Bote de 750 ml o 2,5 L",
+      "material": "Lasur al agua sin disolventes tóxicos",
+      "sandCapacity": "Rinde para 1–2 areneros completos",
+      "ageRange": "Uso en mobiliario infantil",
+      "priceRange": "15 € – 24 €",
+      "keySpecs": [
+        "Certificado EN 71-3 apto para juguetes y contacto infantil",
+        "Filtro UV que frena el agrisado y las grietas por el sol",
+        "Transpirable a poro abierto: no se descascarilla como el barniz plástico"
+      ],
+      "pros": [
+        "Sin olor fuerte y secado rápido en pocas horas",
+        "Protege los cantos inferiores del césped húmedo"
+      ],
+      "cons": [
+        "Requiere limpiar y lijar ligeramente la madera antes de aplicarlo"
+      ],
+      "analysis": "Dar una mano rápida de lasur al agua certificado EN 71-3 cada primavera es la diferencia entre un arenero que dura dos años y uno que llega impecable a los seis años. Protege frente a la humedad del césped, evita grietas por sol intenso y mantiene los cantos suaves para las manos.",
+      "queryES": "lasur madera exterior al agua EN 71-3 infantil",
+      "queryUS": "water based wood sealer child safe EN71"
+    },
+    {
+      "name": "Arena de Sílice Lavada Infantil 25 kg EN 71",
+      "badge": "Reposición anual",
+      "bestFor": "Recuperar la profundidad ideal tras el invierno",
+      "category": "Arena infantil",
+      "dimensions": "Saco de 25 kg",
+      "material": "Sílice lavada y secada en horno",
+      "sandCapacity": "Grano 0,2 – 0,7 mm",
+      "ageRange": "18 meses a 10 años",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Lavada y cribada sin arcilla ni polvo respirable",
+        "Secada térmicamente libre de humedad"
+      ],
+      "pros": [
+        "Ilumina y suaviza la carga antigua al mezclarla",
+        "Cumple normativa europea de juguetes"
+      ],
+      "cons": [
+        "Conviene pedir 1 o 2 sacos con antelación antes de abril"
+      ],
+      "analysis": "Incluso en areneros bien tapados se pierden entre 20 y 40 kg de arena cada año en cubos, zapatos y viento. Reponer uno o dos sacos en primavera devuelve la altura óptima para cavar hoyos cómodos sin tocar la malla geotextil del fondo.",
+      "queryES": "arena silice lavada infantil 25 kg EN71",
+      "queryUS": "washed play sand 50 lb EN71"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar barniz marino normal o pintura acrílica en el arenero?",
+      "answer": "No es recomendable usar barnices sintéticos convencionales con disolventes o fungicidas fuertes porque los niños apoyan manos y boca cerca. Usa siempre lasures al agua con sello EN 71-3."
+    },
+    {
+      "question": "¿Qué hago si han salido malas hierbas por una esquina del arenero?",
+      "answer": "Arranca la hierba de raíz, aparta la arena de esa esquina y coloca debajo un retal nuevo de malla geotextil solapado al menos 15 cm sobre la tela antigua."
+    },
+    {
+      "question": "¿Conviene lavar la funda impermeable en la lavadora?",
+      "answer": "No. La centrifugadora y el agua caliente dañan el revestimiento impermeable de poliuretano (PU). Lávala extendida en el suelo con manguera, cepillo suave y jabón neutro."
+    },
+    {
+      "question": "¿Cuándo hay que cambiar toda la arena en lugar de solo cribarla?",
+      "answer": "Si el arenero estuvo tapado y limpio, basta con cribar y reponer 1 o 2 sacos cada año durante 2 temporadas. Solo hay que cambiarla entera si han entrado excrementos de animales o huele a podrido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-cubiertas-impermeables-arenero",
+    "mejores-mallas-geotextiles-base-arenero",
+    "funda-impermeable-arenero-oxford-600d-120x120",
+    "funda-impermeable-arenero-150x150-heavy-duty"
+  ]
+}

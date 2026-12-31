@@ -1,9 +1,29 @@
 import Link from "next/link";
-import type { ArticleCardDTO, ArticleData } from "@/lib/types";
+import type { ArticleCardDTO, ArticleData, ArticleTable } from "@/lib/types";
 import { SUBTYPE_LABELS } from "@/lib/types";
 import { getClusterById, LEGAL_OWNER, SITE_DOMAIN, SITE_URL } from "@/lib/site";
-import AmazonProductCard from "@/components/AmazonProductCard";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 import ReadingProgress from "@/components/ReadingProgress";
+
+const STATIC_PRICE_HEADER_RE = /\b(precio|price|gama de precio|coste|eur)\b|€|\$/i;
+
+function stripStaticPriceColumns(table?: ArticleTable): ArticleTable | null {
+  if (!table || !Array.isArray(table.headers) || !Array.isArray(table.rows) || table.rows.length === 0) {
+    return null;
+  }
+  const keepIndices = table.headers
+    .map((h, i) => (STATIC_PRICE_HEADER_RE.test(String(h || "")) ? -1 : i))
+    .filter((i) => i >= 0);
+
+  if (keepIndices.length === 0) return null;
+  if (keepIndices.length === table.headers.length) return table;
+
+  return {
+    ...table,
+    headers: keepIndices.map((i) => table.headers[i]),
+    rows: table.rows.map((row) => keepIndices.map((i) => row[i] ?? "")),
+  };
+}
 
 interface ArticleLayoutProps {
   article: ArticleData;
@@ -25,9 +45,10 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
   const cluster = getClusterById(article.cluster);
   const isTx = article.type === "transactional";
   const hasPhoto = Boolean(isTx && article.requiresImage && article.image);
+  const cleanComparisonTable = stripStaticPriceColumns(article.comparisonTable);
 
   const tocItems: { id: string; label: string }[] = [];
-  if (article.comparisonTable?.rows?.length) {
+  if (cleanComparisonTable?.rows?.length) {
     tocItems.push({ id: "tabla-comparativa", label: "Tabla comparativa rápida" });
   }
   if (isTx && article.products && article.products.length > 0) {
@@ -265,16 +286,16 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
               </section>
 
               {/* Comparison Table Above the Fold */}
-              {article.comparisonTable && article.comparisonTable.rows?.length > 0 && (
+              {cleanComparisonTable && cleanComparisonTable.rows.length > 0 && (
                 <section id="tabla-comparativa" className="scroll-mt-28">
                   <h2 className="ravel-h text-3xl sm:text-4xl">
-                    {article.comparisonTable.caption || "Tabla comparativa rápida."}
+                    {cleanComparisonTable.caption || "Tabla comparativa rápida."}
                   </h2>
                   <div className="mt-5 overflow-x-auto rounded-3xl border border-[#100d0c]/15 bg-white shadow-sm">
                     <table className="w-full min-w-[560px] border-collapse text-left text-sm">
                       <thead className="bg-[#100d0c] text-[#ece0d8]">
                         <tr>
-                          {article.comparisonTable.headers.map((h) => (
+                          {cleanComparisonTable.headers.map((h) => (
                             <th key={h} className="px-4 py-3.5 font-mono text-xs font-bold uppercase">
                               {h}
                             </th>
@@ -282,7 +303,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                         </tr>
                       </thead>
                       <tbody className="divide-y divide-[#100d0c]/10">
-                        {article.comparisonTable.rows.map((row, rIdx) => (
+                        {cleanComparisonTable.rows.map((row, rIdx) => (
                           <tr key={rIdx} className="hover:bg-[#f7efe9]">
                             {row.map((cell, cIdx) => (
                               <td
@@ -302,25 +323,24 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                 </section>
               )}
 
-              {/* Products Section (Transactional Top Placement) */}
+              {/* Products Section (Transactional Top Placement with Live Amazon Creators API ES) */}
               {isTx && article.products && article.products.length > 0 && (
-                <section id="modelos-recomendados" className="scroll-mt-28 space-y-6">
-                  <h2 className="ravel-h text-3xl sm:text-4xl">
-                    {article.transactionalSubtype === "single-product"
+                <AmazonLiveComparisonBlock
+                  sectionId="modelos-recomendados"
+                  heading={
+                    article.transactionalSubtype === "single-product"
                       ? "Análisis del modelo y alternativas recomendadas."
-                      : "Modelos seleccionados y análisis real."}
-                  </h2>
-                  <div className="space-y-6">
-                    {article.products.map((prod, idx) => (
-                      <AmazonProductCard key={prod.name} product={prod} rankIndex={idx} />
-                    ))}
-                  </div>
-                </section>
+                      : "Modelos seleccionados y análisis real."
+                  }
+                  products={article.products}
+                  subtype={article.transactionalSubtype}
+                />
               )}
 
               {/* Editorial Sections */}
               {(article.sections || []).map((sec, idx) => {
                 const secId = sec.id || slugifyHeading(sec.heading, idx);
+                const cleanSecTable = stripStaticPriceColumns(sec.table);
                 return (
                   <section key={secId} id={secId} className="scroll-mt-28 space-y-4">
                     {sec.level === 3 ? (
@@ -362,12 +382,12 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                       </div>
                     )}
 
-                    {sec.table && sec.table.rows?.length > 0 && (
+                    {cleanSecTable && cleanSecTable.rows.length > 0 && (
                       <div className="overflow-x-auto rounded-3xl border border-[#100d0c]/15 bg-white shadow-sm">
                         <table className="w-full min-w-[520px] border-collapse text-left text-sm">
                           <thead className="bg-[#100d0c] text-[#ece0d8]">
                             <tr>
-                              {sec.table.headers.map((h) => (
+                              {cleanSecTable.headers.map((h) => (
                                 <th key={h} className="px-4 py-3 font-mono text-xs font-bold uppercase">
                                   {h}
                                 </th>
@@ -375,7 +395,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                             </tr>
                           </thead>
                           <tbody className="divide-y divide-[#100d0c]/10">
-                            {sec.table.rows.map((row, rIdx) => (
+                            {cleanSecTable.rows.map((row, rIdx) => (
                               <tr key={rIdx} className="hover:bg-[#f7efe9]">
                                 {row.map((cell, cIdx) => (
                                   <td
@@ -399,16 +419,11 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
 
               {/* Contextual Amazon Products for Informational Articles */}
               {!isTx && article.products && article.products.length > 0 && (
-                <section className="space-y-5">
-                  <h2 className="ravel-h text-3xl sm:text-4xl">
-                    Productos recomendados en Amazon para esta guía.
-                  </h2>
-                  <div className="space-y-5">
-                    {article.products.map((prod) => (
-                      <AmazonProductCard key={prod.name} product={prod} compact />
-                    ))}
-                  </div>
-                </section>
+                <AmazonLiveComparisonBlock
+                  heading="Productos recomendados en Amazon para esta guía."
+                  products={article.products}
+                  compact
+                />
               )}
 
               {/* Buyer's Guide */}

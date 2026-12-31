@@ -9,6 +9,7 @@ import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/s
 import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelSandboxScrollFilm from "@/components/home/RavelSandboxScrollFilm";
 import RavelSandboxShowcaseSection from "@/components/home/RavelSandboxShowcaseSection";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 import SandCalculator from "@/components/SandCalculator";
 
 export const revalidate = 86400;
@@ -98,6 +99,9 @@ export default function HomePage() {
 
       {/* 3. Interactive Sand Kilos, Bags, Load & Budget Calculator */}
       <SandCalculator />
+
+      {/* 3.5. Live Amazon ES Flagship Sandbox & Sensory Showcase */}
+      <AmazonHomeShowcase />
 
       {/* 4. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (
